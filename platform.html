@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Platform — Volantio</title>
+    <meta
+      name="description"
+      content="Vector is the revenue execution platform for airlines—identifying opportunities and acting on them automatically."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@200;400&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              nova: {
+                primary: "#0055FF",
+                tertiary: "#640AFF",
+                surface: "#FAFAF7",
+                border: "#E5E5E2",
+                ink: "#111111",
+                muted: "#444444",
+              },
+            },
+            fontFamily: {
+              display: ["Fraunces", "Georgia", "serif"],
+              sans: ["Inter", "system-ui", "sans-serif"],
+              mono: ['"JetBrains Mono"', "monospace"],
+            },
+            boxShadow: {
+              card: "0 1px 2px rgba(0,0,0,0.05)",
+              lift: "0 20px 25px -5px rgba(0,0,0,0.1), 0 8px 10px -6px rgba(0,0,0,0.1)",
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="bg-white text-[#111111] font-sans font-light antialiased overflow-x-hidden">
+
+    <!-- Grain overlay -->
+    <div class="fixed inset-0 pointer-events-none z-[60] grain opacity-[0.35]" aria-hidden="true"></div>
+
+    <!-- Header -->
+    <header
+      class="fixed top-0 left-0 right-0 z-50 glass-header border-b border-[#E5E5E2]/80 transition-all duration-500 ease-[cubic-bezier(0.4,0,1,1)]"
+      data-header
+    >
+      <div class="max-w-none w-full px-8 md:px-10 lg:px-14 py-6 flex items-center justify-between gap-8">
+        <a href="index.html" class="flex items-center gap-3 group">
+          <span
+            class="h-10 w-10 bg-[#111111] grid place-items-center text-white font-mono text-[10px] tracking-[1.2px] uppercase shrink-0"
+            aria-hidden="true">Vo</span>
+          <span class="font-mono text-xs tracking-[1.2px] uppercase text-[#444444] group-hover:text-[#111111] transition-colors duration-150">Volantio</span>
+        </a>
+        <nav class="hidden lg:flex items-center gap-10" aria-label="Primary">
+          <a href="platform.html" class="nav-link font-mono text-xs tracking-[1.2px] uppercase text-[#0055FF] transition-colors duration-150">Platform</a>
+          <a href="index.html#scenarios" class="nav-link font-mono text-xs tracking-[1.2px] uppercase text-[#444444] hover:text-[#0055FF] transition-colors duration-150">Industries</a>
+          <a href="index.html#features" class="nav-link font-mono text-xs tracking-[1.2px] uppercase text-[#444444] hover:text-[#0055FF] transition-colors duration-150">Case studies</a>
+          <a href="#" class="nav-link font-mono text-xs tracking-[1.2px] uppercase text-[#444444] hover:text-[#0055FF] transition-colors duration-150">About</a>
+          <a href="#" class="nav-link font-mono text-xs tracking-[1.2px] uppercase text-[#444444] hover:text-[#0055FF] transition-colors duration-150">Resources</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <a
+            href="#contact"
+            class="inline-flex font-mono text-xs tracking-[1.2px] uppercase text-white bg-[#111111] px-6 py-5 border-0 hover:bg-[#0055FF] transition-colors duration-300"
+          >Book a demo</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+
+      <!-- Hero — split layout -->
+      <section class="relative min-h-screen w-full bg-white overflow-hidden pt-[104px] flex flex-col lg:flex-row">
+
+        <!-- Left: copy -->
+        <div class="relative z-10 flex flex-col justify-between lg:w-[52%] px-8 md:px-10 lg:px-14 pt-16 pb-12 lg:pb-0">
+
+          <!-- Top: eyebrow + headline + CTAs -->
+          <div class="space-y-8 max-w-xl">
+            <p class="font-mono text-[11px] uppercase tracking-[1.6px] text-[#0055FF]">Platform overview</p>
+
+            <h1 class="font-display text-[clamp(2.6rem,5vw,4rem)] leading-[1.02] font-light tracking-tight text-[#111111]">
+              An agent-based system for airline decisions
+            </h1>
+
+            <p class="text-base leading-[26px] text-[#555555] max-w-md">
+              Vector operates through a flexible system of agents that identify, decide, and execute revenue opportunities across airline operations.
+            </p>
+
+            <div class="flex flex-wrap gap-4 pt-2">
+              <a
+                href="#contact"
+                class="inline-flex font-mono text-xs tracking-[1.2px] uppercase text-white bg-[#0055FF] px-6 py-4 hover:bg-[#0040CC] transition-colors duration-300"
+              >
+                Book a demo &rsaquo;
+              </a>
+              <a
+                href="#contact"
+                class="inline-flex font-mono text-xs tracking-[1.2px] uppercase text-[#444444] px-6 py-4 border border-[#E5E5E2] hover:border-[#111111]/30 hover:text-[#111111] transition-all duration-300"
+              >
+                Contact sales
+              </a>
+            </div>
+          </div>
+
+          <!-- Bottom: trust strip -->
+          <div class="mt-16 lg:mt-0 lg:pb-16 space-y-4">
+            <p class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#888888]">
+              Trusted by leading airlines for revenue operations
+            </p>
+            <div class="flex flex-wrap items-center gap-6">
+              <span class="font-mono text-[11px] uppercase tracking-[1.4px] text-[#444444] font-medium">Emirates</span>
+              <span class="w-px h-3 bg-[#E5E5E2]" aria-hidden="true"></span>
+              <span class="font-mono text-[11px] uppercase tracking-[1.4px] text-[#444444] font-medium">Lufthansa</span>
+              <span class="w-px h-3 bg-[#E5E5E2]" aria-hidden="true"></span>
+              <span class="font-mono text-[11px] uppercase tracking-[1.4px] text-[#444444] font-medium">Singapore Airlines</span>
+              <span class="w-px h-3 bg-[#E5E5E2]" aria-hidden="true"></span>
+              <span class="font-mono text-[11px] uppercase tracking-[1.4px] text-[#444444] font-medium">Qatar Airways</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right: product visual panel -->
+        <div class="relative lg:w-[48%] min-h-[480px] lg:min-h-0 bg-[#0A0F0A] overflow-hidden flex-shrink-0">
+
+          <!-- Radial gradient -->
+          <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_30%_40%,#0C2A14_0%,#060B06_65%)]"></div>
+
+          <!-- Subtle grid lines -->
+          <div
+            class="absolute inset-0 opacity-[0.06]"
+            style="background-image: linear-gradient(rgba(255,255,255,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.5) 1px, transparent 1px); background-size: 48px 48px;"
+            aria-hidden="true"
+          ></div>
+
+          <!-- Live decision UI widget -->
+          <div class="absolute inset-0 flex items-center justify-center px-8 lg:px-12">
+            <div class="w-full max-w-[400px] space-y-2">
+
+              <!-- Widget header -->
+              <div class="flex items-center justify-between mb-4">
+                <div class="flex items-center gap-2">
+                  <span class="h-1.5 w-1.5 rounded-full bg-[#00CC55] animate-pulse"></span>
+                  <span class="font-mono text-[10px] uppercase tracking-[1.4px] text-white/50">Vector · Live decision flow</span>
+                </div>
+                <span class="font-mono text-[9px] uppercase tracking-[1px] text-white/30">AA123</span>
+              </div>
+
+              <!-- Messages -->
+              <div class="space-y-2">
+
+                <!-- System -->
+                <div class="flex flex-col gap-1">
+                  <span class="font-mono text-[9px] uppercase tracking-[1.2px] text-white/30 ml-1">System</span>
+                  <div class="bg-white/[0.06] border border-white/[0.08] px-3.5 py-2.5 text-[12px] leading-[1.6] text-white/55 max-w-[90%]">
+                    Flight AA123 is overbooked by 14 passengers
+                  </div>
+                </div>
+
+                <!-- Vector 1 -->
+                <div class="flex flex-col gap-1">
+                  <span class="font-mono text-[9px] uppercase tracking-[1.2px] text-[#0055FF]/70 ml-1">Vector</span>
+                  <div class="bg-[#0055FF]/10 border border-[#0055FF]/20 px-3.5 py-2.5 text-[12px] leading-[1.6] text-white/80 max-w-[90%]">
+                    Identifying alternative flights with available capacity…
+                  </div>
+                </div>
+
+                <!-- Vector 2 -->
+                <div class="flex flex-col gap-1">
+                  <span class="font-mono text-[9px] uppercase tracking-[1.2px] text-[#0055FF]/70 ml-1">Vector</span>
+                  <div class="bg-[#0055FF]/10 border border-[#0055FF]/20 px-3.5 py-2.5 text-[12px] leading-[1.6] text-white/80 max-w-[90%]">
+                    Reallocating 12 flexible passengers to AA456 and AA789
+                  </div>
+                </div>
+
+                <!-- Human -->
+                <div class="flex flex-col gap-1 items-end">
+                  <span class="font-mono text-[9px] uppercase tracking-[1.2px] text-white/30 mr-1">Human</span>
+                  <div class="bg-white/[0.08] border border-white/[0.10] px-3.5 py-2.5 text-[12px] leading-[1.6] text-white/70 max-w-[75%] text-right">
+                    What's the expected impact?
+                  </div>
+                </div>
+
+                <!-- Vector 3 -->
+                <div class="flex flex-col gap-1">
+                  <span class="font-mono text-[9px] uppercase tracking-[1.2px] text-[#0055FF]/70 ml-1">Vector</span>
+                  <div class="bg-[#0055FF]/10 border border-[#0055FF]/20 px-3.5 py-2.5 text-[12px] leading-[1.6] text-white/80 max-w-[90%]">
+                    Estimated revenue recovery: <span class="text-[#00CC88] font-medium">+$18,200</span>
+                  </div>
+                </div>
+
+                <!-- Execution status -->
+                <div class="mt-3 border border-[#0055FF]/30 bg-[#0055FF]/08 px-3.5 py-2.5 flex items-center gap-2.5">
+                  <span class="h-1.5 w-1.5 rounded-full bg-[#0055FF] animate-pulse shrink-0"></span>
+                  <span class="font-mono text-[10px] uppercase tracking-[1.2px] text-[#0055FF]">Execution ready</span>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Pre-built agents -->
+      <section class="relative bg-[#F7F7F5] border-t border-[#E5E5E2] py-20 md:py-24 overflow-hidden">
+
+        <!-- Heading -->
+        <div class="text-center px-8 md:px-10 lg:px-14 mb-14">
+          <p class="font-mono text-[11px] uppercase tracking-[1.6px] text-[#0055FF] mb-4">Overview</p>
+          <h2 class="font-display text-[clamp(2rem,4vw,3rem)] leading-[1.05] font-light tracking-tight text-[#111111]">
+            Agents built for airline revenue
+          </h2>
+          <p class="mt-4 text-base leading-[26px] text-[#555555] max-w-xl mx-auto">
+            Vector includes four agents—Arbitrage, Oversell, Signals, and Custom—each handling a specific part of the revenue decision flow. Select an agent to see it in action.
+          </p>
+        </div>
+
+        <!-- Agent columns + visual (interactive) -->
+        <div class="px-8 md:px-10 lg:px-14" id="agent-block">
+
+          <!-- Tab row -->
+          <div class="grid md:grid-cols-4 gap-0 border border-[#E5E5E2] bg-white">
+
+            <!-- Agent 1 -->
+            <div class="agent-tab cursor-pointer px-7 py-5 border-b md:border-b-0 md:border-r border-[#E5E5E2] flex flex-col gap-1.5 relative transition-colors duration-200 hover:bg-[#FAFAF7]" data-agent="0">
+              <div class="agent-tab-bar absolute top-0 left-0 right-0 h-[2px] transition-colors duration-200"></div>
+              <div class="flex items-center gap-2">
+                <span class="agent-tab-dot h-1.5 w-1.5 rounded-full shrink-0 transition-colors duration-200" style="background:#444444"></span>
+                <p class="agent-tab-label font-mono text-[11px] uppercase tracking-[1.4px] transition-colors duration-200" style="color:#444444">Arbitrage agent</p>
+              </div>
+              <p class="text-[13px] leading-[1.65] text-[#555555]">Identifies revenue opportunities across flights and reallocates demand to maximize value.</p>
+            </div>
+
+            <!-- Agent 2 -->
+            <div class="agent-tab cursor-pointer px-7 py-5 border-b md:border-b-0 md:border-r border-[#E5E5E2] flex flex-col gap-1.5 relative transition-colors duration-200 hover:bg-[#FAFAF7]" data-agent="1">
+              <div class="agent-tab-bar absolute top-0 left-0 right-0 h-[2px] transition-colors duration-200"></div>
+              <div class="flex items-center gap-2">
+                <span class="agent-tab-dot h-1.5 w-1.5 rounded-full shrink-0 transition-colors duration-200" style="background:#444444"></span>
+                <p class="agent-tab-label font-mono text-[11px] uppercase tracking-[1.4px] transition-colors duration-200" style="color:#444444">Oversell agent</p>
+              </div>
+              <p class="text-[13px] leading-[1.65] text-[#555555]">Manages overbooked flights by selecting optimal reallocation strategies and reducing disruption.</p>
+            </div>
+
+            <!-- Agent 3 -->
+            <div class="agent-tab cursor-pointer px-7 py-5 border-b md:border-b-0 md:border-r border-[#E5E5E2] flex flex-col gap-1.5 relative transition-colors duration-200 hover:bg-[#FAFAF7]" data-agent="2">
+              <div class="agent-tab-bar absolute top-0 left-0 right-0 h-[2px] transition-colors duration-200"></div>
+              <div class="flex items-center gap-2">
+                <span class="agent-tab-dot h-1.5 w-1.5 rounded-full shrink-0 transition-colors duration-200" style="background:#444444"></span>
+                <p class="agent-tab-label font-mono text-[11px] uppercase tracking-[1.4px] transition-colors duration-200" style="color:#444444">Signals agent</p>
+              </div>
+              <p class="text-[13px] leading-[1.65] text-[#555555]">Continuously monitors demand, bookings, and capacity to surface actionable opportunities.</p>
+            </div>
+
+            <!-- Agent 4: Custom -->
+            <div class="agent-tab cursor-pointer px-7 py-5 flex flex-col gap-1.5 relative transition-colors duration-200 hover:bg-[#FAFAF7]" data-agent="3">
+              <div class="agent-tab-bar absolute top-0 left-0 right-0 h-[2px] transition-colors duration-200"></div>
+              <div class="flex items-center gap-2">
+                <span class="agent-tab-dot h-1.5 w-1.5 rounded-full shrink-0 transition-colors duration-200" style="background:#444444"></span>
+                <p class="agent-tab-label font-mono text-[11px] uppercase tracking-[1.4px] transition-colors duration-200" style="color:#444444">Custom agent</p>
+              </div>
+              <p class="text-[13px] leading-[1.65] text-[#555555]">Configure agents tailored to your airline's specific workflows, rules, and operational constraints.</p>
+            </div>
+
+          </div>
+
+          <!-- Visual panel — panels stacked, switched by JS -->
+          <div class="relative w-full overflow-hidden border border-t-0 border-[#E5E5E2]" style="min-height:700px;">
+
+            <!-- Shared grid bg -->
+            <div
+              class="absolute inset-0 opacity-[0.05] z-0"
+              style="background-image: linear-gradient(rgba(255,255,255,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.5) 1px, transparent 1px); background-size: 48px 48px;"
+              aria-hidden="true"
+            ></div>
+
+            <!-- Panel 0: Arbitrage agent -->
+            <div class="agent-panel absolute inset-0 bg-[#080E0A] transition-opacity duration-500" data-panel="0">
+              <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_25%_50%,#0C2214_0%,#050A06_70%)]"></div>
+              <div class="relative z-10 flex flex-col md:flex-row items-center justify-center gap-10 px-10 md:px-14 py-12 h-full">
+                <div class="flex-1 space-y-3 max-w-sm">
+                  <p class="font-mono text-[10px] uppercase tracking-[1.4px] text-white/40 mb-6">Arbitrage agent · Scanning network</p>
+                  <!-- Flight comparison -->
+                  <div class="space-y-2.5">
+                    <div class="bg-white/[0.05] border border-white/[0.08] px-4 py-3 space-y-2">
+                      <div class="flex justify-between items-center">
+                        <span class="font-mono text-[11px] uppercase tracking-[1.2px] text-white/50">AA123 · DXB–LHR</span>
+                        <span class="font-mono text-[10px] text-[#FF4444]">109% load</span>
+                      </div>
+                      <div class="h-1 w-full bg-white/10"><div class="h-full bg-[#FF4444]" style="width:100%"></div></div>
+                    </div>
+                    <div class="flex items-center justify-center">
+                      <svg class="w-4 h-4 text-[#0055FF]" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M4 9l4 4 4-4"/></svg>
+                    </div>
+                    <div class="bg-[#0055FF]/10 border border-[#0055FF]/25 px-4 py-3 space-y-2">
+                      <div class="flex justify-between items-center">
+                        <span class="font-mono text-[11px] uppercase tracking-[1.2px] text-white/70">AA456 · DXB–LHR</span>
+                        <span class="font-mono text-[10px] text-[#00CC88]">66% load</span>
+                      </div>
+                      <div class="h-1 w-full bg-white/10"><div class="h-full bg-[#00CC88]" style="width:66%"></div></div>
+                    </div>
+                  </div>
+                  <div class="pt-3 border-t border-white/[0.07] flex items-center gap-2">
+                    <span class="h-1.5 w-1.5 rounded-full bg-[#00CC88] animate-pulse shrink-0"></span>
+                    <span class="font-mono text-[10px] uppercase tracking-[1.2px] text-[#00CC88]">12 passengers · reallocation ready</span>
+                  </div>
+                </div>
+                <div class="hidden md:block w-px self-stretch bg-white/[0.07]"></div>
+                <div class="flex-1 space-y-3 max-w-sm">
+                  <p class="font-mono text-[10px] uppercase tracking-[1.4px] text-white/40 mb-6">Revenue impact estimate</p>
+                  <div class="space-y-3">
+                    <div class="flex justify-between"><span class="text-[12px] text-white/50">Passengers reallocated</span><span class="font-mono text-[12px] text-white/80">12</span></div>
+                    <div class="flex justify-between"><span class="text-[12px] text-white/50">Avg. yield delta</span><span class="font-mono text-[12px] text-white/80">+$1,517</span></div>
+                    <div class="flex justify-between border-t border-white/[0.07] pt-3"><span class="text-[12px] text-white/70 font-medium">Estimated recovery</span><span class="font-mono text-[12px] text-[#00CC88] font-medium">+$18,200</span></div>
+                  </div>
+                  <div class="mt-5 border border-[#0055FF]/30 bg-[#0055FF]/08 px-4 py-2.5 flex items-center gap-2">
+                    <span class="h-1.5 w-1.5 rounded-full bg-[#0055FF] animate-pulse shrink-0"></span>
+                    <span class="font-mono text-[10px] uppercase tracking-[1.2px] text-[#0055FF]">Execution ready · awaiting approval</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 1: Oversell agent -->
+            <div class="agent-panel absolute inset-0 bg-[#0C0808] opacity-0 pointer-events-none transition-opacity duration-500" data-panel="1">
+              <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_70%_40%,#2A0C0C_0%,#0A0505_70%)]"></div>
+              <div class="relative z-10 flex flex-col md:flex-row items-center justify-center gap-10 px-10 md:px-14 py-12 h-full">
+                <div class="flex-1 space-y-3 max-w-sm">
+                  <p class="font-mono text-[10px] uppercase tracking-[1.4px] text-white/40 mb-6">Oversell agent · AA789 · JFK–LAX</p>
+                  <div class="space-y-2">
+                    <div class="flex justify-between items-center bg-white/[0.05] border border-white/[0.08] px-4 py-3">
+                      <span class="font-mono text-[11px] uppercase tracking-[1.2px] text-white/60">Oversold seats</span>
+                      <span class="font-mono text-[11px] text-[#FF6644]">+8</span>
+                    </div>
+                    <div class="flex justify-between items-center bg-white/[0.05] border border-white/[0.08] px-4 py-3">
+                      <span class="font-mono text-[11px] uppercase tracking-[1.2px] text-white/60">Voluntary candidates</span>
+                      <span class="font-mono text-[11px] text-white/80">11 pax</span>
+                    </div>
+                    <div class="flex justify-between items-center bg-white/[0.05] border border-white/[0.08] px-4 py-3">
+                      <span class="font-mono text-[11px] uppercase tracking-[1.2px] text-white/60">Alt. flights available</span>
+                      <span class="font-mono text-[11px] text-[#00CC88]">3 routes</span>
+                    </div>
+                    <div class="flex justify-between items-center bg-[#0055FF]/10 border border-[#0055FF]/30 px-4 py-3">
+                      <span class="font-mono text-[11px] uppercase tracking-[1.2px] text-white/80">Strategy selected</span>
+                      <span class="font-mono text-[11px] text-[#0055FF]">Voluntary bump</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="hidden md:block w-px self-stretch bg-white/[0.07]"></div>
+                <div class="flex-1 space-y-3 max-w-sm">
+                  <p class="font-mono text-[10px] uppercase tracking-[1.4px] text-white/40 mb-6">Disruption reduction</p>
+                  <div class="space-y-3">
+                    <div class="flex justify-between"><span class="text-[12px] text-white/50">IDB risk eliminated</span><span class="font-mono text-[12px] text-[#00CC88]">100%</span></div>
+                    <div class="flex justify-between"><span class="text-[12px] text-white/50">Pax reaccomodated</span><span class="font-mono text-[12px] text-white/80">8</span></div>
+                    <div class="flex justify-between"><span class="text-[12px] text-white/50">Compensation saved</span><span class="font-mono text-[12px] text-white/80">~$4,800</span></div>
+                    <div class="flex justify-between border-t border-white/[0.07] pt-3"><span class="text-[12px] text-white/70 font-medium">Check-in delay avoided</span><span class="font-mono text-[12px] text-[#00CC88] font-medium">22%</span></div>
+                  </div>
+                  <div class="mt-5 border border-[#0055FF]/30 bg-[#0055FF]/08 px-4 py-2.5 flex items-center gap-2">
+                    <span class="h-1.5 w-1.5 rounded-full bg-[#0055FF] animate-pulse shrink-0"></span>
+                    <span class="font-mono text-[10px] uppercase tracking-[1.2px] text-[#0055FF]">Plan confirmed · executing</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 2: Signals agent -->
+            <div class="agent-panel absolute inset-0 bg-[#080A10] opacity-0 pointer-events-none transition-opacity duration-500" data-panel="2">
+              <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_40%_55%,#0C1228_0%,#05060F_70%)]"></div>
+              <div class="relative z-10 flex flex-col md:flex-row items-center justify-center gap-10 px-10 md:px-14 py-12 h-full">
+                <div class="flex-1 space-y-3 max-w-sm">
+                  <p class="font-mono text-[10px] uppercase tracking-[1.4px] text-white/40 mb-6">Signals agent · Live feed</p>
+                  <div class="space-y-2.5">
+                    <div class="flex items-start gap-3">
+                      <span class="mt-1 h-1.5 w-1.5 rounded-full bg-[#0055FF] shrink-0 animate-pulse"></span>
+                      <div><p class="font-mono text-[10px] uppercase tracking-[1px] text-white/30 mb-0.5">14:22</p><p class="text-[12px] leading-[1.6] text-white/70">AA123 — overbooked by 14. Reallocation candidates identified.</p></div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                      <span class="mt-1 h-1.5 w-1.5 rounded-full bg-[#00CC88] shrink-0"></span>
+                      <div><p class="font-mono text-[10px] uppercase tracking-[1px] text-white/30 mb-0.5">14:19</p><p class="text-[12px] leading-[1.6] text-white/70">AA456 — demand spike detected. 9 passengers eligible for upgrade offer.</p></div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                      <span class="mt-1 h-1.5 w-1.5 rounded-full bg-[#CCAA00] shrink-0"></span>
+                      <div><p class="font-mono text-[10px] uppercase tracking-[1px] text-white/30 mb-0.5">14:11</p><p class="text-[12px] leading-[1.6] text-white/70">AA789 — load factor at 62%. Revenue recovery action queued.</p></div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                      <span class="mt-1 h-1.5 w-1.5 rounded-full bg-[#888888] shrink-0"></span>
+                      <div><p class="font-mono text-[10px] uppercase tracking-[1px] text-white/30 mb-0.5">14:05</p><p class="text-[12px] leading-[1.6] text-white/50">AA201 — no action required. Within threshold.</p></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="hidden md:block w-px self-stretch bg-white/[0.07]"></div>
+                <div class="flex-1 space-y-3 max-w-sm">
+                  <p class="font-mono text-[10px] uppercase tracking-[1.4px] text-white/40 mb-6">Network summary · last 1h</p>
+                  <div class="space-y-3">
+                    <div class="flex justify-between"><span class="text-[12px] text-white/50">Flights scanned</span><span class="font-mono text-[12px] text-white/80">84</span></div>
+                    <div class="flex justify-between"><span class="text-[12px] text-white/50">Opportunities surfaced</span><span class="font-mono text-[12px] text-white/80">7</span></div>
+                    <div class="flex justify-between"><span class="text-[12px] text-white/50">Actions queued</span><span class="font-mono text-[12px] text-[#0055FF]">3</span></div>
+                    <div class="flex justify-between border-t border-white/[0.07] pt-3"><span class="text-[12px] text-white/70 font-medium">Pending approval</span><span class="font-mono text-[12px] text-[#CCAA00] font-medium">2</span></div>
+                  </div>
+                  <div class="mt-5 border border-white/[0.08] px-4 py-2.5 flex items-center gap-2">
+                    <span class="h-1.5 w-1.5 rounded-full bg-[#0055FF] animate-pulse shrink-0"></span>
+                    <span class="font-mono text-[10px] uppercase tracking-[1.2px] text-white/40">Monitoring active · updating every 30s</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 3: Custom agent -->
+            <div class="agent-panel absolute inset-0 bg-[#0A0A0E] opacity-0 pointer-events-none transition-opacity duration-500" data-panel="3">
+              <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_40%,#14102A_0%,#06060E_70%)]"></div>
+              <div class="relative z-10 flex flex-col md:flex-row items-center justify-center gap-10 px-10 md:px-14 py-12 h-full">
+                <div class="flex-1 space-y-3 max-w-sm">
+                  <p class="font-mono text-[10px] uppercase tracking-[1.4px] text-white/40 mb-6">Custom agent · Configuration</p>
+                  <div class="space-y-2">
+                    <!-- Rule 1 -->
+                    <div class="bg-white/[0.05] border border-white/[0.08] px-4 py-3 space-y-1">
+                      <p class="font-mono text-[10px] uppercase tracking-[1px] text-white/30">Trigger</p>
+                      <p class="text-[12px] text-white/70">Load factor drops below <span class="text-[#0055FF]">65%</span> within <span class="text-[#0055FF]">48h</span> of departure</p>
+                    </div>
+                    <!-- Rule 2 -->
+                    <div class="bg-white/[0.05] border border-white/[0.08] px-4 py-3 space-y-1">
+                      <p class="font-mono text-[10px] uppercase tracking-[1px] text-white/30">Action</p>
+                      <p class="text-[12px] text-white/70">Surface upgrade offer to top <span class="text-[#0055FF]">10</span> eligible passengers</p>
+                    </div>
+                    <!-- Rule 3 -->
+                    <div class="bg-white/[0.05] border border-white/[0.08] px-4 py-3 space-y-1">
+                      <p class="font-mono text-[10px] uppercase tracking-[1px] text-white/30">Approval</p>
+                      <p class="text-[12px] text-white/70">Auto-execute if expected revenue delta &gt; <span class="text-[#0055FF]">$2,000</span></p>
+                    </div>
+                    <!-- Status -->
+                    <div class="bg-[#0055FF]/10 border border-[#0055FF]/30 px-4 py-2.5 flex items-center gap-2">
+                      <span class="h-1.5 w-1.5 rounded-full bg-[#0055FF] shrink-0"></span>
+                      <span class="font-mono text-[10px] uppercase tracking-[1.2px] text-[#0055FF]">Agent configured · ready to deploy</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="hidden md:block w-px self-stretch bg-white/[0.07]"></div>
+                <div class="flex-1 space-y-3 max-w-sm">
+                  <p class="font-mono text-[10px] uppercase tracking-[1.4px] text-white/40 mb-6">Configuration options</p>
+                  <div class="space-y-2.5">
+                    <div class="flex items-start gap-3">
+                      <span class="mt-1 h-1.5 w-1.5 rounded-full bg-[#0055FF] shrink-0"></span>
+                      <p class="text-[12px] leading-[1.6] text-white/60">Define custom triggers based on load, demand, or time windows.</p>
+                    </div>
+                    <div class="flex items-start gap-3">
+                      <span class="mt-1 h-1.5 w-1.5 rounded-full bg-[#0055FF] shrink-0"></span>
+                      <p class="text-[12px] leading-[1.6] text-white/60">Set approval thresholds—auto-execute or require human review.</p>
+                    </div>
+                    <div class="flex items-start gap-3">
+                      <span class="mt-1 h-1.5 w-1.5 rounded-full bg-[#0055FF] shrink-0"></span>
+                      <p class="text-[12px] leading-[1.6] text-white/60">Combine with existing agents or run independently.</p>
+                    </div>
+                  </div>
+                  <div class="mt-5 pt-4 border-t border-white/[0.07] space-y-2">
+                    <div class="flex justify-between"><span class="text-[12px] text-white/50">Rules defined</span><span class="font-mono text-[12px] text-white/80">3</span></div>
+                    <div class="flex justify-between"><span class="text-[12px] text-white/50">Flights in scope</span><span class="font-mono text-[12px] text-white/80">All · AA network</span></div>
+                    <div class="flex justify-between"><span class="text-[12px] text-white/50">Status</span><span class="font-mono text-[12px] text-[#00CC88]">Ready</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </section>
+
+      <!-- Working as one system -->
+      <section class="relative bg-white border-t border-[#E5E5E2] py-20 md:py-24 px-8 md:px-10 lg:px-14">
+        <div class="flex flex-col gap-12">
+
+          <!-- Top: heading -->
+          <div>
+            <p class="font-mono text-[11px] uppercase tracking-[1.6px] text-[#0055FF] mb-4">How it works</p>
+            <h2 class="font-display text-[clamp(2rem,4vw,3rem)] leading-[1.05] font-light tracking-tight text-[#111111]">
+              Working as one system
+            </h2>
+            <p class="mt-5 text-[14px] leading-[1.75] text-[#555555] max-w-lg">
+              One continuous flow—from signal to action.
+            </p>
+          </div>
+
+          <!-- Right: 2×3 feature grid -->
+          <div class="flex-1 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-0 border border-[#E5E5E2]">
+
+            <!-- Card 1: Signals -->
+            <div class="px-10 py-14 border-b sm:border-b lg:border-b-0 sm:border-r border-[#E5E5E2] space-y-4">
+              <div class="flex items-center gap-2">
+                <svg class="w-4 h-4 text-[#0055FF] shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <circle cx="8" cy="8" r="2"/><path d="M8 2v2M8 12v2M2 8h2M12 8h2M4.22 4.22l1.42 1.42M10.36 10.36l1.42 1.42M4.22 11.78l1.42-1.42M10.36 5.64l1.42-1.42"/>
+                </svg>
+                <p class="font-mono text-[11px] uppercase tracking-[1.4px] text-[#111111] font-medium">Signals</p>
+              </div>
+              <p class="text-[13px] leading-[1.7] text-[#555555]">Detect demand changes and opportunities across the network in real time.</p>
+            </div>
+
+            <!-- Card 2: Decision agents -->
+            <div class="px-10 py-14 border-b lg:border-b-0 sm:border-r lg:border-r border-[#E5E5E2] space-y-4">
+              <div class="flex items-center gap-2">
+                <svg class="w-4 h-4 text-[#0055FF] shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M3 8h10M8 3l5 5-5 5"/>
+                </svg>
+                <p class="font-mono text-[11px] uppercase tracking-[1.4px] text-[#111111] font-medium">Decision agents</p>
+              </div>
+              <p class="text-[13px] leading-[1.7] text-[#555555]">Evaluate options and determine the best action based on defined rules and constraints.</p>
+            </div>
+
+            <!-- Card 3: Execution -->
+            <div class="px-10 py-14 space-y-4">
+              <div class="flex items-center gap-2">
+                <svg class="w-4 h-4 text-[#0055FF] shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M3 8l4 4 6-7"/>
+                </svg>
+                <p class="font-mono text-[11px] uppercase tracking-[1.4px] text-[#111111] font-medium">Execution</p>
+              </div>
+              <p class="text-[13px] leading-[1.7] text-[#555555]">Apply decisions across flights and workflows—automatically or with approval.</p>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+
+
+      <!-- Final CTA -->
+      <section class="relative py-24 px-8 md:px-10 lg:px-14 bg-[#0A0A0A] text-white overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-[#0055FF]/15 via-transparent to-[#640AFF]/20 pointer-events-none" aria-hidden="true"></div>
+        <div class="relative max-w-4xl">
+          <h2 class="font-display text-[clamp(2rem,4vw,2.85rem)] leading-[1.05] font-light text-white tracking-tight">
+            See how the platform works in your operations
+          </h2>
+          <p class="mt-6 text-base leading-[26px] text-white/60 max-w-xl">
+            Get a walkthrough of how Vector identifies, decides, and executes revenue opportunities across your workflows.
+          </p>
+          <div class="mt-10 flex flex-wrap gap-4">
+            <a href="#contact" class="inline-flex font-mono text-xs tracking-[1.2px] uppercase bg-white text-[#111111] px-8 py-5 hover:bg-[#0055FF] hover:text-white transition-colors duration-300">
+              Book a demo
+            </a>
+            <a href="index.html#studio" class="inline-flex font-mono text-xs tracking-[1.2px] uppercase text-white/70 px-6 py-5 border border-white/20 hover:border-white/45 hover:text-white transition-all duration-300">
+              See how it works
+            </a>
+          </div>
+          <p class="mt-6 font-mono text-[11px] uppercase tracking-[1.2px] text-white/30">Tailored to your workflows. No setup required.</p>
+        </div>
+      </section>
+
+      <!-- Enterprise trust section -->
+      <section class="relative bg-[#141414] text-white overflow-hidden">
+
+        <!-- Subtle dot-grid texture -->
+        <div class="absolute inset-0 opacity-[0.07]" style="background-image: radial-gradient(circle, rgba(255,255,255,0.5) 1px, transparent 1px); background-size: 32px 32px;"></div>
+
+        <!-- Top: heading row -->
+        <div class="relative px-4 md:px-8 lg:px-14 pt-20 pb-16 border-b border-white/[0.07]">
+          <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-8">
+            <div class="max-w-xl">
+              <p class="font-mono text-[11px] uppercase tracking-[1.6px] text-[#0055FF] mb-5">Control</p>
+              <h2 class="font-display text-[clamp(2rem,4vw,3rem)] leading-[1.06] font-light tracking-tight text-white">
+                Built-in control<br>and safeguards
+              </h2>
+            </div>
+            <p class="text-[14px] leading-[1.75] text-white/50 max-w-sm lg:text-right">
+              Vector is designed so airlines stay in control—every decision is governed, traceable, and aligned with defined policies.
+            </p>
+          </div>
+        </div>
+
+        <!-- Bottom: 4-column cards -->
+        <div class="relative px-4 md:px-8 lg:px-14 pt-16 pb-20">
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-px bg-white/[0.06] border border-white/[0.06]">
+
+            <!-- Card 1 -->
+            <div class="bg-[#141414] px-8 py-10 flex flex-col gap-8 group hover:bg-white/[0.03] transition-colors duration-300">
+              <div class="w-14 h-14 rounded-full bg-white/[0.06] border border-white/[0.1] flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6 text-white/50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                  <path d="M12 3l7 4v5c0 5-3.5 9.5-7 11-3.5-1.5-7-6-7-11V7l7-4z"/>
+                  <path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-[14px] font-medium text-white/85 mb-2.5">Human oversight</p>
+                <p class="text-[13px] leading-[1.7] text-white/40">Decisions can be reviewed, approved, or automated based on defined thresholds.</p>
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bg-[#141414] px-8 py-10 flex flex-col gap-8 group hover:bg-white/[0.03] transition-colors duration-300">
+              <div class="w-14 h-14 rounded-full bg-white/[0.06] border border-white/[0.1] flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6 text-white/50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                  <rect x="3" y="3" width="7" height="7" rx="1"/>
+                  <rect x="14" y="3" width="7" height="7" rx="1"/>
+                  <rect x="3" y="14" width="7" height="7" rx="1"/>
+                  <path d="M14 17.5h7M17.5 14v7" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-[14px] font-medium text-white/85 mb-2.5">Rule-based execution</p>
+                <p class="text-[13px] leading-[1.7] text-white/40">Actions follow airline-defined policies and constraints at every step.</p>
+              </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bg-[#141414] px-8 py-10 flex flex-col gap-8 group hover:bg-white/[0.03] transition-colors duration-300">
+              <div class="w-14 h-14 rounded-full bg-white/[0.06] border border-white/[0.1] flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6 text-white/50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                  <path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"/>
+                  <rect x="9" y="3" width="6" height="4" rx="1"/>
+                  <path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-[14px] font-medium text-white/85 mb-2.5">Auditability</p>
+                <p class="text-[13px] leading-[1.7] text-white/40">Every decision and action is traceable for full transparency.</p>
+              </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="bg-[#141414] px-8 py-10 flex flex-col gap-8 group hover:bg-white/[0.03] transition-colors duration-300">
+              <div class="w-14 h-14 rounded-full bg-white/[0.06] border border-white/[0.1] flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6 text-white/50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-[14px] font-medium text-white/85 mb-2.5">Operate at scale</p>
+                <p class="text-[13px] leading-[1.7] text-white/40">Process thousands of decisions across flights in real time.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Footer note -->
+          <p class="mt-8 font-mono text-[10px] uppercase tracking-[1.4px] text-white/20 text-center">
+            Aligned with enterprise security and compliance standards
+          </p>
+        </div>
+
+      </section>
+
+      <!-- gap -->
+      <div class="h-16 bg-[#F7F7F5] border-t border-[#E5E5E2]"></div>
+
+      <!-- Continuously running — split layout -->
+      <section class="relative bg-[#F7F7F5] border-t border-[#E5E5E2] overflow-hidden px-4 md:px-8 lg:px-14 py-16 md:py-20">
+        <div class="flex flex-col lg:flex-row min-h-[480px] border border-[#E5E5E2] overflow-hidden">
+
+          <!-- Left: product visual -->
+          <div class="relative lg:w-[58%] shrink-0 bg-[#0A0F0A] overflow-hidden min-h-[360px] lg:min-h-0">
+            <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_40%_55%,#0C1E14_0%,#060A06_70%)]"></div>
+            <div
+              class="absolute inset-0 opacity-[0.05]"
+              style="background-image: linear-gradient(rgba(255,255,255,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.5) 1px, transparent 1px); background-size: 48px 48px;"
+              aria-hidden="true"
+            ></div>
+
+            <!-- Live monitor widget -->
+            <div class="absolute inset-0 flex items-center justify-center px-10 lg:px-14">
+              <div class="w-full max-w-[380px] space-y-3">
+
+                <div class="flex items-center justify-between mb-5">
+                  <div class="flex items-center gap-2">
+                    <span class="h-1.5 w-1.5 rounded-full bg-[#00CC55] animate-pulse shrink-0"></span>
+                    <span class="font-mono text-[10px] uppercase tracking-[1.4px] text-white/40">System · Live</span>
+                  </div>
+                  <span class="font-mono text-[9px] uppercase tracking-[1px] text-white/25">Updated 2s ago</span>
+                </div>
+
+                <!-- Scan rows -->
+                <div class="space-y-1.5">
+                  <div class="flex items-center justify-between bg-white/[0.04] border border-white/[0.07] px-4 py-2.5">
+                    <span class="font-mono text-[11px] uppercase tracking-[1.2px] text-white/50">AA123</span>
+                    <div class="flex items-center gap-2">
+                      <div class="h-1 w-20 bg-white/10 overflow-hidden"><div class="h-full bg-[#FF4444] animate-pulse" style="width:100%"></div></div>
+                      <span class="font-mono text-[10px] text-[#FF4444]">109%</span>
+                    </div>
+                  </div>
+                  <div class="flex items-center justify-between bg-[#0055FF]/08 border border-[#0055FF]/20 px-4 py-2.5">
+                    <span class="font-mono text-[11px] uppercase tracking-[1.2px] text-white/70">AA456</span>
+                    <div class="flex items-center gap-2">
+                      <div class="h-1 w-20 bg-white/10 overflow-hidden"><div class="h-full bg-[#0055FF]" style="width:66%"></div></div>
+                      <span class="font-mono text-[10px] text-[#0055FF]">66%</span>
+                    </div>
+                  </div>
+                  <div class="flex items-center justify-between bg-white/[0.04] border border-white/[0.07] px-4 py-2.5">
+                    <span class="font-mono text-[11px] uppercase tracking-[1.2px] text-white/50">AA789</span>
+                    <div class="flex items-center gap-2">
+                      <div class="h-1 w-20 bg-white/10 overflow-hidden"><div class="h-full bg-[#CCAA00]" style="width:62%"></div></div>
+                      <span class="font-mono text-[10px] text-[#CCAA00]">62%</span>
+                    </div>
+                  </div>
+                  <div class="flex items-center justify-between bg-white/[0.04] border border-white/[0.07] px-4 py-2.5">
+                    <span class="font-mono text-[11px] uppercase tracking-[1.2px] text-white/50">AA201</span>
+                    <div class="flex items-center gap-2">
+                      <div class="h-1 w-20 bg-white/10 overflow-hidden"><div class="h-full bg-[#00CC88]" style="width:82%"></div></div>
+                      <span class="font-mono text-[10px] text-[#00CC88]">82%</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Status line -->
+                <div class="pt-3 border-t border-white/[0.07] flex items-center justify-between">
+                  <div class="flex items-center gap-2">
+                    <span class="h-1.5 w-1.5 rounded-full bg-[#0055FF] animate-pulse shrink-0"></span>
+                    <span class="font-mono text-[10px] uppercase tracking-[1.2px] text-white/40">2 actions queued</span>
+                  </div>
+                  <span class="font-mono text-[9px] uppercase tracking-[1px] text-white/25">84 flights scanned</span>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: copy -->
+          <div class="flex flex-col justify-center px-10 md:px-14 lg:px-16 py-16 lg:py-0">
+            <p class="font-mono text-[11px] uppercase tracking-[1.6px] text-[#0055FF] mb-5">System behavior</p>
+            <h2 class="font-display text-[clamp(1.9rem,3.5vw,2.75rem)] leading-[1.06] font-light tracking-tight text-[#111111]">
+              Continuously running
+            </h2>
+            <div class="mt-8 space-y-5 max-w-sm">
+              <p class="text-[14px] leading-[1.75] text-[#444444]">
+                Vector continuously evaluates changing conditions across flights.
+              </p>
+              <p class="text-[14px] leading-[1.75] text-[#444444]">
+                It adapts decisions in real time based on demand, capacity, and constraints.
+              </p>
+              <p class="text-[14px] leading-[1.75] text-[#444444]">
+                The system updates actions as new information becomes available.
+              </p>
+            </div>
+            <a href="#contact" class="mt-10 inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[1.2px] text-[#0055FF] hover:gap-3 transition-all duration-200">
+              See it live <svg class="w-3 h-3" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 5h6M5 2l3 3-3 3"/></svg>
+            </a>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-[#E5E5E2] bg-[#FAFAF7] px-4 md:px-8 lg:px-14 py-16">
+      <div class="max-w-none w-full flex flex-col md:flex-row gap-12 md:justify-between md:items-start">
+        <div>
+          <div class="flex items-center gap-3">
+            <span class="h-9 w-9 bg-[#111111] grid place-items-center text-white font-mono text-[10px] tracking-[1.2px] uppercase">Vo</span>
+            <span class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#444444]">Volantio</span>
+          </div>
+          <p class="mt-6 text-sm leading-[22px] text-[#444444] max-w-xs">
+            Revenue execution platform for airlines. Identify, decide, and execute—automatically.
+          </p>
+        </div>
+        <nav class="flex flex-wrap gap-x-12 gap-y-6 font-mono text-[11px] uppercase tracking-[1.2px]">
+          <div class="space-y-4">
+            <p class="text-[#111111]/50">Platform</p>
+            <a href="platform.html" class="block text-[#444444] hover:text-[#0055FF] transition-colors duration-150">Overview</a>
+            <a href="index.html#scenarios" class="block text-[#444444] hover:text-[#0055FF] transition-colors duration-150">Use cases</a>
+            <a href="index.html#enterprise" class="block text-[#444444] hover:text-[#0055FF] transition-colors duration-150">Enterprise</a>
+          </div>
+          <div class="space-y-4">
+            <p class="text-[#111111]/50">Company</p>
+            <a href="#" class="block text-[#444444] hover:text-[#0055FF] transition-colors duration-150">About</a>
+            <a href="#" class="block text-[#444444] hover:text-[#0055FF] transition-colors duration-150">Legal</a>
+          </div>
+        </nav>
+      </div>
+      <p class="mt-16 font-mono text-[10px] uppercase tracking-[1.4px] text-[#444444]/60">
+        &copy; <span id="footer-year"></span> Volantio · Built for airline revenue
+      </p>
+    </footer>
+
+    <script>
+      document.getElementById('footer-year').textContent = new Date().getFullYear();
+
+      // Header scroll effect
+      const header = document.querySelector('[data-header]');
+      if (header) {
+        window.addEventListener('scroll', () => {
+          header.classList.toggle('header-scrolled', window.scrollY > 10);
+        }, { passive: true });
+      }
+
+      // Agent tab switcher
+      const agentTabs   = document.querySelectorAll('.agent-tab');
+      const agentPanels = document.querySelectorAll('.agent-panel');
+
+      function activateAgent(index) {
+        agentTabs.forEach((tab, i) => {
+          const bar   = tab.querySelector('.agent-tab-bar');
+          const dot   = tab.querySelector('.agent-tab-dot');
+          const label = tab.querySelector('.agent-tab-label');
+          const active = i === index;
+          bar.style.backgroundColor   = active ? '#0055FF' : 'transparent';
+          dot.style.backgroundColor   = active ? '#0055FF' : '#444444';
+          label.style.color           = active ? '#0055FF' : '#444444';
+        });
+        agentPanels.forEach((panel, i) => {
+          const active = i === index;
+          panel.style.opacity       = active ? '1'    : '0';
+          panel.style.pointerEvents = active ? 'auto' : 'none';
+        });
+      }
+
+      agentTabs.forEach(tab => {
+        tab.addEventListener('click', () => activateAgent(Number(tab.dataset.agent)));
+      });
+
+      window.addEventListener('load', () => activateAgent(0));
+    </script>
+
+  </body>
+</html>

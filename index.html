@@ -1,0 +1,1313 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Volantio — Next-Gen Development Studio</title>
+    <meta
+      name="description"
+      content="Volantio: compare plans, ship faster, and run a unified development studio on one glass-native surface."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@200;400&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              nova: {
+                primary: "#0055FF",
+                tertiary: "#640AFF",
+                surface: "#FAFAF7",
+                border: "#E5E5E2",
+                ink: "#111111",
+                muted: "#444444",
+              },
+            },
+            fontFamily: {
+              display: ["Fraunces", "Georgia", "serif"],
+              sans: ["Inter", "system-ui", "sans-serif"],
+              mono: ['"JetBrains Mono"', "monospace"],
+            },
+            boxShadow: {
+              card: "0 1px 2px rgba(0,0,0,0.05)",
+              lift:
+                "0 20px 25px -5px rgba(0,0,0,0.1), 0 8px 10px -6px rgba(0,0,0,0.1)",
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="bg-white text-[#111111] font-sans font-light antialiased overflow-x-hidden">
+    <!-- Grain overlay -->
+    <div class="fixed inset-0 pointer-events-none z-[60] grain opacity-[0.35]" aria-hidden="true"></div>
+
+    <header
+      class="fixed top-0 left-0 right-0 z-50 glass-header border-b border-[#E5E5E2]/80 transition-all duration-500 ease-[cubic-bezier(0.4,0,1,1)]"
+      data-header
+    >
+      <div
+        class="max-w-none w-full px-8 md:px-10 lg:px-14 py-6 flex items-center justify-between gap-8"
+      >
+        <a href="#" class="flex items-center gap-3 group">
+          <span
+            class="h-10 w-10 bg-[#111111] grid place-items-center text-white font-mono text-[10px] tracking-[1.2px] uppercase shrink-0"
+            aria-hidden="true"
+            >Vo</span
+          >
+          <span class="font-mono text-xs tracking-[1.2px] uppercase text-[#444444] group-hover:text-[#111111] transition-colors duration-150"
+            >Volantio</span
+          >
+        </a>
+        <nav class="hidden lg:flex items-center gap-10" aria-label="Primary">
+          <a href="platform.html" class="nav-link font-mono text-xs tracking-[1.2px] uppercase text-[#444444] hover:text-[#0055FF] transition-colors duration-150"
+            >Platform</a
+          >
+          <a href="#scenarios" class="nav-link font-mono text-xs tracking-[1.2px] uppercase text-[#444444] hover:text-[#0055FF] transition-colors duration-150"
+            >Industries</a
+          >
+          <a href="#features" class="nav-link font-mono text-xs tracking-[1.2px] uppercase text-[#444444] hover:text-[#0055FF] transition-colors duration-150"
+            >Case studies</a
+          >
+          <a href="#" class="nav-link font-mono text-xs tracking-[1.2px] uppercase text-[#444444] hover:text-[#0055FF] transition-colors duration-150"
+            >Resources</a
+          >
+        </nav>
+        <div class="flex items-center gap-3">
+          <a
+            href="#contact"
+            class="inline-flex font-mono text-xs tracking-[1.2px] uppercase text-white bg-[#111111] px-6 py-5 border-0 hover:bg-[#0055FF] transition-colors duration-300"
+            >Book a demo</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <main id="trial">
+      <!-- Hero -->
+      <!-- Hero top: centered copy + trust strip -->
+      <section
+        class="relative w-full pt-40 pb-14 px-4 md:px-8 lg:px-14 bg-white overflow-hidden hero-section border-t border-[#E5E5E2]"
+      >
+        <div
+          class="absolute inset-0 bg-gradient-to-b from-[#FAFAF7] to-white pointer-events-none"
+          aria-hidden="true"
+        ></div>
+        <div
+          class="absolute -top-32 right-[-20%] w-[70vmin] h-[70vmin] rounded-full opacity-40 blur-3xl pointer-events-none bg-gradient-to-br from-[#0055FF]/35 via-[#640AFF]/20 to-transparent"
+          aria-hidden="true"
+        ></div>
+        <div
+          class="absolute bottom-[-10%] left-[-15%] w-[55vmin] h-[55vmin] opacity-30 blur-3xl pointer-events-none bg-gradient-to-br from-[#E5E5E2] to-transparent"
+          aria-hidden="true"
+        ></div>
+
+        <!-- Centered copy -->
+        <div class="relative z-10 max-w-2xl mx-auto text-center space-y-8 reveal-hero">
+          <p class="font-mono text-[12px] leading-4 uppercase tracking-[1.2px] text-[#444444]">Vector</p>
+          <h1 class="font-display text-[clamp(2.75rem,5.5vw,4.5rem)] leading-[1.02] tracking-[-0.025em] font-light text-[#111111]">
+            Turn airline demand into
+            <span class="text-[#0055FF] italic">revenue</span>.
+          </h1>
+          <p class="text-base leading-[26px] text-[#444444] max-w-lg mx-auto">
+            Vector identifies and executes revenue opportunities after booking—so teams can act faster and capture more value from every flight.
+          </p>
+          <div class="flex flex-wrap gap-4 items-center justify-center pt-2">
+            <a href="#pricing" class="btn-primary inline-flex font-mono text-xs tracking-[1.2px] uppercase text-white bg-[#111111] px-[20px] py-5 hover:bg-[#0055FF] transition-colors duration-300">
+              Book a demo
+            </a>
+            <a href="#studio" class="inline-flex font-mono text-xs tracking-[1.2px] uppercase text-[#666666] px-[20px] py-5 border border-[#E5E5E2] hover:text-[#111111] hover:border-[#111111]/30 transition-all duration-300">
+              See how it works
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Hero widget band: full-bleed tinted -->
+      <section class="relative w-full border-b border-[#E5E5E2] bg-[#FAFAF7] overflow-hidden" style="min-height:460px;">
+        <div class="absolute inset-0 bg-gradient-to-br from-[#0055FF]/8 via-transparent to-[#640AFF]/8 pointer-events-none" aria-hidden="true"></div>
+        <div class="absolute bottom-[-10%] left-[-15%] w-[55vmin] h-[55vmin] opacity-20 blur-3xl pointer-events-none bg-gradient-to-br from-[#E5E5E2] to-transparent" aria-hidden="true"></div>
+        <div class="relative z-10 flex items-center justify-center py-16 px-4 reveal-hero-card">
+          <div class="gradient-shell w-full max-w-[380px] p-[1px] bg-gradient-to-br from-[rgb(229,229,226)] to-transparent shadow-lift">
+              <div
+                class="glass-panel relative bg-white/90 backdrop-blur-xl border border-white/70 p-5 space-y-4"
+              >
+                <div class="flex items-center justify-between gap-3">
+                  <div>
+                    <p class="font-mono text-[10px] leading-4 uppercase tracking-[1.2px] text-[#444444]">
+                      Vector
+                    </p>
+                    <p class="mt-1 font-display text-base leading-tight font-light">
+                      Live decision flow
+                    </p>
+                  </div>
+                  <span
+                    class="shrink-0 h-2 w-2 rounded-full bg-[#0055FF] animate-pulse"
+                    aria-hidden="true"
+                  ></span>
+                </div>
+                <div class="h-72 rounded-none bg-[#FAFAF7] border border-[#E5E5E2] overflow-hidden flex flex-col inner-glow relative">
+                  <div
+                    class="absolute inset-0 bg-gradient-to-br from-[#0055FF]/10 via-transparent to-[#640AFF]/10 pointer-events-none"
+                  ></div>
+                  <div
+                    class="relative z-10 flex-1 w-full overflow-y-auto p-3 text-left flex flex-col gap-3"
+                    role="region"
+                    aria-label="Decision flow sequence"
+                  >
+                    <div class="flex flex-col gap-3" role="list" aria-label="Messages">
+                      <article
+                        class="hero-flow-turn hero-flow-turn--left self-start max-w-full flex flex-col gap-1"
+                        role="listitem"
+                        aria-labelledby="hero-flow-msg-1-role"
+                      >
+                        <span
+                          id="hero-flow-msg-1-role"
+                          class="hero-flow-role"
+                          >SYSTEM</span
+                        >
+                        <div class="hero-flow-bubble hero-flow-bubble--system">
+                          Flight AA123 is overbooked by 14 passengers
+                        </div>
+                      </article>
+
+                      <article
+                        class="hero-flow-turn hero-flow-turn--left self-start max-w-full flex flex-col gap-1"
+                        role="listitem"
+                        aria-labelledby="hero-flow-msg-2-role"
+                      >
+                        <span
+                          id="hero-flow-msg-2-role"
+                          class="hero-flow-role"
+                          >VECTOR</span
+                        >
+                        <div class="hero-flow-bubble hero-flow-bubble--vector">
+                          I’ve identified 3 alternative flights with available capacity
+                        </div>
+                      </article>
+
+                      <article
+                        class="hero-flow-turn hero-flow-turn--left self-start max-w-full flex flex-col gap-1"
+                        role="listitem"
+                        aria-labelledby="hero-flow-msg-3-role"
+                      >
+                        <span
+                          id="hero-flow-msg-3-role"
+                          class="hero-flow-role"
+                          >VECTOR</span
+                        >
+                        <div class="hero-flow-bubble hero-flow-bubble--vector">
+                          Reallocating 12 flexible passengers to AA456 and AA789
+                        </div>
+                      </article>
+
+                      <article
+                        class="hero-flow-turn hero-flow-turn--right self-end mt-1 max-w-[13rem] flex flex-col gap-1 items-end text-right"
+                        role="listitem"
+                        aria-labelledby="hero-flow-msg-4-role"
+                      >
+                        <span
+                          id="hero-flow-msg-4-role"
+                          class="hero-flow-role hero-flow-role--human"
+                          >HUMAN</span
+                        >
+                        <div class="hero-flow-bubble hero-flow-bubble--human">What's the expected impact?</div>
+                      </article>
+
+                      <article
+                        class="hero-flow-turn hero-flow-turn--left self-start max-w-full flex flex-col gap-1"
+                        role="listitem"
+                        aria-labelledby="hero-flow-msg-5-role"
+                      >
+                        <span
+                          id="hero-flow-msg-5-role"
+                          class="hero-flow-role"
+                          >VECTOR</span
+                        >
+                        <div class="hero-flow-bubble hero-flow-bubble--vector">
+                          Estimated revenue recovery: +$18,200
+                        </div>
+                      </article>
+
+                      <article
+                        class="hero-flow-turn hero-flow-turn--left self-start max-w-full flex flex-col gap-1"
+                        role="listitem"
+                        aria-labelledby="hero-flow-msg-6-role"
+                      >
+                        <span
+                          id="hero-flow-msg-6-role"
+                          class="hero-flow-role"
+                          >VECTOR</span
+                        >
+                        <div class="hero-flow-bubble hero-flow-bubble--vector">
+                          Reducing check-in congestion by 22%
+                        </div>
+                      </article>
+
+                      <article
+                        class="hero-flow-turn hero-flow-turn--right self-end mt-1 max-w-[13rem] flex flex-col gap-1 items-end text-right"
+                        role="listitem"
+                        aria-labelledby="hero-flow-msg-7-role"
+                      >
+                        <span
+                          id="hero-flow-msg-7-role"
+                          class="hero-flow-role hero-flow-role--human"
+                          >HUMAN</span
+                        >
+                        <div class="hero-flow-bubble hero-flow-bubble--human">Proceed</div>
+                      </article>
+
+                      <article
+                        class="hero-flow-turn hero-flow-turn--left self-start max-w-full flex flex-col gap-1"
+                        role="listitem"
+                        aria-labelledby="hero-flow-msg-8-role"
+                      >
+                        <span
+                          id="hero-flow-msg-8-role"
+                          class="hero-flow-role"
+                          >VECTOR</span
+                        >
+                        <div class="hero-flow-bubble hero-flow-bubble--vector hero-flow-bubble--emphasis">
+                          Execution ready
+                        </div>
+                      </article>
+                    </div>
+
+                    <div
+                      class="flex flex-wrap gap-3 pt-3 mt-1 border-t border-[#E5E5E2]"
+                      role="group"
+                      aria-label="Plan actions"
+                    >
+                      <button
+                        type="button"
+                        class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#444444]/90 px-3 py-1.5 border border-[#E5E5E2] bg-white/80 shadow-sm hover:border-[#111111]/25 transition-colors duration-150"
+                      >
+                        Review plan
+                      </button>
+                      <button
+                        type="button"
+                        class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#444444]/90 px-3 py-1.5 border border-[#E5E5E2] bg-white/80 shadow-sm hover:border-[#0055FF]/40 transition-colors duration-150"
+                      >
+                        Execute
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trust strip -->
+      <div class="relative z-10 border-t border-b border-[#E5E5E2] py-8 bg-white reveal-hero">
+        <p class="font-mono text-[10px] uppercase tracking-[1.6px] text-[#444444]/60 text-center mb-7">Trusted by leading airlines</p>
+        <div class="flex flex-wrap items-center justify-center gap-x-12 gap-y-4 px-4 md:px-8 lg:px-14">
+          <span class="font-mono text-[12px] uppercase tracking-[1.6px] text-[#444444]/70 hover:text-[#111111] transition-colors duration-150">Emirates</span>
+          <span class="w-px h-4 bg-[#E5E5E2] hidden sm:block" aria-hidden="true"></span>
+          <span class="font-mono text-[12px] uppercase tracking-[1.6px] text-[#444444]/70 hover:text-[#111111] transition-colors duration-150">Lufthansa</span>
+          <span class="w-px h-4 bg-[#E5E5E2] hidden sm:block" aria-hidden="true"></span>
+          <span class="font-mono text-[12px] uppercase tracking-[1.6px] text-[#444444]/70 hover:text-[#111111] transition-colors duration-150">Singapore Airlines</span>
+          <span class="w-px h-4 bg-[#E5E5E2] hidden sm:block" aria-hidden="true"></span>
+          <span class="font-mono text-[12px] uppercase tracking-[1.6px] text-[#444444]/70 hover:text-[#111111] transition-colors duration-150">Qatar Airways</span>
+          <span class="w-px h-4 bg-[#E5E5E2] hidden sm:block" aria-hidden="true"></span>
+          <span class="font-mono text-[12px] uppercase tracking-[1.6px] text-[#444444]/70 hover:text-[#111111] transition-colors duration-150">Air France</span>
+        </div>
+      </div>
+
+      <!-- Studio band (How it works) -->
+      <section
+        id="studio"
+        class="relative py-16 md:py-20 px-4 md:px-8 lg:px-14 border-y border-[#E5E5E2] bg-[#FAFAF7]"
+      >
+        <div class="max-w-none w-full mx-auto">
+          <!-- Section header -->
+          <div class="mb-10 reveal-up">
+            <p class="font-mono text-[12px] leading-4 uppercase tracking-[1.2px] text-[#444444]">
+              How it works
+            </p>
+            <h2 class="mt-3 font-display text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.05] tracking-tight font-light">
+              From detection to execution—without manual coordination
+            </h2>
+          </div>
+          <!-- 3-panel grid -->
+          <div class="grid md:grid-cols-3 gap-4 md:gap-6 reveal-stagger">
+
+            <!-- Panel 1 -->
+            <article class="studio-tile flex flex-col">
+              <div class="w-full bg-white border border-[#E5E5E2] overflow-hidden shadow-card" style="height:340px;">
+                <div class="w-full h-full bg-gradient-to-br from-[#FAFAF7] to-white relative flex items-center justify-center p-6">
+                  <div class="absolute inset-0 bg-gradient-to-br from-[#0055FF]/5 to-transparent pointer-events-none"></div>
+                  <div class="relative w-full space-y-2">
+                    <div class="h-2 w-3/4 bg-[#E5E5E2]"></div>
+                    <div class="h-2 w-1/2 bg-[#E5E5E2]"></div>
+                    <div class="mt-4 h-10 w-full border border-[#E5E5E2] bg-white/80 flex items-center px-3 gap-2">
+                      <span class="h-2 w-2 rounded-full bg-[#0055FF] shrink-0"></span>
+                      <span class="h-1.5 w-2/3 bg-[#E5E5E2] block"></span>
+                    </div>
+                    <div class="h-10 w-full border border-[#E5E5E2] bg-white/80 flex items-center px-3 gap-2">
+                      <span class="h-2 w-2 rounded-full bg-[#E5E5E2] shrink-0"></span>
+                      <span class="h-1.5 w-1/2 bg-[#E5E5E2] block"></span>
+                    </div>
+                    <div class="h-10 w-full border border-[#E5E5E2] bg-white/80 flex items-center px-3 gap-2">
+                      <span class="h-2 w-2 rounded-full bg-[#E5E5E2] shrink-0"></span>
+                      <span class="h-1.5 w-3/5 bg-[#E5E5E2] block"></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="pt-4 flex items-start gap-2.5">
+                <span class="mt-0.5 shrink-0 h-3 w-3 bg-[#0055FF]" aria-hidden="true"></span>
+                <p class="text-[14px] leading-[22px] text-[#444444]">
+                  <strong class="text-[#111111] font-medium">Identify opportunities.</strong>
+                  Continuously analyzes booking data and demand signals to detect revenue opportunities across flights.
+                </p>
+              </div>
+            </article>
+
+            <!-- Panel 2 -->
+            <article class="studio-tile flex flex-col">
+              <div class="w-full bg-white border border-[#E5E5E2] overflow-hidden shadow-card" style="height:340px;">
+                <div class="w-full h-full bg-gradient-to-br from-[#FAFAF7] to-white relative flex flex-col justify-end p-5 gap-2">
+                  <div class="absolute inset-0 bg-gradient-to-br from-[#640AFF]/4 to-transparent pointer-events-none"></div>
+                  <div class="relative self-start max-w-[78%] border border-[#E5E5E2] bg-white px-3 py-2 border-l-2 border-l-[#0055FF] shadow-card">
+                    <span class="font-mono text-[9px] uppercase tracking-[1.2px] text-[#444444]/50 block">Vector</span>
+                    <span class="text-[11px] text-[#444444] leading-snug">Recommending reallocation of 12 passengers</span>
+                  </div>
+                  <div class="relative self-end max-w-[60%] border border-[#111111]/20 bg-[#FAFAF7] px-3 py-2 shadow-card">
+                    <span class="font-mono text-[9px] uppercase tracking-[1.2px] text-[#444444]/50 block">Human</span>
+                    <span class="text-[11px] text-[#111111] leading-snug">Proceed</span>
+                  </div>
+                  <div class="relative self-start max-w-[78%] border border-[#E5E5E2] bg-white px-3 py-2 border-l-2 border-l-[#0055FF] shadow-card">
+                    <span class="font-mono text-[9px] uppercase tracking-[1.2px] text-[#444444]/50 block">Vector</span>
+                    <span class="text-[11px] text-[#444444] leading-snug">Ready to execute</span>
+                  </div>
+                </div>
+              </div>
+              <div class="pt-4 flex items-start gap-2.5">
+                <span class="mt-0.5 shrink-0 h-3 w-3 bg-[#640AFF]" aria-hidden="true"></span>
+                <p class="text-[14px] leading-[22px] text-[#444444]">
+                  <strong class="text-[#111111] font-medium">Recommend the best action.</strong>
+                  Evaluates possible scenarios and selects the most effective action based on defined rules.
+                </p>
+              </div>
+            </article>
+
+            <!-- Panel 3 -->
+            <article class="studio-tile flex flex-col">
+              <div class="w-full bg-white border border-[#E5E5E2] overflow-hidden shadow-card" style="height:340px;">
+                <div class="w-full h-full bg-gradient-to-br from-[#FAFAF7] to-white relative p-5">
+                  <div class="absolute inset-0 bg-gradient-to-br from-[#0055FF]/5 to-transparent pointer-events-none"></div>
+                  <div class="relative space-y-3">
+                    <div class="flex justify-between items-center">
+                      <span class="font-mono text-[9px] uppercase tracking-[1.2px] text-[#444444]/60">Revenue recovery</span>
+                      <span class="font-mono text-[10px] text-[#0055FF] font-medium">+$18,200</span>
+                    </div>
+                    <div class="h-1.5 w-full bg-[#E5E5E2]">
+                      <div class="h-full bg-[#0055FF]" style="width:74%"></div>
+                    </div>
+                    <div class="flex justify-between items-center mt-3">
+                      <span class="font-mono text-[9px] uppercase tracking-[1.2px] text-[#444444]/60">Congestion reduced</span>
+                      <span class="font-mono text-[10px] text-[#444444]">22%</span>
+                    </div>
+                    <div class="h-1.5 w-full bg-[#E5E5E2]">
+                      <div class="h-full bg-[#444444]/30" style="width:22%"></div>
+                    </div>
+                    <div class="mt-4 border border-[#0055FF]/30 bg-white px-3 py-2 flex items-center gap-2">
+                      <span class="h-2 w-2 rounded-full bg-[#0055FF] animate-pulse shrink-0"></span>
+                      <span class="font-mono text-[9px] uppercase tracking-[1.2px] text-[#0055FF]">Execution complete</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="pt-4 flex items-start gap-2.5">
+                <span class="mt-0.5 shrink-0 h-3 w-3 bg-[#111111]" aria-hidden="true"></span>
+                <p class="text-[14px] leading-[22px] text-[#444444]">
+                  <strong class="text-[#111111] font-medium">Execute at scale.</strong>
+                  Applies decisions automatically or with approval—ensuring consistent outcomes across operations.
+                </p>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Stats band -->
+      <section class="relative bg-[#FAFAF7] border-b border-[#E5E5E2] py-16 px-4 md:px-8 lg:px-14">
+        <div class="max-w-none w-full mx-auto flex flex-col items-center gap-10">
+
+          <!-- Stats row -->
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-0 w-full max-w-3xl">
+
+            <!-- Stat 1 -->
+            <div class="flex-1 flex flex-col items-center text-center px-10 py-2">
+              <p class="font-display text-[clamp(2.4rem,5vw,3.5rem)] leading-none font-light tracking-tight text-[#111111]">&lt;2s</p>
+              <p class="mt-2 font-mono text-[11px] uppercase tracking-[1.2px] text-[#888888]">Average decision time</p>
+            </div>
+
+            <span class="hidden sm:block w-px h-12 bg-[#E5E5E2]" aria-hidden="true"></span>
+
+            <!-- Stat 2 -->
+            <div class="flex-1 flex flex-col items-center text-center px-10 py-2">
+              <p class="font-display text-[clamp(2.4rem,5vw,3.5rem)] leading-none font-light tracking-tight text-[#111111]">$18M+</p>
+              <p class="mt-2 font-mono text-[11px] uppercase tracking-[1.2px] text-[#888888]">Revenue recovered</p>
+            </div>
+
+            <span class="hidden sm:block w-px h-12 bg-[#E5E5E2]" aria-hidden="true"></span>
+
+            <!-- Stat 3 -->
+            <div class="flex-1 flex flex-col items-center text-center px-10 py-2">
+              <p class="font-display text-[clamp(2.4rem,5vw,3.5rem)] leading-none font-light tracking-tight text-[#111111]">10K+</p>
+              <p class="mt-2 font-mono text-[11px] uppercase tracking-[1.2px] text-[#888888]">Flights optimized</p>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Impact proof -->
+      <section id="features" class="relative py-24 md:py-32 px-4 md:px-8 lg:px-14 bg-white">
+        <div class="max-w-none w-full mx-auto">
+          <div class="max-w-2xl mb-14 md:mb-20 reveal-up">
+            <p class="font-mono text-[12px] uppercase tracking-[1.2px] text-[#444444]">
+              Results · Proof
+            </p>
+            <h2 class="mt-4 font-display text-[clamp(2rem,4vw,3rem)] leading-[1.05] font-light tracking-tight">
+              Proven impact across airline operations
+            </h2>
+            <p class="mt-4 text-base leading-[26px] text-[#444444] max-w-xl">
+              Airlines use Vector to capture missed revenue by reallocating demand across flights in real time.
+            </p>
+          </div>
+          <!-- Horizontal scroll track: 2 rows, big spacious cards -->
+          <div class="space-y-4 reveal-grid -mx-4 md:-mx-8 lg:-mx-14">
+
+            <!-- Row 1 — starts flush with section padding -->
+            <div class="flex gap-4 overflow-x-auto scrollbar-none px-4 md:px-8 lg:px-14 snap-x snap-mandatory">
+
+              <!-- Card R1-1 -->
+              <article class="bg-white border border-[#E5E5E2] shadow-card flex overflow-hidden shrink-0 w-[560px] h-[260px] snap-start">
+                <div class="w-[220px] shrink-0 bg-gradient-to-b from-[#C8C8C4] via-[#B0B0AC] to-[#989894] relative overflow-hidden">
+                  <div class="absolute inset-0 bg-gradient-to-r from-transparent to-white/5"></div>
+                </div>
+                <div class="px-8 py-7 flex flex-col justify-between flex-1 min-w-0">
+                  <div class="space-y-4">
+                    <div class="flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full bg-[#CC0000]" aria-hidden="true"></span>
+                      <p class="font-mono text-[11px] tracking-[1.8px] uppercase text-[#111111] font-semibold">Emirates</p>
+                    </div>
+                    <p class="text-[14px] leading-[1.7] text-[#222222]">"Vector changed how we respond to demand shifts after booking. Decisions that took hours now happen in minutes."</p>
+                  </div>
+                  <div class="mt-5 pt-4 border-t border-[#E5E5E2]">
+                    <p class="text-[13px] text-[#111111] font-medium">Sarah Al-Mansouri</p>
+                    <p class="text-[11px] text-[#888888] mt-0.5">VP Revenue Management</p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Card R1-2 -->
+              <article class="bg-white border border-[#E5E5E2] shadow-card flex overflow-hidden shrink-0 w-[560px] h-[260px] snap-start">
+                <div class="w-[220px] shrink-0 bg-gradient-to-b from-[#B8C8D8] via-[#9AAEC4] to-[#8098B0] relative overflow-hidden">
+                  <div class="absolute inset-0 bg-gradient-to-r from-transparent to-white/5"></div>
+                </div>
+                <div class="px-8 py-7 flex flex-col justify-between flex-1 min-w-0">
+                  <div class="space-y-4">
+                    <div class="flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full bg-[#0033A0]" aria-hidden="true"></span>
+                      <p class="font-mono text-[11px] tracking-[1.8px] uppercase text-[#111111] font-semibold">Singapore Airlines</p>
+                    </div>
+                    <p class="text-[14px] leading-[1.7] text-[#222222]">"Vector is the A to Z of post-booking revenue optimisation—detect, recommend, execute. The results spoke immediately."</p>
+                  </div>
+                  <div class="mt-5 pt-4 border-t border-[#E5E5E2]">
+                    <p class="text-[13px] text-[#111111] font-medium">James Tan</p>
+                    <p class="text-[11px] text-[#888888] mt-0.5">Director, Network Operations</p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Card R1-3 -->
+              <article class="bg-white border border-[#E5E5E2] shadow-card flex overflow-hidden shrink-0 w-[560px] h-[260px] snap-start">
+                <div class="w-[220px] shrink-0 bg-gradient-to-b from-[#D4C4A8] via-[#BCA888] to-[#A89070] relative overflow-hidden">
+                  <div class="absolute inset-0 bg-gradient-to-r from-transparent to-white/5"></div>
+                </div>
+                <div class="px-8 py-7 flex flex-col justify-between flex-1 min-w-0">
+                  <div class="space-y-4">
+                    <div class="flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full bg-[#111111]" aria-hidden="true"></span>
+                      <p class="font-mono text-[11px] tracking-[1.8px] uppercase text-[#111111] font-semibold">Lufthansa Group</p>
+                    </div>
+                    <p class="text-[14px] leading-[1.7] text-[#222222]">"Reallocated demand and captured missed revenue across post-booking workflows. The scale of impact was immediate."</p>
+                  </div>
+                  <div class="mt-5 pt-4 border-t border-[#E5E5E2]">
+                    <p class="text-[13px] text-[#111111] font-medium">Klaus Weber</p>
+                    <p class="text-[11px] text-[#888888] mt-0.5">Head of Yield Management</p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Card R1-4 -->
+              <article class="bg-white border border-[#E5E5E2] shadow-card flex overflow-hidden shrink-0 w-[560px] h-[260px] snap-start">
+                <div class="w-[220px] shrink-0 bg-gradient-to-b from-[#C0B8D4] via-[#A8A0C0] to-[#9088A8] relative overflow-hidden">
+                  <div class="absolute inset-0 bg-gradient-to-r from-transparent to-white/5"></div>
+                </div>
+                <div class="px-8 py-7 flex flex-col justify-between flex-1 min-w-0">
+                  <div class="space-y-4">
+                    <div class="flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full bg-[#5C0632]" aria-hidden="true"></span>
+                      <p class="font-mono text-[11px] tracking-[1.8px] uppercase text-[#111111] font-semibold">Qatar Airways</p>
+                    </div>
+                    <p class="text-[14px] leading-[1.7] text-[#222222]">"Vector surfaces the right actions and executes them—without requiring manual coordination across teams."</p>
+                  </div>
+                  <div class="mt-5 pt-4 border-t border-[#E5E5E2]">
+                    <p class="text-[13px] text-[#111111] font-medium">Omar Al-Rashid</p>
+                    <p class="text-[11px] text-[#888888] mt-0.5">Head of Digital Transformation</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Row 2 — offset left so a partial card peeks from the left edge -->
+            <div class="flex gap-4 overflow-x-auto scrollbar-none snap-x snap-mandatory" style="padding-left: 0; margin-left: -200px; padding-right: 56px;">
+
+              <!-- Partial peek card (decorative, non-interactive overflow) -->
+              <div class="shrink-0 w-[200px] h-[260px] bg-white border border-[#E5E5E2] shadow-card overflow-hidden pointer-events-none select-none" aria-hidden="true">
+                <div class="w-full h-full bg-gradient-to-b from-[#D8D4C8] to-[#C0BC AC]"></div>
+              </div>
+
+              <!-- Card R2-1 -->
+              <article class="bg-white border border-[#E5E5E2] shadow-card flex overflow-hidden shrink-0 w-[560px] h-[260px] snap-start">
+                <div class="w-[220px] shrink-0 bg-gradient-to-b from-[#B8C4B8] via-[#9CB09C] to-[#84987E] relative overflow-hidden">
+                  <div class="absolute inset-0 bg-gradient-to-r from-transparent to-white/5"></div>
+                </div>
+                <div class="px-8 py-7 flex flex-col justify-between flex-1 min-w-0">
+                  <div class="space-y-4">
+                    <div class="flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full bg-[#002395]" aria-hidden="true"></span>
+                      <p class="font-mono text-[11px] tracking-[1.8px] uppercase text-[#111111] font-semibold">Air France</p>
+                    </div>
+                    <p class="text-[14px] leading-[1.7] text-[#222222]">"Vector has made post-booking revenue recovery measurable and repeatable across teams and countries."</p>
+                  </div>
+                  <div class="mt-5 pt-4 border-t border-[#E5E5E2]">
+                    <p class="text-[13px] text-[#111111] font-medium">Ilaria Demont</p>
+                    <p class="text-[11px] text-[#888888] mt-0.5">Director, Revenue Strategy</p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Card R2-2 -->
+              <article class="bg-white border border-[#E5E5E2] shadow-card flex overflow-hidden shrink-0 w-[560px] h-[260px] snap-start">
+                <div class="w-[220px] shrink-0 bg-gradient-to-b from-[#C8B8A8] via-[#B0A090] to-[#988878] relative overflow-hidden">
+                  <div class="absolute inset-0 bg-gradient-to-r from-transparent to-white/5"></div>
+                </div>
+                <div class="px-8 py-7 flex flex-col justify-between flex-1 min-w-0">
+                  <div class="space-y-4">
+                    <div class="flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full bg-[#E31837]" aria-hidden="true"></span>
+                      <p class="font-mono text-[11px] tracking-[1.8px] uppercase text-[#111111] font-semibold">Turkish Airlines</p>
+                    </div>
+                    <p class="text-[14px] leading-[1.7] text-[#222222]">"With Vector, our team spends less time on manual reallocation and more time on strategy that matters."</p>
+                  </div>
+                  <div class="mt-5 pt-4 border-t border-[#E5E5E2]">
+                    <p class="text-[13px] text-[#111111] font-medium">Mehmet Yilmaz</p>
+                    <p class="text-[11px] text-[#888888] mt-0.5">Revenue Operations Lead</p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Card R2-3 -->
+              <article class="bg-white border border-[#E5E5E2] shadow-card flex overflow-hidden shrink-0 w-[560px] h-[260px] snap-start">
+                <div class="w-[220px] shrink-0 bg-gradient-to-b from-[#A8B8C8] via-[#90A4B8] to-[#7890A4] relative overflow-hidden">
+                  <div class="absolute inset-0 bg-gradient-to-r from-transparent to-white/5"></div>
+                </div>
+                <div class="px-8 py-7 flex flex-col justify-between flex-1 min-w-0">
+                  <div class="space-y-4">
+                    <div class="flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full bg-[#00A1E4]" aria-hidden="true"></span>
+                      <p class="font-mono text-[11px] tracking-[1.8px] uppercase text-[#111111] font-semibold">KLM Royal Dutch</p>
+                    </div>
+                    <p class="text-[14px] leading-[1.7] text-[#222222]">"The speed of Vector's recommendations gave us confidence to act earlier and more often than before."</p>
+                  </div>
+                  <div class="mt-5 pt-4 border-t border-[#E5E5E2]">
+                    <p class="text-[13px] text-[#111111] font-medium">Anke de Vries</p>
+                    <p class="text-[11px] text-[#888888] mt-0.5">SVP Commercial Strategy</p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Card R2-4 -->
+              <article class="bg-white border border-[#E5E5E2] shadow-card flex overflow-hidden shrink-0 w-[560px] h-[260px] snap-start">
+                <div class="w-[220px] shrink-0 bg-gradient-to-b from-[#D4C4B4] via-[#C0ACA0] to-[#AC988C] relative overflow-hidden">
+                  <div class="absolute inset-0 bg-gradient-to-r from-transparent to-white/5"></div>
+                </div>
+                <div class="px-8 py-7 flex flex-col justify-between flex-1 min-w-0">
+                  <div class="space-y-4">
+                    <div class="flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full bg-[#C8962A]" aria-hidden="true"></span>
+                      <p class="font-mono text-[11px] tracking-[1.8px] uppercase text-[#111111] font-semibold">Etihad Airways</p>
+                    </div>
+                    <p class="text-[14px] leading-[1.7] text-[#222222]">"Vector brought a level of precision and speed to our revenue workflows that we hadn't seen before."</p>
+                  </div>
+                  <div class="mt-5 pt-4 border-t border-[#E5E5E2]">
+                    <p class="text-[13px] text-[#111111] font-medium">Fatima Al-Hosani</p>
+                    <p class="text-[11px] text-[#888888] mt-0.5">Chief Revenue Officer</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Bottom stats bar -->
+          <div class="mt-8 pt-6 border-t border-[#E5E5E2] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+            <div class="flex flex-wrap items-center gap-5">
+              <span class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#444444]/70">Trusted by leading airlines</span>
+              <span class="w-px h-3 bg-[#E5E5E2] hidden sm:block" aria-hidden="true"></span>
+              <span class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#444444]/70">10+ years industry expertise</span>
+              <span class="w-px h-3 bg-[#E5E5E2] hidden sm:block" aria-hidden="true"></span>
+              <span class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#0055FF]">+$18M revenue unlocked through post-booking optimization</span>
+            </div>
+            <a href="#" class="inline-flex items-center gap-1.5 font-mono text-xs tracking-[1.2px] uppercase text-[#111111] border border-[#E5E5E2] px-4 py-2.5 hover:border-[#0055FF]/40 hover:text-[#0055FF] transition-all duration-150 shrink-0">
+              Read all stories
+              <svg class="w-3 h-3" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 5h6M5 2l3 3-3 3"/></svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Product depth split section -->
+      <section id="scenarios" class="relative border-t border-[#E5E5E2] bg-white overflow-hidden px-4 md:px-8 lg:px-14 py-16 md:py-20">
+        <div class="flex flex-col lg:flex-row gap-8 lg:gap-12" style="min-height: 560px;">
+
+          <!-- Left: scenario visuals (one visible at a time) -->
+          <div class="lg:w-[58%] shrink-0 relative overflow-hidden min-h-[420px] lg:min-h-0">
+
+            <!-- Panel 0: Demand balancing — flight fill bars with reallocation arrows -->
+            <div class="scenario-panel absolute inset-0 bg-[#0B160B] transition-opacity duration-500" data-panel="0">
+              <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_25%_55%,#162A16_0%,#080E08_70%)]"></div>
+              <div class="absolute inset-0 flex items-center justify-center px-10 lg:px-16">
+                <div class="w-full max-w-[440px] space-y-4">
+
+                  <!-- Header -->
+                  <div class="flex items-center justify-between mb-6">
+                    <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#44DD88] animate-pulse"></span><span class="font-mono text-[10px] uppercase tracking-[1.8px] text-white/40">Demand analysis · Live</span></div>
+                    <span class="font-mono text-[9px] text-white/25 border border-white/10 px-2 py-0.5">2 flights · 1 route</span>
+                  </div>
+
+                  <!-- Flight rows with fill bars -->
+                  <div class="space-y-3">
+                    <!-- AA456: overbooked -->
+                    <div class="bg-white/[0.04] border border-white/[0.08] px-5 py-4">
+                      <div class="flex items-center justify-between mb-3">
+                        <span class="font-mono text-[11px] text-white/70 font-medium">AA456</span>
+                        <span class="font-mono text-[9px] text-[#FF6666] border border-[#FF6666]/30 px-1.5 py-0.5">+9 overbooked</span>
+                      </div>
+                      <div class="h-2 bg-white/[0.06] w-full overflow-hidden">
+                        <div class="h-full bg-[#FF6666]/60" style="width:109%"></div>
+                      </div>
+                      <div class="flex justify-between mt-1.5">
+                        <span class="font-mono text-[8px] text-white/25">0%</span>
+                        <span class="font-mono text-[8px] text-[#FF6666]/70">109% · 189 pax</span>
+                      </div>
+                    </div>
+
+                    <!-- Arrow -->
+                    <div class="flex items-center justify-center gap-3 py-1">
+                      <div class="flex-1 h-px bg-white/10"></div>
+                      <div class="flex items-center gap-1.5 bg-white/[0.06] border border-white/10 px-3 py-1.5">
+                        <span class="font-mono text-[9px] text-[#6699FF]">Moving 9 bookings</span>
+                        <svg class="w-3 h-3 text-[#6699FF]" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 6h8M7 3l3 3-3 3"/></svg>
+                      </div>
+                      <div class="flex-1 h-px bg-white/10"></div>
+                    </div>
+
+                    <!-- AA123: undersold -->
+                    <div class="bg-white/[0.04] border border-white/[0.08] px-5 py-4">
+                      <div class="flex items-center justify-between mb-3">
+                        <span class="font-mono text-[11px] text-white/70 font-medium">AA123</span>
+                        <span class="font-mono text-[9px] text-[#FFAA44] border border-[#FFAA44]/30 px-1.5 py-0.5">−34 undersold</span>
+                      </div>
+                      <div class="h-2 bg-white/[0.06] w-full overflow-hidden">
+                        <div class="h-full bg-[#FFAA44]/50" style="width:66%"></div>
+                      </div>
+                      <div class="flex justify-between mt-1.5">
+                        <span class="font-mono text-[8px] text-white/25">0%</span>
+                        <span class="font-mono text-[8px] text-[#FFAA44]/70">66% · 114 pax</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- After rebalancing -->
+                  <div class="mt-4 pt-4 border-t border-white/[0.06] flex items-center justify-between">
+                    <div>
+                      <p class="font-mono text-[8px] uppercase tracking-[1.4px] text-white/25 mb-1">After rebalancing</p>
+                      <p class="text-[12px] text-[#44DD88]">Both flights at 80–89% · +$6,400 load gain</p>
+                    </div>
+                    <button class="font-mono text-[9px] uppercase tracking-[1.2px] text-white/80 bg-white/[0.08] border border-white/[0.15] px-3 py-2 hover:bg-white/[0.14] transition-all duration-150 shrink-0">Execute</button>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 1: Revenue recovery — recommendation cards with impact -->
+            <div class="scenario-panel absolute inset-0 bg-[#090E18] opacity-0 pointer-events-none transition-opacity duration-500" data-panel="1">
+              <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_70%_35%,#0C1A32_0%,#050810_70%)]"></div>
+              <div class="absolute inset-0 flex items-center justify-center px-10 lg:px-16">
+                <div class="w-full max-w-[440px] space-y-3">
+
+                  <!-- Header -->
+                  <div class="flex items-center justify-between mb-6">
+                    <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#6699FF] animate-pulse"></span><span class="font-mono text-[10px] uppercase tracking-[1.8px] text-white/40">Recommendations · DL456</span></div>
+                    <span class="font-mono text-[9px] text-white/25 border border-white/10 px-2 py-0.5">18 eligible</span>
+                  </div>
+
+                  <!-- Recommendation cards -->
+                  <div class="space-y-2">
+                    <div class="bg-white/[0.06] border border-[#6699FF]/20 px-5 py-3.5 flex items-center justify-between">
+                      <div>
+                        <p class="font-mono text-[9px] uppercase tracking-[1.2px] text-white/30 mb-1">Seat 14A · Economy → Business</p>
+                        <p class="text-[12px] text-white/75">Upgrade offer · $340</p>
+                      </div>
+                      <div class="text-right">
+                        <p class="font-mono text-[9px] text-[#44DD88]">72% accept</p>
+                        <p class="font-mono text-[8px] text-white/25 mt-0.5">High confidence</p>
+                      </div>
+                    </div>
+                    <div class="bg-white/[0.06] border border-[#6699FF]/20 px-5 py-3.5 flex items-center justify-between">
+                      <div>
+                        <p class="font-mono text-[9px] uppercase tracking-[1.2px] text-white/30 mb-1">Seat 31C · Economy → Premium</p>
+                        <p class="text-[12px] text-white/75">Upgrade offer · $180</p>
+                      </div>
+                      <div class="text-right">
+                        <p class="font-mono text-[9px] text-[#44DD88]">85% accept</p>
+                        <p class="font-mono text-[8px] text-white/25 mt-0.5">High confidence</p>
+                      </div>
+                    </div>
+                    <div class="bg-white/[0.04] border border-white/[0.06] px-5 py-3.5 flex items-center justify-between">
+                      <div>
+                        <p class="font-mono text-[9px] uppercase tracking-[1.2px] text-white/30 mb-1">Seat 22B · Rebook DL458</p>
+                        <p class="text-[12px] text-white/75">Voluntary rebook · $60 credit</p>
+                      </div>
+                      <div class="text-right">
+                        <p class="font-mono text-[9px] text-[#FFAA44]">58% accept</p>
+                        <p class="font-mono text-[8px] text-white/25 mt-0.5">Medium</p>
+                      </div>
+                    </div>
+                    <div class="bg-white/[0.03] border border-white/[0.05] px-5 py-2.5 text-center">
+                      <p class="font-mono text-[9px] text-white/20">+ 15 more recommendations</p>
+                    </div>
+                  </div>
+
+                  <!-- Revenue summary -->
+                  <div class="mt-3 pt-4 border-t border-white/[0.06] flex items-center justify-between">
+                    <div>
+                      <p class="font-mono text-[8px] uppercase tracking-[1.4px] text-white/25 mb-1">Estimated impact</p>
+                      <p class="text-[12px] text-[#44DD88]">+$8,900 ancillary revenue · 11 conversions</p>
+                    </div>
+                    <button class="font-mono text-[9px] uppercase tracking-[1.2px] text-white/80 bg-white/[0.08] border border-white/[0.15] px-3 py-2 hover:bg-white/[0.14] transition-all duration-150 shrink-0">Send all</button>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 2: Overbooking — passenger list with reallocation targets -->
+            <div class="scenario-panel absolute inset-0 bg-[#160808] opacity-0 pointer-events-none transition-opacity duration-500" data-panel="2">
+              <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_50%,#220A0A_0%,#0C0404_70%)]"></div>
+              <div class="absolute inset-0 flex items-center justify-center px-10 lg:px-16">
+                <div class="w-full max-w-[440px]">
+
+                  <!-- Header -->
+                  <div class="flex items-center justify-between mb-5">
+                    <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#FF4444] animate-pulse"></span><span class="font-mono text-[10px] uppercase tracking-[1.8px] text-white/40">Alert · UA789 · Overbooked +14</span></div>
+                  </div>
+
+                  <!-- Reallocation targets -->
+                  <div class="grid grid-cols-2 gap-2 mb-4">
+                    <div class="bg-white/[0.04] border border-white/[0.08] px-4 py-3">
+                      <p class="font-mono text-[8px] uppercase tracking-[1.2px] text-white/25 mb-1">Reroute to · UA791</p>
+                      <p class="text-[13px] font-medium text-white/75">6 passengers</p>
+                      <p class="font-mono text-[8px] text-white/30 mt-1">Dep 14:30 · 4 seats avail</p>
+                    </div>
+                    <div class="bg-white/[0.04] border border-white/[0.08] px-4 py-3">
+                      <p class="font-mono text-[8px] uppercase tracking-[1.2px] text-white/25 mb-1">Reroute to · UA793</p>
+                      <p class="text-[13px] font-medium text-white/75">6 passengers</p>
+                      <p class="font-mono text-[8px] text-white/30 mt-1">Dep 15:00 · 8 seats avail</p>
+                    </div>
+                  </div>
+
+                  <!-- Selected passenger list -->
+                  <div class="bg-white/[0.03] border border-white/[0.06]">
+                    <div class="px-5 py-2.5 border-b border-white/[0.06] flex justify-between">
+                      <span class="font-mono text-[8px] uppercase tracking-[1.2px] text-white/25">Selected for reallocation</span>
+                      <span class="font-mono text-[8px] text-white/25">12 of 14</span>
+                    </div>
+                    <div class="divide-y divide-white/[0.04]">
+                      <div class="px-5 py-2.5 flex items-center justify-between">
+                        <div class="flex items-center gap-2.5"><span class="w-3 h-3 border border-[#44DD88]/50 flex items-center justify-center"><svg class="w-1.5 h-1.5 text-[#44DD88]" viewBox="0 0 8 8" fill="currentColor"><path d="M1 4l2 2 4-4"/></svg></span><span class="text-[11px] text-white/60">J. Smith</span></div>
+                        <span class="font-mono text-[9px] text-[#6699FF]">→ UA791</span>
+                      </div>
+                      <div class="px-5 py-2.5 flex items-center justify-between">
+                        <div class="flex items-center gap-2.5"><span class="w-3 h-3 border border-[#44DD88]/50 flex items-center justify-center"><svg class="w-1.5 h-1.5 text-[#44DD88]" viewBox="0 0 8 8" fill="currentColor"><path d="M1 4l2 2 4-4"/></svg></span><span class="text-[11px] text-white/60">A. Chen</span></div>
+                        <span class="font-mono text-[9px] text-[#6699FF]">→ UA793</span>
+                      </div>
+                      <div class="px-5 py-2.5 flex items-center justify-between">
+                        <div class="flex items-center gap-2.5"><span class="w-3 h-3 border border-[#44DD88]/50 flex items-center justify-center"><svg class="w-1.5 h-1.5 text-[#44DD88]" viewBox="0 0 8 8" fill="currentColor"><path d="M1 4l2 2 4-4"/></svg></span><span class="text-[11px] text-white/60">M. Patel</span></div>
+                        <span class="font-mono text-[9px] text-[#6699FF]">→ UA791</span>
+                      </div>
+                      <div class="px-5 py-2.5 text-center">
+                        <span class="font-mono text-[9px] text-white/20">+ 9 more selected</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="mt-3 pt-3 border-t border-white/[0.06] flex items-center justify-between">
+                    <p class="text-[11px] text-[#44DD88]">0 denied boardings · disruption avoided</p>
+                    <button class="font-mono text-[9px] uppercase tracking-[1.2px] text-white/80 bg-white/[0.08] border border-white/[0.15] px-3 py-2 hover:bg-white/[0.14] transition-all duration-150 shrink-0">Confirm</button>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 3: Disruption handling — vertical timeline -->
+            <div class="scenario-panel absolute inset-0 bg-[#08080F] opacity-0 pointer-events-none transition-opacity duration-500" data-panel="3">
+              <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_40%_55%,#0C0C22_0%,#05050E_70%)]"></div>
+              <div class="absolute inset-0 flex items-center justify-center px-10 lg:px-16">
+                <div class="w-full max-w-[420px]">
+
+                  <!-- Header -->
+                  <div class="flex items-center justify-between mb-7">
+                    <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#FFAA44] animate-pulse"></span><span class="font-mono text-[10px] uppercase tracking-[1.8px] text-white/40">Disruption · BA321 · Delay +3h</span></div>
+                    <span class="font-mono text-[9px] text-[#FF6666]/70 border border-[#FF6666]/20 px-2 py-0.5">47 at risk</span>
+                  </div>
+
+                  <!-- Timeline -->
+                  <div class="relative pl-6">
+                    <!-- Vertical line -->
+                    <div class="absolute left-[7px] top-2 bottom-8 w-px bg-white/[0.08]"></div>
+
+                    <div class="space-y-0">
+                      <!-- Event 1 -->
+                      <div class="relative pb-6">
+                        <div class="absolute -left-6 top-1 w-3.5 h-3.5 rounded-full bg-[#FFAA44]/20 border border-[#FFAA44]/50 flex items-center justify-center"><span class="w-1 h-1 rounded-full bg-[#FFAA44]"></span></div>
+                        <div class="flex items-start justify-between gap-4">
+                          <div>
+                            <p class="font-mono text-[9px] uppercase tracking-[1.2px] text-[#FFAA44]/70 mb-1">14:22 · Delay detected</p>
+                            <p class="text-[12px] text-white/65">BA321 delayed 3h · 47 connecting passengers at risk</p>
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- Event 2 -->
+                      <div class="relative pb-6">
+                        <div class="absolute -left-6 top-1 w-3.5 h-3.5 rounded-full bg-[#6699FF]/20 border border-[#6699FF]/50 flex items-center justify-center"><span class="w-1 h-1 rounded-full bg-[#6699FF]"></span></div>
+                        <div>
+                          <p class="font-mono text-[9px] uppercase tracking-[1.2px] text-[#6699FF]/70 mb-1">15:01 · Plan generated</p>
+                          <p class="text-[12px] text-white/65">3 alternative routes identified · capacity confirmed on all</p>
+                        </div>
+                      </div>
+
+                      <!-- Event 3 -->
+                      <div class="relative pb-6">
+                        <div class="absolute -left-6 top-1 w-3.5 h-3.5 rounded-full bg-[#6699FF]/20 border border-[#6699FF]/50 flex items-center justify-center"><span class="w-1 h-1 rounded-full bg-[#6699FF]"></span></div>
+                        <div>
+                          <p class="font-mono text-[9px] uppercase tracking-[1.2px] text-[#6699FF]/70 mb-1">15:03 · Passengers notified</p>
+                          <p class="text-[12px] text-white/65">47 personalised rebook offers sent automatically</p>
+                        </div>
+                      </div>
+
+                      <!-- Event 4 -->
+                      <div class="relative">
+                        <div class="absolute -left-6 top-1 w-3.5 h-3.5 rounded-full bg-[#44DD88]/20 border border-[#44DD88]/50 flex items-center justify-center"><span class="w-1 h-1 rounded-full bg-[#44DD88]"></span></div>
+                        <div>
+                          <p class="font-mono text-[9px] uppercase tracking-[1.2px] text-[#44DD88]/70 mb-1">15:11 · Resolved</p>
+                          <p class="text-[12px] text-white/65">All 47 rerouted · average delay reduced to 42 min</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="mt-6 pt-4 border-t border-white/[0.06] flex items-center justify-between">
+                    <p class="text-[11px] text-[#44DD88]">Resolved in 49 min · no manual intervention</p>
+                    <button class="font-mono text-[9px] uppercase tracking-[1.2px] text-white/80 bg-white/[0.08] border border-white/[0.15] px-3 py-2 hover:bg-white/[0.14] transition-all duration-150 shrink-0">View log</button>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right: copy + accordion list -->
+          <div class="lg:w-[42%] flex flex-col reveal-up">
+
+            <div>
+              <p class="font-mono text-[11px] uppercase tracking-[1.4px] text-[#0055FF]">Scenarios</p>
+              <h2 class="mt-5 font-display text-[clamp(2rem,3.4vw,2.8rem)] leading-[1.08] font-light tracking-tight text-[#111111]">
+                Built for real<br>operational scenarios
+              </h2>
+              <p class="mt-5 text-[14px] leading-[1.75] text-[#555555] max-w-xs">
+                Vector adapts to different airline workflows—identifying opportunities and executing decisions where they matter most.
+              </p>
+            </div>
+
+            <ul class="mt-12 space-y-0" id="scenario-list" role="list">
+
+              <li class="scenario-item border-t border-[#E5E5E2] cursor-pointer" data-index="0">
+                <div class="flex items-center justify-between py-5 gap-4">
+                  <div class="flex items-center gap-3">
+                    <span class="scenario-dot w-1.5 h-1.5 rounded-full bg-[#0055FF] shrink-0 transition-colors duration-200"></span>
+                    <p class="scenario-title text-[15px] font-medium text-[#0055FF] transition-colors duration-200">Demand balancing</p>
+                  </div>
+                  <svg class="scenario-chevron w-3.5 h-3.5 text-[#0055FF] shrink-0 transition-transform duration-300 rotate-180" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 4l4 4 4-4"/></svg>
+                </div>
+                <div class="scenario-body overflow-hidden" style="max-height:200px;">
+                  <p class="text-[13px] leading-[1.7] text-[#555555] ml-[18px] pb-4">Adjust capacity across flights by reallocating passengers based on real-time demand signals.</p>
+                  <p class="text-[12px] leading-[1.6] text-[#888888] ml-[18px] pb-5 italic">e.g., shifting passengers from low-demand to high-demand routes</p>
+                </div>
+              </li>
+
+              <li class="scenario-item border-t border-[#E5E5E2] cursor-pointer" data-index="1">
+                <div class="flex items-center justify-between py-5 gap-4">
+                  <div class="flex items-center gap-3">
+                    <span class="scenario-dot w-1.5 h-1.5 rounded-full bg-[#CCCCCC] shrink-0 transition-colors duration-200"></span>
+                    <p class="scenario-title text-[15px] text-[#999999] transition-colors duration-200">Revenue recovery</p>
+                  </div>
+                  <svg class="scenario-chevron w-3.5 h-3.5 text-[#CCCCCC] shrink-0 transition-transform duration-300" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 4l4 4 4-4"/></svg>
+                </div>
+                <div class="scenario-body overflow-hidden" style="max-height:0;">
+                  <p class="text-[13px] leading-[1.7] text-[#555555] ml-[18px] pb-5">Capture missed revenue opportunities after booking through targeted rebooking and upgrade actions.</p>
+                </div>
+              </li>
+
+              <li class="scenario-item border-t border-[#E5E5E2] cursor-pointer" data-index="2">
+                <div class="flex items-center justify-between py-5 gap-4">
+                  <div class="flex items-center gap-3">
+                    <span class="scenario-dot w-1.5 h-1.5 rounded-full bg-[#CCCCCC] shrink-0 transition-colors duration-200"></span>
+                    <p class="scenario-title text-[15px] text-[#999999] transition-colors duration-200">Overbooking optimization</p>
+                  </div>
+                  <svg class="scenario-chevron w-3.5 h-3.5 text-[#CCCCCC] shrink-0 transition-transform duration-300" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 4l4 4 4-4"/></svg>
+                </div>
+                <div class="scenario-body overflow-hidden" style="max-height:0;">
+                  <p class="text-[13px] leading-[1.7] text-[#555555] ml-[18px] pb-5">Reduce disruption by proactively managing overbooked flights with structured reallocation decisions.</p>
+                </div>
+              </li>
+
+              <li class="scenario-item border-t border-b border-[#E5E5E2] cursor-pointer" data-index="3">
+                <div class="flex items-center justify-between py-5 gap-4">
+                  <div class="flex items-center gap-3">
+                    <span class="scenario-dot w-1.5 h-1.5 rounded-full bg-[#CCCCCC] shrink-0 transition-colors duration-200"></span>
+                    <p class="scenario-title text-[15px] text-[#999999] transition-colors duration-200">Disruption handling</p>
+                  </div>
+                  <svg class="scenario-chevron w-3.5 h-3.5 text-[#CCCCCC] shrink-0 transition-transform duration-300" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 4l4 4 4-4"/></svg>
+                </div>
+                <div class="scenario-body overflow-hidden" style="max-height:0;">
+                  <p class="text-[13px] leading-[1.7] text-[#555555] ml-[18px] pb-5">Respond faster to operational changes by identifying and executing alternative plans automatically.</p>
+                </div>
+              </li>
+            </ul>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Dark emphasis -->
+      <section class="relative py-24 px-4 md:px-8 lg:px-14 bg-[#0A0A0A] text-white overflow-hidden reveal-up">
+        <div
+          class="absolute inset-0 bg-gradient-to-br from-[#0055FF]/15 via-transparent to-[#640AFF]/20 pointer-events-none"
+          aria-hidden="true"
+        ></div>
+        <div class="relative max-w-4xl">
+          <h2 class="font-display text-[clamp(2rem,4vw,2.85rem)] leading-[1.05] font-light text-white tracking-tight">
+            See how Vector works in your operations
+          </h2>
+          <p class="mt-6 text-base leading-[26px] text-white/60 max-w-xl">
+            Get a walkthrough tailored to your airline workflows and see how decisions are identified and executed.
+          </p>
+          <div class="mt-10 flex flex-wrap gap-4">
+            <a
+              href="#contact"
+              class="inline-flex font-mono text-xs tracking-[1.2px] uppercase bg-white text-[#111111] px-8 py-5 hover:bg-[#0055FF] hover:text-white transition-colors duration-300"
+            >
+              Book a demo
+            </a>
+            <a
+              href="#studio"
+              class="inline-flex font-mono text-xs tracking-[1.2px] uppercase text-white/70 px-6 py-5 border border-white/20 hover:border-white/45 hover:text-white transition-all duration-300"
+            >
+              See how it works
+            </a>
+          </div>
+          <p class="mt-6 font-mono text-[11px] uppercase tracking-[1.2px] text-white/30">Tailored to your workflows. No setup required.</p>
+        </div>
+      </section>
+
+      <!-- Enterprise trust section -->
+      <section id="enterprise" class="relative bg-[#141414] text-white overflow-hidden">
+
+        <!-- Subtle dot-grid texture -->
+        <div class="absolute inset-0 opacity-[0.07]" style="background-image: radial-gradient(circle, rgba(255,255,255,0.5) 1px, transparent 1px); background-size: 32px 32px;"></div>
+
+        <!-- Top: heading row -->
+        <div class="relative px-4 md:px-8 lg:px-14 pt-20 pb-16 border-b border-white/[0.07]">
+          <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-8">
+            <div class="max-w-xl reveal-up">
+              <p class="font-mono text-[11px] uppercase tracking-[1.6px] text-[#0055FF] mb-5">Enterprise</p>
+              <h2 class="font-display text-[clamp(2rem,4vw,3rem)] leading-[1.06] font-light tracking-tight text-white">
+                Enterprise-ready<br>by design
+              </h2>
+            </div>
+            <p class="text-[14px] leading-[1.75] text-white/50 max-w-sm lg:text-right reveal-up">
+              Vector operates within airline-defined rules, integrates with existing systems, and delivers decisions at scale—without compromising control.
+            </p>
+          </div>
+        </div>
+
+        <!-- Bottom: 4-column cards -->
+        <div class="relative px-4 md:px-8 lg:px-14 pt-16 pb-20">
+
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-px bg-white/[0.06] border border-white/[0.06] reveal-grid">
+
+            <!-- Card 1 -->
+            <div class="bg-[#141414] px-8 py-10 flex flex-col gap-8 group hover:bg-white/[0.03] transition-colors duration-300">
+              <!-- Badge icon -->
+              <div class="w-14 h-14 rounded-full bg-white/[0.06] border border-white/[0.1] flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6 text-white/50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                  <path d="M12 3l7 4v5c0 5-3.5 9.5-7 11-3.5-1.5-7-6-7-11V7l7-4z"/>
+                  <path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-[14px] font-medium text-white/85 mb-2.5">Human-in-the-loop control</p>
+                <p class="text-[13px] leading-[1.7] text-white/40">Review, approve, or automate decisions based on airline-defined policies.</p>
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bg-[#141414] px-8 py-10 flex flex-col gap-8 group hover:bg-white/[0.03] transition-colors duration-300">
+              <div class="w-14 h-14 rounded-full bg-white/[0.06] border border-white/[0.1] flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6 text-white/50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                  <rect x="3" y="3" width="7" height="7" rx="1"/>
+                  <rect x="14" y="3" width="7" height="7" rx="1"/>
+                  <rect x="3" y="14" width="7" height="7" rx="1"/>
+                  <path d="M14 17.5h7M17.5 14v7" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-[14px] font-medium text-white/85 mb-2.5">Built for airline systems</p>
+                <p class="text-[13px] leading-[1.7] text-white/40">Built to integrate directly with reservation systems and operational workflows.</p>
+              </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bg-[#141414] px-8 py-10 flex flex-col gap-8 group hover:bg-white/[0.03] transition-colors duration-300">
+              <div class="w-14 h-14 rounded-full bg-white/[0.06] border border-white/[0.1] flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6 text-white/50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                  <path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"/>
+                  <rect x="9" y="3" width="6" height="4" rx="1"/>
+                  <path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-[14px] font-medium text-white/85 mb-2.5">Consistent, auditable decisions</p>
+                <p class="text-[13px] leading-[1.7] text-white/40">Every action is traceable, ensuring transparency and compliance.</p>
+              </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="bg-[#141414] px-8 py-10 flex flex-col gap-8 group hover:bg-white/[0.03] transition-colors duration-300">
+              <div class="w-14 h-14 rounded-full bg-white/[0.06] border border-white/[0.1] flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6 text-white/50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-[14px] font-medium text-white/85 mb-2.5">Operate at scale</p>
+                <p class="text-[13px] leading-[1.7] text-white/40">Process thousands of decisions across flights in real time.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Footer note -->
+          <p class="mt-8 font-mono text-[10px] uppercase tracking-[1.4px] text-white/20 text-center reveal-up">
+            Aligned with enterprise security and compliance standards
+          </p>
+        </div>
+
+      </section>
+
+      <!-- Product differentiation — 3-card format -->
+      <section id="differentiation" class="relative py-20 md:py-24 px-4 md:px-8 lg:px-14 bg-[#F7F7F5] border-t border-[#E5E5E2]">
+
+        <!-- Heading row -->
+        <div class="mb-12 md:mb-14 reveal-up">
+          <p class="font-mono text-[11px] uppercase tracking-[1.6px] text-[#444444] mb-4">Why Vector</p>
+          <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4">
+            <h2 class="font-display text-[clamp(2rem,4vw,3rem)] leading-[1.06] font-light tracking-tight text-[#111111]">
+              Not just insights. Execution.
+            </h2>
+            <p class="text-[14px] leading-[1.75] text-[#555555] max-w-md lg:text-right">
+              Vector is designed to move beyond analysis—turning identified opportunities into actions that drive measurable outcomes.
+            </p>
+          </div>
+        </div>
+
+        <!-- 3-card grid -->
+        <div class="grid md:grid-cols-3 gap-4 reveal-grid">
+
+          <!-- Card 1 -->
+          <div class="bg-white border border-[#E5E5E2] overflow-hidden flex flex-col">
+            <!-- Visual panel -->
+            <div class="h-[280px] relative overflow-hidden bg-[#0F1A0F] shrink-0">
+              <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_40%_60%,#1A3A1A_0%,#080E08_70%)]"></div>
+              <!-- Floating UI snippet -->
+              <div class="absolute inset-0 flex items-center justify-center p-8">
+                <div class="w-full max-w-[260px] space-y-2">
+                  <div class="bg-white/[0.06] border border-white/[0.1] px-4 py-3 flex items-center justify-between">
+                    <span class="font-mono text-[9px] uppercase tracking-[1.2px] text-white/40">Analytics output</span>
+                    <span class="font-mono text-[9px] text-[#FFAA44]/70">Insight only</span>
+                  </div>
+                  <div class="flex items-center justify-center py-1">
+                    <svg class="w-4 h-4 text-white/20" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2v8M3 8l3 3 3-3"/></svg>
+                  </div>
+                  <div class="bg-[#0055FF]/20 border border-[#0055FF]/30 px-4 py-3 flex items-center justify-between">
+                    <span class="font-mono text-[9px] uppercase tracking-[1.2px] text-white/60">Vector output</span>
+                    <span class="font-mono text-[9px] text-[#44DD88]">Action executed</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Text -->
+            <div class="px-7 py-6 flex flex-col gap-3 flex-1">
+              <div class="flex items-center gap-2.5">
+                <svg class="w-4 h-4 text-[#0055FF] shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 2l1.5 3 3.5.5-2.5 2.5.5 3.5L8 10l-3 1.5.5-3.5L3 5.5 6.5 5z"/></svg>
+                <p class="text-[14px] font-medium text-[#111111]">From insight to action</p>
+              </div>
+              <p class="text-[13px] leading-[1.7] text-[#666666]">Most systems stop at insight. Vector doesn't.</p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="bg-white border border-[#E5E5E2] overflow-hidden flex flex-col">
+            <!-- Visual panel -->
+            <div class="h-[280px] relative overflow-hidden bg-[#0A0F1A] shrink-0">
+              <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_60%_40%,#0D1F3A_0%,#050A14_70%)]"></div>
+              <div class="absolute inset-0 flex items-center justify-center p-8">
+                <div class="w-full max-w-[260px] space-y-1.5">
+                  <div class="bg-white/[0.04] border border-white/[0.08] px-4 py-2.5 flex items-center justify-between">
+                    <span class="font-mono text-[9px] text-white/30">Max reallocation</span>
+                    <span class="font-mono text-[9px] text-[#6699FF]">≤ 12 pax</span>
+                  </div>
+                  <div class="bg-white/[0.04] border border-white/[0.08] px-4 py-2.5 flex items-center justify-between">
+                    <span class="font-mono text-[9px] text-white/30">Approval required</span>
+                    <span class="font-mono text-[9px] text-[#6699FF]">If &gt; $10k impact</span>
+                  </div>
+                  <div class="bg-white/[0.04] border border-white/[0.08] px-4 py-2.5 flex items-center justify-between">
+                    <span class="font-mono text-[9px] text-white/30">Auto-execute below</span>
+                    <span class="font-mono text-[9px] text-[#44DD88]">$5k · enabled</span>
+                  </div>
+                  <div class="bg-white/[0.04] border border-white/[0.08] px-4 py-2.5 flex items-center justify-between">
+                    <span class="font-mono text-[9px] text-white/30">Blackout window</span>
+                    <span class="font-mono text-[9px] text-[#6699FF]">T−4h departure</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Text -->
+            <div class="px-7 py-6 flex flex-col gap-3 flex-1">
+              <div class="flex items-center gap-2.5">
+                <svg class="w-4 h-4 text-[#0055FF] shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="12" height="12" rx="1"/><path d="M5 8h6M8 5v6"/></svg>
+                <p class="text-[14px] font-medium text-[#111111]">Built to decide</p>
+              </div>
+              <p class="text-[13px] leading-[1.7] text-[#666666]">Not a dashboard—Vector applies decisions where they matter.</p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="bg-white border border-[#E5E5E2] overflow-hidden flex flex-col">
+            <!-- Visual panel -->
+            <div class="h-[280px] relative overflow-hidden bg-[#100A1A] shrink-0">
+              <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_55%,#1A0D2E_0%,#08050F_70%)]"></div>
+              <div class="absolute inset-0 flex items-center justify-center p-8">
+                <div class="w-full max-w-[260px] space-y-2">
+                  <div class="bg-white/[0.04] border border-white/[0.07] px-4 py-3">
+                    <p class="font-mono text-[8px] uppercase tracking-[1.2px] text-white/25 mb-2">Variables in flight AA123</p>
+                    <div class="flex flex-wrap gap-1.5">
+                      <span class="bg-white/[0.06] border border-white/[0.08] px-2 py-0.5 font-mono text-[8px] text-white/50">Demand signal</span>
+                      <span class="bg-white/[0.06] border border-white/[0.08] px-2 py-0.5 font-mono text-[8px] text-white/50">Capacity</span>
+                      <span class="bg-white/[0.06] border border-white/[0.08] px-2 py-0.5 font-mono text-[8px] text-white/50">Policy rules</span>
+                      <span class="bg-white/[0.06] border border-white/[0.08] px-2 py-0.5 font-mono text-[8px] text-white/50">Fare class</span>
+                      <span class="bg-white/[0.06] border border-white/[0.08] px-2 py-0.5 font-mono text-[8px] text-white/50">Flex status</span>
+                      <span class="bg-[#640AFF]/15 border border-[#640AFF]/25 px-2 py-0.5 font-mono text-[8px] text-[#AA88FF]">Trade-offs</span>
+                    </div>
+                  </div>
+                  <div class="bg-[#640AFF]/10 border border-[#640AFF]/20 px-4 py-2.5 flex items-center justify-between">
+                    <span class="font-mono text-[9px] text-white/40">Optimal decision</span>
+                    <span class="font-mono text-[9px] text-[#44DD88]">Resolved</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Text -->
+            <div class="px-7 py-6 flex flex-col gap-3 flex-1">
+              <div class="flex items-center gap-2.5">
+                <svg class="w-4 h-4 text-[#0055FF] shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="6"/><path d="M8 5v3l2 2"/></svg>
+                <p class="text-[14px] font-medium text-[#111111]">Always in motion</p>
+              </div>
+              <p class="text-[13px] leading-[1.7] text-[#666666]">Continuously evaluates and acts as conditions change.</p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+
+
+      <footer class="border-t border-[#E5E5E2] bg-[#FAFAF7] px-4 md:px-8 lg:px-14 py-16">
+        <div class="max-w-none w-full flex flex-col md:flex-row gap-12 md:justify-between md:items-start">
+          <div>
+            <div class="flex items-center gap-3">
+              <span class="h-9 w-9 bg-[#111111] grid place-items-center text-white font-mono text-[10px] tracking-[1.2px] uppercase">Vo</span>
+              <span class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#444444]"
+                >Volantio</span
+              >
+            </div>
+            <p class="mt-6 text-sm leading-[22px] text-[#444444] max-w-xs">
+              Next-gen development studio. Grid-native, glass-first, conversion-conscious.
+            </p>
+          </div>
+          <nav class="flex flex-wrap gap-x-12 gap-y-6 font-mono text-[11px] uppercase tracking-[1.2px]">
+            <div class="space-y-4">
+              <p class="text-[#111111]/50">Product</p>
+              <a href="#features" class="block text-[#444444] hover:text-[#0055FF] transition-colors duration-150">Features</a>
+              <a href="#pricing" class="block text-[#444444] hover:text-[#0055FF] transition-colors duration-150">Pricing</a>
+            </div>
+            <div class="space-y-4">
+              <p class="text-[#111111]/50">Company</p>
+              <a href="#" class="block text-[#444444] hover:text-[#0055FF] transition-colors duration-150">About</a>
+              <a href="#" class="block text-[#444444] hover:text-[#0055FF] transition-colors duration-150">Legal</a>
+            </div>
+          </nav>
+        </div>
+        <p class="mt-16 font-mono text-[10px] uppercase tracking-[1.4px] text-[#444444]/60">
+          © <span id="year"></span> Volantio · Crafted with 4px rhythm
+        </p>
+      </footer>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="./main.js"></script>
+  </body>
+</html>
