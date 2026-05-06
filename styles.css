@@ -2,8 +2,8 @@
 
 :root {
   color-scheme: light;
-  --color-primary: #0055ff;
-  --color-tertiary: #640aff;
+  --color-primary: #555555;
+  --color-tertiary: #777777;
   --surface: #fafaf7;
   --border: #e5e5e2;
   --ink: #111111;
@@ -91,7 +91,7 @@ html {
 }
 
 .hero-flow-bubble--emphasis {
-  border-color: rgba(0, 85, 255, 0.28);
+  border-color: rgba(100, 100, 100, 0.28);
   color: #111111;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
 }
@@ -142,6 +142,59 @@ html {
 }
 .scrollbar-none::-webkit-scrollbar {
   display: none;
+}
+
+/* Marquee / ticker scroll */
+@keyframes marquee {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: inline-flex;
+  flex-shrink: 0;
+  animation: marquee 40s linear infinite;
+  min-width: 100%;
+}
+
+/* Card carousel — left scroll */
+@keyframes cards-left {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* Card carousel — right scroll (reverse) */
+@keyframes cards-right {
+  0%   { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+
+.cards-track {
+  display: flex;
+  gap: 16px;
+  width: max-content;
+}
+
+.cards-track--left {
+  animation: cards-left 40s linear infinite;
+}
+
+.cards-track--right {
+  animation: cards-right 48s linear infinite;
+}
+
+.cards-track:hover,
+.cards-track--left:hover,
+.cards-track--right:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .cards-track--left,
+  .cards-track--right {
+    animation: none;
+  }
 }
 
 /* Reduced motion: keep layout, drop GSAP-driven opacity transforms via JS fallback */

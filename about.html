@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About — Volantio</title>
+    <meta
+      name="description"
+      content="Volantio was founded in 2014 to help airlines recover revenue from passengers already on their flights. Vector is how we deliver on that today."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@200;400&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              nova: {
+                primary: "#555555",
+                tertiary: "#777777",
+                surface: "#FAFAF7",
+                border: "#E5E5E2",
+                ink: "#111111",
+                muted: "#444444",
+              },
+            },
+            fontFamily: {
+              display: ["Fraunces", "Georgia", "serif"],
+              sans: ["Inter", "system-ui", "sans-serif"],
+              mono: ['"JetBrains Mono"', "monospace"],
+            },
+            boxShadow: {
+              card: "0 1px 2px rgba(0,0,0,0.05)",
+              lift: "0 20px 25px -5px rgba(0,0,0,0.1), 0 8px 10px -6px rgba(0,0,0,0.1)",
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="bg-white text-[#111111] font-sans font-light antialiased overflow-x-hidden">
+
+    <!-- Grain overlay -->
+    <div class="fixed inset-0 pointer-events-none z-[60] grain opacity-[0.35]" aria-hidden="true"></div>
+
+    <!-- Header -->
+    <header
+      class="fixed top-0 left-0 right-0 z-50 glass-header border-b border-[#E5E5E2]/80 transition-all duration-500 ease-[cubic-bezier(0.4,0,1,1)]"
+      data-header
+    >
+      <div class="max-w-none w-full px-8 md:px-10 lg:px-14 py-6 flex items-center justify-between gap-8">
+        <a href="index.html" class="flex items-center gap-3 group">
+          <span
+            class="h-10 w-10 bg-[#111111] grid place-items-center text-white font-mono text-[10px] tracking-[1.2px] uppercase shrink-0"
+            aria-hidden="true">Vo</span>
+          <span class="font-mono text-xs tracking-[1.2px] uppercase text-[#444444] group-hover:text-[#111111] transition-colors duration-150">Volantio</span>
+        </a>
+        <nav class="hidden lg:flex items-center gap-10" aria-label="Primary">
+          <a href="product.html" class="nav-link font-mono text-xs tracking-[1.2px] uppercase text-[#444444] hover:text-[#555555] transition-colors duration-150">Product</a>
+          <a href="solutions.html" class="nav-link font-mono text-xs tracking-[1.2px] uppercase text-[#444444] hover:text-[#555555] transition-colors duration-150">Solutions</a>
+          <a href="index.html#features" class="nav-link font-mono text-xs tracking-[1.2px] uppercase text-[#444444] hover:text-[#555555] transition-colors duration-150">Case studies</a>
+          <a href="about.html" class="nav-link font-mono text-xs tracking-[1.2px] uppercase text-[#555555] transition-colors duration-150">About</a>
+          <a href="#" class="nav-link font-mono text-xs tracking-[1.2px] uppercase text-[#444444] hover:text-[#555555] transition-colors duration-150">Resources</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <a
+            href="#contact"
+            class="inline-flex font-mono text-xs tracking-[1.2px] uppercase text-white bg-[#111111] px-6 py-5 border-0 hover:bg-[#555555] transition-colors duration-300"
+          >Book a demo</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+
+      <!-- ── Hero — centered + full-width visual ─────────────── -->
+      <section class="relative w-full bg-white overflow-hidden pt-[104px] flex flex-col">
+
+        <!-- Top: centered copy -->
+        <div class="text-center px-8 md:px-10 lg:px-14 pt-16 pb-14 max-w-4xl mx-auto w-full">
+          <p class="font-mono text-[11px] uppercase tracking-[1.6px] text-[#555555] mb-7">About Volantio</p>
+          <h1 class="font-display text-[clamp(2.8rem,5.5vw,4.5rem)] leading-[1.04] font-light tracking-tight text-[#111111]">
+            Building the system that recovers<br class="hidden md:block"> what airlines leave behind
+          </h1>
+          <p class="mt-7 text-base leading-[1.75] text-[#555555] max-w-xl mx-auto">
+            Volantio was founded in 2014 on a simple belief — airlines could drive higher profit from passengers already on their flights, without adding costs or acquiring new customers. Vector is how we deliver on that today.
+          </p>
+        </div>
+
+        <!-- Bottom: full-width dark visual -->
+        <div class="relative w-full h-[56vh] min-h-[360px] bg-[#080A0F] overflow-hidden">
+          <!-- Radial gradient atmosphere -->
+          <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_80%,#0A1428_0%,#05070D_60%)]"></div>
+          <!-- Global network SVG -->
+          <svg class="absolute inset-0 w-full h-full" viewBox="0 0 1250 500" fill="none" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <style>
+                .rt   { stroke-dasharray: 10 8; animation: fly 3.2s linear infinite; }
+                .rt-b { stroke-dasharray: 10 8; animation: fly 4.8s linear infinite 0.4s; }
+                .rt-c { stroke-dasharray: 10 8; animation: fly 4s   linear infinite 1.2s; }
+                .rt-d { stroke-dasharray: 10 8; animation: fly 5.5s  linear infinite 2s; }
+                @keyframes fly { to { stroke-dashoffset: -72; } }
+                .hq-ring { animation: hq 2.4s ease-out infinite; }
+                @keyframes hq { 0% { r: 7; opacity: 0.7; } 100% { r: 32; opacity: 0; } }
+              </style>
+            </defs>
+
+            <!-- ── base route traces (static, faint baseline) ────────── -->
+            <path d="M182,222 Q344,72 504,146"  stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+            <path d="M504,146 Q596,108 682,234" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+            <path d="M682,234 Q724,238 764,262" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+            <path d="M764,262 Q854,242 944,256" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+            <path d="M944,256 Q994,314 1024,384" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+            <path d="M764,262 Q826,294 884,306" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+            <path d="M884,306 Q966,350 1024,384" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+            <path d="M182,222 Q168,274 204,308" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+
+            <!-- ── animated route arcs ──────────────────────────────── -->
+            <path class="rt"   d="M182,222 Q344,72 504,146"  stroke="#555555" stroke-width="1.8"/>
+            <path class="rt-c" d="M182,222 Q168,274 204,308" stroke="rgba(255,255,255,0.45)" stroke-width="1.4"/>
+            <path class="rt-b" d="M504,146 Q596,108 682,234" stroke="#555555" stroke-width="1.8"/>
+            <path class="rt-d" d="M682,234 Q724,238 764,262" stroke="rgba(255,255,255,0.50)" stroke-width="1.4"/>
+            <path class="rt"   d="M764,262 Q854,242 944,256" stroke="#555555" stroke-width="1.8"/>
+            <path class="rt-b" d="M764,262 Q826,294 884,306" stroke="rgba(255,255,255,0.45)" stroke-width="1.4"/>
+            <path class="rt-c" d="M944,256 Q994,314 1024,384" stroke="rgba(255,255,255,0.50)" stroke-width="1.4"/>
+            <path class="rt-d" d="M884,306 Q966,350 1024,384" stroke="#555555" stroke-width="1.6"/>
+
+            <!-- ── Atlanta HQ — pulsing dot ───────────────────────── -->
+            <circle class="hq-ring" cx="182" cy="222" r="7" fill="none" stroke="#555555" stroke-width="1.5"/>
+            <circle cx="182" cy="222" r="7" fill="#555555"/>
+            <circle cx="182" cy="222" r="3.5" fill="white"/>
+
+            <!-- ── office city dots ───────────────────────────────── -->
+            <circle cx="504" cy="146" r="5"   fill="white"/>
+            <circle cx="204" cy="308" r="4.5" fill="white"/>
+            <circle cx="682" cy="234" r="5"   fill="white"/>
+            <circle cx="764" cy="262" r="5"   fill="white"/>
+            <circle cx="944" cy="256" r="4.5" fill="white"/>
+            <circle cx="1024" cy="384" r="5"  fill="white"/>
+            <circle cx="884" cy="306" r="4.5" fill="white"/>
+
+            <!-- ── dot inner cores ────────────────────────────────── -->
+            <circle cx="504" cy="146" r="2"   fill="rgba(100,100,100,0.9)"/>
+            <circle cx="204" cy="308" r="2"   fill="rgba(100,100,100,0.9)"/>
+            <circle cx="682" cy="234" r="2"   fill="rgba(100,100,100,0.9)"/>
+            <circle cx="764" cy="262" r="2"   fill="rgba(100,100,100,0.9)"/>
+            <circle cx="944" cy="256" r="2"   fill="rgba(100,100,100,0.9)"/>
+            <circle cx="1024" cy="384" r="2"  fill="rgba(100,100,100,0.9)"/>
+            <circle cx="884" cy="306" r="2"   fill="rgba(100,100,100,0.9)"/>
+
+            <!-- ── city labels ─────────────────────────────────────── -->
+            <text x="198"  y="218"  font-size="9.5" font-weight="600" fill="#888888"   font-family="JetBrains Mono, monospace" letter-spacing="1.6">ATL · HQ</text>
+            <text x="516"  y="140"  font-size="9"   fill="rgba(255,255,255,0.75)" font-family="JetBrains Mono, monospace" letter-spacing="1.3">AMS</text>
+            <text x="216"  y="322"  font-size="9"   fill="rgba(255,255,255,0.70)" font-family="JetBrains Mono, monospace" letter-spacing="1.3">BOG</text>
+            <text x="694"  y="228"  font-size="9"   fill="rgba(255,255,255,0.75)" font-family="JetBrains Mono, monospace" letter-spacing="1.3">DXB</text>
+            <text x="776"  y="256"  font-size="9"   fill="rgba(255,255,255,0.75)" font-family="JetBrains Mono, monospace" letter-spacing="1.3">BOM</text>
+            <text x="956"  y="250"  font-size="9"   fill="rgba(255,255,255,0.70)" font-family="JetBrains Mono, monospace" letter-spacing="1.3">MNL</text>
+            <text x="1034" y="378"  font-size="9"   fill="rgba(255,255,255,0.70)" font-family="JetBrains Mono, monospace" letter-spacing="1.3">SYD</text>
+            <text x="896"  y="300"  font-size="9"   fill="rgba(255,255,255,0.65)" font-family="JetBrains Mono, monospace" letter-spacing="1.3">SIN</text>
+          </svg>
+          <!-- Glow spots -->
+          <div class="absolute left-[18%] top-[40%] w-80 h-80 rounded-full bg-[#555555] opacity-[0.07] blur-[100px]" aria-hidden="true"></div>
+          <div class="absolute right-[20%] top-[30%] w-64 h-64 rounded-full bg-[#777777] opacity-[0.06] blur-[90px]" aria-hidden="true"></div>
+
+          <!-- Stat strip pinned to the bottom -->
+          <div class="absolute bottom-0 left-0 right-0 border-t border-white/[0.07] flex flex-col sm:flex-row divide-y sm:divide-y-0 sm:divide-x divide-white/[0.07]">
+            <div class="flex-1 flex flex-col items-center justify-center py-5 gap-1">
+              <p class="font-display text-[1.9rem] leading-none font-light text-white">2014</p>
+              <p class="font-mono text-[9px] uppercase tracking-[1.4px] text-white/35">Founded · Atlanta, GA</p>
+            </div>
+            <div class="flex-1 flex flex-col items-center justify-center py-5 gap-1">
+              <p class="font-display text-[1.9rem] leading-none font-light text-white">7</p>
+              <p class="font-mono text-[9px] uppercase tracking-[1.4px] text-white/35">Countries · Global team</p>
+            </div>
+            <div class="flex-1 flex flex-col items-center justify-center py-5 gap-1">
+              <p class="font-display text-[1.9rem] leading-none font-light text-white">$18M+</p>
+              <p class="font-mono text-[9px] uppercase tracking-[1.4px] text-white/35">Revenue recovered · Live</p>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- ── Mission ────────────────────────────────────────── -->
+      <section class="relative bg-white border-t border-[#E5E5E2] py-20 md:py-24 px-8 md:px-10 lg:px-14">
+
+        <!-- Full-width image with overlaid text card -->
+        <div class="relative overflow-hidden" style="height: 560px;">
+
+          <!-- Background photo -->
+          <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1400&q=85')"></div>
+          <!-- Gentle dark wash -->
+          <div class="absolute inset-0 bg-black/30"></div>
+
+          <!-- White card — bottom left, same inset as page padding -->
+          <div class="absolute left-10 bottom-10 bg-white p-9 md:p-11 max-w-[440px]">
+            <p class="font-mono text-[10px] uppercase tracking-[1.6px] text-[#555555] mb-5">Our mission</p>
+            <h2 class="font-display text-[clamp(1.6rem,2.6vw,2.1rem)] leading-[1.1] font-light tracking-tight text-[#111111] mb-5">
+              Helping airlines recover the revenue left behind after every booking
+            </h2>
+            <p class="text-[13px] leading-[1.8] text-[#555555]">
+              Demand shifts after booking. Loads change. Overbookings build. And by the time a human notices, the window has closed. We built Vector so the window never closes unnoticed.
+            </p>
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- ── Our story ──────────────────────────────────────── -->
+      <section class="relative bg-white border-t border-[#E5E5E2] py-20 md:py-24 px-8 md:px-10 lg:px-14">
+
+        <div class="mb-14">
+          <p class="font-mono text-[11px] uppercase tracking-[1.6px] text-[#555555] mb-4">Our story</p>
+          <h2 class="font-display text-[clamp(2rem,4vw,3rem)] leading-[1.06] font-light tracking-tight text-[#111111]">
+            A decade building the right system
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-px bg-[#E5E5E2] border border-[#E5E5E2]">
+
+          <!-- Milestone 1 -->
+          <div class="bg-white px-8 py-12 flex flex-col gap-5">
+            <div>
+              <p class="font-mono text-[9px] uppercase tracking-[1.6px] text-[#555555] mb-2">2014</p>
+              <p class="font-display text-[1.35rem] leading-[1.2] font-light text-[#111111]">The founding insight</p>
+            </div>
+            <p class="text-[14px] leading-[1.8] text-[#555555]">
+              Azim Barodawala and Fenn Bailey founded Volantio in Atlanta with one conviction: passenger flexibility is an untapped airline asset. The first products turned that flexibility into voluntary moves and revenue recovery — and set the foundation for everything that followed.
+            </p>
+          </div>
+
+          <!-- Milestone 2 -->
+          <div class="bg-white px-8 py-12 flex flex-col gap-5">
+            <div>
+              <p class="font-mono text-[9px] uppercase tracking-[1.6px] text-[#555555] mb-2">The build</p>
+              <p class="font-display text-[1.35rem] leading-[1.2] font-light text-[#111111]">Years of airline-grade engineering</p>
+            </div>
+            <p class="text-[14px] leading-[1.8] text-[#555555]">
+              Direct integrations with leading PSS providers. AI prediction models refined on real booking data. Passenger engagement strategies optimised for the highest acceptance rates. A decade of iteration until the system could operate reliably, at scale, across live airline operations.
+            </p>
+          </div>
+
+          <!-- Milestone 3 -->
+          <div class="bg-white px-8 py-12 flex flex-col gap-5">
+            <div>
+              <p class="font-mono text-[9px] uppercase tracking-[1.6px] text-[#555555] mb-2">Today</p>
+              <p class="font-display text-[1.35rem] leading-[1.2] font-light text-[#111111]">Vector</p>
+            </div>
+            <p class="text-[14px] leading-[1.8] text-[#555555]">
+              The first agent-based system that doesn't just surface revenue gaps — it closes them. Detect, decide, execute. Continuously. Across your entire network. Vector is the culmination of everything we've learned about how airlines actually lose revenue, and how to recover it automatically.
+            </p>
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- ── Team ───────────────────────────────────────────── -->
+      <section class="relative bg-[#FAFAF7] border-t border-[#E5E5E2] py-20 md:py-24 px-8 md:px-10 lg:px-14">
+
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14">
+          <div>
+            <p class="font-mono text-[11px] uppercase tracking-[1.6px] text-[#555555] mb-4">The team</p>
+            <h2 class="font-display text-[clamp(2rem,4vw,3rem)] leading-[1.06] font-light tracking-tight text-[#111111]">
+              Leadership
+            </h2>
+          </div>
+          <p class="text-[14px] leading-[1.75] text-[#555555] max-w-sm lg:text-right">
+            A global team based across the US, Netherlands, Australia, Colombia, India, and the Philippines.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px bg-[#E5E5E2] border border-[#E5E5E2]">
+
+          <!-- Card 1 -->
+          <div class="bg-[#FAFAF7] px-8 py-10 flex flex-col gap-4">
+            <div class="h-12 w-12 bg-[#111111] grid place-items-center shrink-0">
+              <span class="font-mono text-[10px] tracking-[1.2px] uppercase text-white">AB</span>
+            </div>
+            <div>
+              <p class="text-[15px] font-medium text-[#111111]">Azim Barodawala</p>
+              <p class="font-mono text-[10px] uppercase tracking-[1.2px] text-[#555555] mt-1">Co-founder &amp; CEO</p>
+            </div>
+            <p class="text-[13px] leading-[1.75] text-[#555555]">Over a decade of travel and technology experience, focused on transforming airline revenue operations through intelligent automation.</p>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="bg-[#FAFAF7] px-8 py-10 flex flex-col gap-4">
+            <div class="h-12 w-12 bg-[#111111] grid place-items-center shrink-0">
+              <span class="font-mono text-[10px] tracking-[1.2px] uppercase text-white">FB</span>
+            </div>
+            <div>
+              <p class="text-[15px] font-medium text-[#111111]">Fenn Bailey</p>
+              <p class="font-mono text-[10px] uppercase tracking-[1.2px] text-[#555555] mt-1">Co-founder &amp; Technical Advisor</p>
+            </div>
+            <p class="text-[13px] leading-[1.75] text-[#555555]">Self-taught engineer with commercial software experience dating back to age 12, with deep expertise in building systems that operate at scale.</p>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="bg-[#FAFAF7] px-8 py-10 flex flex-col gap-4">
+            <div class="h-12 w-12 bg-[#111111] grid place-items-center shrink-0">
+              <span class="font-mono text-[10px] tracking-[1.2px] uppercase text-white">DC</span>
+            </div>
+            <div>
+              <p class="text-[15px] font-medium text-[#111111]">Delbert Cope</p>
+              <p class="font-mono text-[10px] uppercase tracking-[1.2px] text-[#555555] mt-1">Chief Technology Officer</p>
+            </div>
+            <p class="text-[13px] leading-[1.75] text-[#555555]">Leads technology strategy, governance, and innovation across the Vector platform — ensuring decisions ship reliably at airline scale.</p>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="bg-[#FAFAF7] px-8 py-10 flex flex-col gap-4">
+            <div class="h-12 w-12 bg-[#111111] grid place-items-center shrink-0">
+              <span class="font-mono text-[10px] tracking-[1.2px] uppercase text-white">AE</span>
+            </div>
+            <div>
+              <p class="text-[15px] font-medium text-[#111111]">Ana Maria Escobar</p>
+              <p class="font-mono text-[10px] uppercase tracking-[1.2px] text-[#555555] mt-1">VP Sales</p>
+            </div>
+            <p class="text-[13px] leading-[1.75] text-[#555555]">20+ years in IT and travel industry sales across global markets — bringing Vector to airlines at every stage of the commercial conversation.</p>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="bg-[#FAFAF7] px-8 py-10 flex flex-col gap-4">
+            <div class="h-12 w-12 bg-[#111111] grid place-items-center shrink-0">
+              <span class="font-mono text-[10px] tracking-[1.2px] uppercase text-white">AG</span>
+            </div>
+            <div>
+              <p class="text-[15px] font-medium text-[#111111]">Andrew Gorang</p>
+              <p class="font-mono text-[10px] uppercase tracking-[1.2px] text-[#555555] mt-1">VP Strategy &amp; Operations</p>
+            </div>
+            <p class="text-[13px] leading-[1.75] text-[#555555]">Strategy and business operations background from Greenlight, Intuit Mailchimp, and others — translating product capability into operational growth.</p>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="bg-[#FAFAF7] px-8 py-10 flex flex-col gap-4">
+            <div class="h-12 w-12 bg-[#111111] grid place-items-center shrink-0">
+              <span class="font-mono text-[10px] tracking-[1.2px] uppercase text-white">KE</span>
+            </div>
+            <div>
+              <p class="text-[15px] font-medium text-[#111111]">Kevin Earabino</p>
+              <p class="font-mono text-[10px] uppercase tracking-[1.2px] text-[#555555] mt-1">VP Customer Success</p>
+            </div>
+            <p class="text-[13px] leading-[1.75] text-[#555555]">Two decades leading customer success teams across SaaS organisations — ensuring airlines get measurable results from every Vector deployment.</p>
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- ── Values ─────────────────────────────────────────── -->
+      <section class="relative bg-[#111111] text-white py-20 md:py-24 px-8 md:px-10 lg:px-14 overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_30%_60%,#0A0A2A_0%,#111111_65%)]"></div>
+        <div class="relative z-10">
+
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14">
+            <div>
+              <p class="font-mono text-[11px] uppercase tracking-[1.6px] text-[#555555] mb-4">Culture</p>
+              <h2 class="font-display text-[clamp(2rem,4vw,3rem)] leading-[1.06] font-light tracking-tight text-white">
+                How we work
+              </h2>
+            </div>
+            <p class="text-[14px] leading-[1.75] text-white/50 max-w-sm lg:text-right">
+              The principles that guide every decision we make — inside the product and out.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-white/[0.06] border border-white/[0.06]">
+
+            <div class="bg-[#111111] px-8 py-10 flex flex-col gap-4 hover:bg-white/[0.03] transition-colors duration-300">
+              <p class="font-mono text-[9px] uppercase tracking-[1.6px] text-[#555555]">01</p>
+              <p class="font-mono text-[11px] uppercase tracking-[1.2px] text-white/85 font-medium">Precision over noise</p>
+              <p class="text-[13px] leading-[1.75] text-white/45">We measure what we recover, down to the seat and the flight. Outcomes matter more than activity.</p>
+            </div>
+
+            <div class="bg-[#111111] px-8 py-10 flex flex-col gap-4 hover:bg-white/[0.03] transition-colors duration-300">
+              <p class="font-mono text-[9px] uppercase tracking-[1.6px] text-[#555555]">02</p>
+              <p class="font-mono text-[11px] uppercase tracking-[1.2px] text-white/85 font-medium">Curiosity first</p>
+              <p class="text-[13px] leading-[1.75] text-white/45">We ask why airlines lose revenue before we decide how to recover it. Empathy for the problem drives every product decision.</p>
+            </div>
+
+            <div class="bg-[#111111] px-8 py-10 flex flex-col gap-4 hover:bg-white/[0.03] transition-colors duration-300">
+              <p class="font-mono text-[9px] uppercase tracking-[1.6px] text-[#555555]">03</p>
+              <p class="font-mono text-[11px] uppercase tracking-[1.2px] text-white/85 font-medium">Build to last</p>
+              <p class="text-[13px] leading-[1.75] text-white/45">We ship systems airlines rely on every day — not demos, not dashboards. If it doesn't work at scale, it doesn't ship.</p>
+            </div>
+
+            <div class="bg-[#111111] px-8 py-10 flex flex-col gap-4 hover:bg-white/[0.03] transition-colors duration-300">
+              <p class="font-mono text-[9px] uppercase tracking-[1.6px] text-[#555555]">04</p>
+              <p class="font-mono text-[11px] uppercase tracking-[1.2px] text-white/85 font-medium">Honest by default</p>
+              <p class="text-[13px] leading-[1.75] text-white/45">Every Vector decision is fully traceable. We hold ourselves to the same standard — transparent, humble, and direct.</p>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-[#E5E5E2] bg-[#FAFAF7] px-4 md:px-8 lg:px-14 py-16">
+      <div class="max-w-none w-full flex flex-col md:flex-row gap-12 md:justify-between md:items-start">
+        <div>
+          <div class="flex items-center gap-3">
+            <span class="h-9 w-9 bg-[#111111] grid place-items-center text-white font-mono text-[10px] tracking-[1.2px] uppercase">Vo</span>
+            <span class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#444444]">Volantio</span>
+          </div>
+          <p class="mt-6 text-sm leading-[22px] text-[#444444] max-w-xs">
+            Revenue execution platform for airlines. Identify, decide, and execute—automatically.
+          </p>
+        </div>
+        <nav class="flex flex-wrap gap-x-12 gap-y-6 font-mono text-[11px] uppercase tracking-[1.2px]">
+          <div class="space-y-4">
+            <p class="text-[#111111]/50">Platform</p>
+            <a href="product.html" class="block text-[#444444] hover:text-[#555555] transition-colors duration-150">Overview</a>
+            <a href="solutions.html" class="block text-[#444444] hover:text-[#555555] transition-colors duration-150">Solutions</a>
+            <a href="index.html#enterprise" class="block text-[#444444] hover:text-[#555555] transition-colors duration-150">Enterprise</a>
+          </div>
+          <div class="space-y-4">
+            <p class="text-[#111111]/50">Company</p>
+            <a href="about.html" class="block text-[#444444] hover:text-[#555555] transition-colors duration-150">About</a>
+            <a href="#" class="block text-[#444444] hover:text-[#555555] transition-colors duration-150">Legal</a>
+          </div>
+        </nav>
+      </div>
+      <p class="mt-16 font-mono text-[10px] uppercase tracking-[1.4px] text-[#444444]/60">
+        &copy; <span id="footer-year"></span> Volantio · Built for airline revenue
+      </p>
+    </footer>
+
+    <script>
+      document.getElementById('footer-year').textContent = new Date().getFullYear();
+
+      const header = document.querySelector('[data-header]');
+      if (header) {
+        window.addEventListener('scroll', () => {
+          header.classList.toggle('header-scrolled', window.scrollY > 10);
+        }, { passive: true });
+      }
+    </script>
+
+  </body>
+</html>
