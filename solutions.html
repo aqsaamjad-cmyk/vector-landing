@@ -62,17 +62,17 @@
           <span class="font-mono text-xs tracking-[1.2px] uppercase text-[#444444] group-hover:text-[#111111] transition-colors duration-150">Volantio</span>
         </a>
         <nav class="hidden lg:flex items-center gap-10" aria-label="Primary">
-          <a href="product.html" class="nav-link font-mono text-xs tracking-[1.2px] uppercase text-[#444444] hover:text-[#555555] transition-colors duration-150">Product</a>
-          <a href="solutions.html" class="nav-link font-mono text-xs tracking-[1.2px] uppercase text-[#555555] transition-colors duration-150">Solutions</a>
-          <a href="index.html#features" class="nav-link font-mono text-xs tracking-[1.2px] uppercase text-[#444444] hover:text-[#555555] transition-colors duration-150">Case studies</a>
-          <a href="about.html" class="nav-link font-mono text-xs tracking-[1.2px] uppercase text-[#444444] hover:text-[#555555] transition-colors duration-150">About</a>
-          <a href="#" class="nav-link font-mono text-xs tracking-[1.2px] uppercase text-[#444444] hover:text-[#555555] transition-colors duration-150">Resources</a>
+          <a href="product.html" class="nav-link font-mono text-xs tracking-[1.2px] uppercase text-[#444444] hover:text-[#111111] transition-colors duration-150">Product</a>
+          <a href="solutions.html" class="nav-link font-mono text-xs tracking-[1.2px] uppercase text-[#111111] transition-colors duration-150" style="border-bottom:1.5px solid #111111;padding-bottom:2px">Solutions</a>
+          <a href="index.html#features" class="nav-link font-mono text-xs tracking-[1.2px] uppercase text-[#444444] hover:text-[#111111] transition-colors duration-150">Case studies</a>
+          <a href="about.html" class="nav-link font-mono text-xs tracking-[1.2px] uppercase text-[#444444] hover:text-[#111111] transition-colors duration-150">About</a>
+          <a href="#" class="nav-link font-mono text-xs tracking-[1.2px] uppercase text-[#444444] hover:text-[#111111] transition-colors duration-150">Resources</a>
         </nav>
         <div class="flex items-center gap-3">
           <a
             href="#contact"
             class="inline-flex font-mono text-xs tracking-[1.2px] uppercase text-white bg-[#111111] px-6 py-5 border-0 hover:bg-[#555555] transition-colors duration-300"
-          >Book a demo</a>
+          >Contact us</a>
         </div>
       </div>
     </header>
@@ -87,14 +87,14 @@
 
           <!-- Top: eyebrow + headline + CTAs -->
           <div class="space-y-8 max-w-2xl">
-            <p class="font-mono text-[11px] uppercase tracking-[1.6px] text-[#555555]">Use cases</p>
+            <p class="font-mono text-[11px] uppercase tracking-[1.6px] text-[#555555]">Solutions</p>
 
             <h1 class="font-display text-[clamp(2.6rem,5vw,4rem)] leading-[1.02] font-light tracking-tight text-[#111111]">
-              Every departure has<br>revenue gaps. This is<br>how Vector closes them.
+              Every revenue problem<br>airlines face. A dedicated<br>agent for each one.
             </h1>
 
             <p class="text-base leading-[26px] text-[#555555] mx-auto max-w-md">
-              Demand imbalance, undersold cabins, overbooking, disruption — Vector closes each gap automatically, before the gate opens.
+              Three purpose-built agents. Four classes of airline revenue problem. Vector handles each one autonomously — from detection through to execution.
             </p>
 
             <div class="flex flex-wrap justify-center gap-4 pt-2">
@@ -133,279 +133,890 @@
       </section>
 
 
-      <!-- ── Solution 01: Demand Rebalancing ─────────────── -->
-      <section data-sol-section="0" class="relative border-t border-[#E5E5E2] overflow-hidden">
+      <!-- ── Agent Explorer (tabbed) ──────────────────── -->
+      <section id="scenarios-sol" class="relative border-t border-[#E5E5E2] overflow-hidden">
 
-        <!-- Section header row -->
-        <div class="border-b border-[#E5E5E2] px-8 lg:px-14 py-5 flex items-center gap-5 bg-white">
-          <span class="font-mono text-[11px] text-[#777777] tracking-[1.4px]">01</span>
-          <span class="w-px h-3 bg-[#E5E5E2]"></span>
-          <span class="font-mono text-[11px] uppercase tracking-[1.6px] text-[#555555]">Demand Rebalancing</span>
-        </div>
-
-        <div class="flex flex-col lg:flex-row">
-
-          <!-- Left: copy -->
-          <div class="lg:w-[50%] px-8 md:px-12 lg:px-14 py-14 lg:py-20 flex flex-col justify-center bg-white">
-            <h2 class="font-display text-[clamp(2rem,3.5vw,3rem)] leading-[1.06] font-light tracking-tight text-[#111111] mb-4">
-              Demand Rebalancing
+        <!-- Section header -->
+        <div class="px-8 lg:px-14 py-10 border-b border-[#E5E5E2] bg-white flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+          <div>
+            <p class="font-mono text-[11px] uppercase tracking-[1.6px] text-[#555555] mb-3">Explore by agent</p>
+            <h2 class="font-display text-[clamp(1.8rem,3vw,2.6rem)] leading-[1.06] font-light tracking-tight text-[#111111]">
+              Three agents. Every revenue problem airlines face.
             </h2>
-            <p class="font-mono text-[11px] uppercase tracking-[1.4px] text-[#888888] mb-8 max-w-[440px]">One flight overbooked. The one next to it, half-empty.</p>
-            <p class="text-[14px] leading-[1.85] text-[#666666] mb-5 max-w-[440px]">
-              Two departures. Same route. One overbooked by 9, the next with 34 empty seats. With no system bridging them, one flight carries compensation risk while the other departs undersold.
-            </p>
-            <p class="text-[14px] leading-[1.85] text-[#444444] mb-10 max-w-[440px]">
-              Vector identifies passengers with booking flexibility, scores reallocation candidates against policy rules, and moves bookings between flights — before check-in opens, without a call centre.
-            </p>
-            <div class="inline-flex flex-wrap items-baseline gap-x-4 gap-y-2 border-l-2 border-[#111111] pl-5">
-              <span class="font-display text-[clamp(1.6rem,2.8vw,2.2rem)] font-light text-[#111111] leading-tight">+$6,400</span>
-              <span class="font-mono text-[12px] uppercase tracking-[1.2px] text-[#555555]">per occurrence · both flights normalized</span>
-            </div>
           </div>
+          <a href="product.html" class="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[1.2px] text-[#555555] hover:text-[#111111] transition-colors duration-200 shrink-0 self-start lg:self-end">
+            How agents work <svg class="w-3 h-3" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 5h6M5 2l3 3-3 3"/></svg>
+          </a>
+        </div>
 
-          <!-- Right: panel -->
-          <div class="lg:w-[50%] relative bg-[#F5F5F3] min-h-[480px] overflow-hidden flex-shrink-0 border-l border-[#E5E5E2]">
-            <div class="absolute inset-0 flex items-center justify-center px-10 lg:px-16">
-              <div class="w-full max-w-[440px] space-y-4">
-                <div class="flex items-center justify-between mb-6">
-                  <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#AAAAAA] animate-pulse"></span><span class="font-mono text-[12px] uppercase tracking-[1.8px] text-[#888888]">Demand analysis · Live</span></div>
-                  <span class="font-mono text-[11px] text-[#666666] border border-[#E5E5E2] px-2 py-0.5">2 flights · 1 route</span>
-                </div>
-                <div class="space-y-3">
-                  <div class="bg-white border border-[#E5E5E2] px-5 py-4">
-                    <div class="flex items-center justify-between mb-3">
-                      <span class="font-mono text-[11px] text-[#111111] font-medium">AA456</span>
-                      <span class="font-mono text-[11px] text-[#555555] border border-[#CCCCCC] px-1.5 py-0.5">+9 overbooked</span>
-                    </div>
-                    <div class="h-2 bg-[#E5E5E2] w-full overflow-hidden">
-                      <div id="sol-p0-bar456" class="h-full bg-[#555555] transition-all duration-1000 ease-out" style="width:0%"></div>
-                    </div>
-                    <div class="flex justify-between mt-1.5">
-                      <span class="font-mono text-[12px] text-[#666666]">0%</span>
-                      <span class="font-mono text-[12px] text-[#555555]">109% · 189 pax</span>
-                    </div>
-                  </div>
-                  <div id="sol-p0-arrow" class="flex items-center justify-center gap-3 py-1 opacity-0 transition-opacity duration-500">
-                    <div class="flex-1 h-px bg-[#E5E5E2]"></div>
-                    <div class="flex items-center gap-1.5 bg-white border border-[#E5E5E2] px-3 py-1.5">
-                      <span class="font-mono text-[11px] text-[#666666]">Moving 9 bookings</span>
-                      <svg class="w-3 h-3 text-[#666666]" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 6h8M7 3l3 3-3 3"/></svg>
-                    </div>
-                    <div class="flex-1 h-px bg-[#E5E5E2]"></div>
-                  </div>
-                  <div class="bg-white border border-[#E5E5E2] px-5 py-4">
-                    <div class="flex items-center justify-between mb-3">
-                      <span class="font-mono text-[11px] text-[#111111] font-medium">AA123</span>
-                      <span class="font-mono text-[11px] text-[#555555] border border-[#CCCCCC] px-1.5 py-0.5">−34 undersold</span>
-                    </div>
-                    <div class="h-2 bg-[#E5E5E2] w-full overflow-hidden">
-                      <div id="sol-p0-bar123" class="h-full bg-[#888888] transition-all duration-1000 ease-out" style="width:0%"></div>
-                    </div>
-                    <div class="flex justify-between mt-1.5">
-                      <span class="font-mono text-[12px] text-[#666666]">0%</span>
-                      <span class="font-mono text-[12px] text-[#555555]">66% · 114 pax</span>
-                    </div>
-                  </div>
-                </div>
-                <div id="sol-p0-result" class="mt-4 bg-white border border-[#E5E5E2] px-5 py-3 opacity-0 transition-opacity duration-500">
-                  <p class="font-mono text-[11px] uppercase tracking-[1.4px] text-[#999999] mb-1.5">After rebalancing</p>
-                  <p class="font-mono text-[11px] text-[#444444]">Both flights at 80–89% · +$6,400 load gain</p>
-                </div>
+        <!-- Split: left sidebar + right panels -->
+        <div class="flex" style="min-height:620px">
+
+          <!-- Left: agent nav -->
+          <div class="shrink-0 border-r border-[#E5E5E2]" style="width:260px">
+
+            <!-- Arbitrage tab (active by default) -->
+            <button
+              id="tab-arbitrage"
+              onclick="setActiveAgent('arbitrage')"
+              class="w-full text-left px-6 py-6 border-b border-[#E5E5E2] flex flex-col gap-2"
+              style="border-left:3px solid #111111; background:#ffffff"
+            >
+              <div class="flex items-center gap-2.5">
+                <span class="tab-dot h-1.5 w-1.5 rounded-full shrink-0" style="background:#555555"></span>
+                <span class="tab-label font-mono text-[11px] uppercase tracking-[1.4px]" style="color:#111111">Arbitrage Agent</span>
               </div>
-            </div>
-          </div>
+              <p class="text-[12px] leading-[1.55] text-[#888888] pl-[18px]">Demand balancing &amp; revenue recovery</p>
+              <p class="font-mono text-[10px] uppercase tracking-[1.2px] text-[#BBBBBB] pl-[18px]">3 solutions</p>
+            </button>
 
-        </div>
-      </section>
+            <!-- Oversell tab -->
+            <button
+              id="tab-oversell"
+              onclick="setActiveAgent('oversell')"
+              class="w-full text-left px-6 py-6 border-b border-[#E5E5E2] flex flex-col gap-2"
+              style="border-left:3px solid transparent; background:#FAFAF7"
+            >
+              <div class="flex items-center gap-2.5">
+                <span class="tab-dot h-1.5 w-1.5 rounded-full shrink-0" style="background:#CCCCCC"></span>
+                <span class="tab-label font-mono text-[11px] uppercase tracking-[1.4px]" style="color:#888888">Oversell Agent</span>
+              </div>
+              <p class="text-[12px] leading-[1.55] text-[#AAAAAA] pl-[18px]">Overbooking, no-show &amp; voluntary management</p>
+              <p class="font-mono text-[10px] uppercase tracking-[1.2px] text-[#CCCCCC] pl-[18px]">3 solutions</p>
+            </button>
 
-      <!-- ── Solution 02: Revenue Recovery ───────────────── -->
-      <section data-sol-section="1" class="relative border-t border-[#E5E5E2] overflow-hidden">
+            <!-- Signals tab -->
+            <button
+              id="tab-signals"
+              onclick="setActiveAgent('signals')"
+              class="w-full text-left px-6 py-6 border-b border-[#E5E5E2] flex flex-col gap-2"
+              style="border-left:3px solid transparent; background:#FAFAF7"
+            >
+              <div class="flex items-center gap-2.5">
+                <span class="tab-dot h-1.5 w-1.5 rounded-full shrink-0" style="background:#CCCCCC"></span>
+                <span class="tab-label font-mono text-[11px] uppercase tracking-[1.4px]" style="color:#888888">Signals Agent</span>
+              </div>
+              <p class="text-[12px] leading-[1.55] text-[#AAAAAA] pl-[18px]">Disruption, demand &amp; connection management</p>
+              <p class="font-mono text-[10px] uppercase tracking-[1.2px] text-[#CCCCCC] pl-[18px]">3 solutions</p>
+            </button>
 
-        <!-- Section header row -->
-        <div class="border-b border-[#E5E5E2] px-8 lg:px-14 py-5 flex items-center gap-5 bg-[#FAFAF7]">
-          <span class="font-mono text-[11px] text-[#777777] tracking-[1.4px]">02</span>
-          <span class="w-px h-3 bg-[#E5E5E2]"></span>
-          <span class="font-mono text-[11px] uppercase tracking-[1.6px] text-[#555555]">Revenue Recovery</span>
-        </div>
+          </div><!-- /left sidebar -->
 
-        <div class="flex flex-col lg:flex-row">
+          <!-- Right: content panels -->
+          <div class="flex-1 overflow-hidden overflow-y-auto">
 
-          <!-- Left: copy -->
-          <div class="lg:w-[50%] px-8 md:px-12 lg:px-14 py-14 lg:py-20 flex flex-col justify-center bg-white">
-            <h2 class="font-display text-[clamp(2rem,3.5vw,3rem)] leading-[1.06] font-light tracking-tight text-[#111111] mb-4">
-              Revenue Recovery
+            <!-- ── Arbitrage panel ────────────────────────── -->
+            <div id="panel-arbitrage">
+
+              <!-- Agent overview -->
+              <div class="px-10 py-8 bg-white border-b border-[#E5E5E2]">
+                <p class="font-mono text-[11px] uppercase tracking-[1.6px] text-[#555555] mb-2">Arbitrage Agent</p>
+                <h3 class="font-display text-[clamp(1.4rem,2.4vw,2rem)] leading-[1.1] font-light text-[#111111] mb-3">
+                  Closes yield gaps between overbooked and undersold flights — on the same route, at the same moment.
+                </h3>
+                <p class="text-[13px] leading-[1.8] text-[#666666] max-w-[560px]">
+                  Reads parallel demand every 30 seconds. Finds the gap. Scores candidates against your policy rules. Moves bookings — before check-in freezes the options.
+                </p>
+              </div>
+
+              <!-- Solution row 1: Demand Rebalancing -->
+              <div class="flex flex-col lg:flex-row border-b border-[#E5E5E2]">
+                <div class="lg:w-[50%] px-10 py-12 flex flex-col justify-center bg-white">
+                  <p class="font-mono text-[10px] uppercase tracking-[1.6px] text-[#777777] mb-5">Solution 01 · Demand Rebalancing</p>
+                  <h4 class="font-display text-[clamp(1.5rem,2.4vw,2rem)] leading-[1.1] font-light text-[#111111] mb-3">Two flights. One route. One overbooked, one empty. Vector closes the gap.</h4>
+                  <p class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#888888] mb-6 max-w-[380px]">One flight overbooked. The one next to it, half-empty.</p>
+                  <p class="text-[13px] leading-[1.8] text-[#666666] mb-4 max-w-[380px]">
+                    Two departures. Same route. One overbooked by 9, the next with 34 empty seats. Without a system bridging them, one carries compensation risk while the other departs undersold.
+                  </p>
+                  <p class="text-[13px] leading-[1.8] text-[#444444] mb-8 max-w-[380px]">
+                    Vector identifies passengers with booking flexibility, scores reallocation candidates against policy rules, and moves bookings between flights — before check-in opens, without a call centre.
+                  </p>
+                  <div class="inline-flex flex-wrap items-baseline gap-x-4 gap-y-2 border-l-2 border-[#111111] pl-5">
+                    <span class="font-display text-[clamp(1.4rem,2.2vw,1.8rem)] font-light text-[#111111] leading-tight">+$6,400</span>
+                    <span class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#555555]">per occurrence · both flights normalised</span>
+                  </div>
+                </div>
+                <div class="lg:w-[50%] relative bg-[#F5F5F3] min-h-[380px] overflow-hidden flex-shrink-0 border-l border-[#E5E5E2]">
+                  <div class="absolute inset-0 flex items-center justify-center px-8 lg:px-12">
+                    <div class="w-full max-w-[400px] space-y-4">
+                      <div class="flex items-center justify-between mb-6">
+                        <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#AAAAAA] animate-pulse"></span><span class="font-mono text-[12px] uppercase tracking-[1.8px] text-[#888888]">Demand analysis · Live</span></div>
+                        <span class="font-mono text-[11px] text-[#666666] border border-[#E5E5E2] px-2 py-0.5">2 flights · 1 route</span>
+                      </div>
+                      <div class="space-y-3">
+                        <div class="bg-white border border-[#E5E5E2] px-5 py-4">
+                          <div class="flex items-center justify-between mb-3">
+                            <span class="font-mono text-[11px] text-[#111111] font-medium">AA456</span>
+                            <span class="font-mono text-[11px] text-[#555555] border border-[#CCCCCC] px-1.5 py-0.5">+9 overbooked</span>
+                          </div>
+                          <div class="h-2 bg-[#E5E5E2] w-full overflow-hidden">
+                            <div id="sol-p0-bar456" class="h-full bg-[#555555] transition-all duration-1000 ease-out" style="width:0%"></div>
+                          </div>
+                          <div class="flex justify-between mt-1.5">
+                            <span class="font-mono text-[12px] text-[#666666]">0%</span>
+                            <span class="font-mono text-[12px] text-[#555555]">109% · 189 pax</span>
+                          </div>
+                        </div>
+                        <div id="sol-p0-arrow" class="flex items-center justify-center gap-3 py-1 opacity-0 transition-opacity duration-500">
+                          <div class="flex-1 h-px bg-[#E5E5E2]"></div>
+                          <div class="flex items-center gap-1.5 bg-white border border-[#E5E5E2] px-3 py-1.5">
+                            <span class="font-mono text-[11px] text-[#666666]">Moving 9 bookings</span>
+                            <svg class="w-3 h-3 text-[#666666]" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 6h8M7 3l3 3-3 3"/></svg>
+                          </div>
+                          <div class="flex-1 h-px bg-[#E5E5E2]"></div>
+                        </div>
+                        <div class="bg-white border border-[#E5E5E2] px-5 py-4">
+                          <div class="flex items-center justify-between mb-3">
+                            <span class="font-mono text-[11px] text-[#111111] font-medium">AA123</span>
+                            <span class="font-mono text-[11px] text-[#555555] border border-[#CCCCCC] px-1.5 py-0.5">−34 undersold</span>
+                          </div>
+                          <div class="h-2 bg-[#E5E5E2] w-full overflow-hidden">
+                            <div id="sol-p0-bar123" class="h-full bg-[#888888] transition-all duration-1000 ease-out" style="width:0%"></div>
+                          </div>
+                          <div class="flex justify-between mt-1.5">
+                            <span class="font-mono text-[12px] text-[#666666]">0%</span>
+                            <span class="font-mono text-[12px] text-[#555555]">66% · 114 pax</span>
+                          </div>
+                        </div>
+                      </div>
+                      <div id="sol-p0-result" class="mt-4 bg-white border border-[#E5E5E2] px-5 py-3 opacity-0 transition-opacity duration-500">
+                        <p class="font-mono text-[11px] uppercase tracking-[1.4px] text-[#999999] mb-1.5">After rebalancing</p>
+                        <p class="font-mono text-[11px] text-[#444444]">Both flights at 80–89% · +$6,400 load gain</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div><!-- /sol row 1 -->
+
+              <!-- Solution row 2: Revenue Recovery -->
+              <div class="flex flex-col lg:flex-row">
+                <div class="lg:w-[50%] px-10 py-12 flex flex-col justify-center bg-[#FAFAF7]">
+                  <p class="font-mono text-[10px] uppercase tracking-[1.6px] text-[#777777] mb-5">Solution 02 · Revenue Recovery</p>
+                  <h4 class="font-display text-[clamp(1.5rem,2.4vw,2rem)] leading-[1.1] font-light text-[#111111] mb-3">Business cabin 62% full at T−4h. 9 upgrade offers sent. 9 seats filled.</h4>
+                  <p class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#888888] mb-6 max-w-[380px]">Demand shifted after booking closed. 14 empty seats. Pricing window gone.</p>
+                  <p class="text-[13px] leading-[1.8] text-[#666666] mb-4 max-w-[380px]">
+                    Demand shifted after booking closed. What looked full at T−7 is now 14 empty seats hours before departure. The pricing window is gone. The revenue doesn't have to be.
+                  </p>
+                  <p class="text-[13px] leading-[1.8] text-[#444444] mb-8 max-w-[380px]">
+                    Vector identifies the 9 coach passengers who match the upgrade profile, surfaces personalised offers, and fills the cabin — without a human touching a single booking.
+                  </p>
+                  <div class="inline-flex flex-wrap items-baseline gap-x-4 gap-y-2 border-l-2 border-[#111111] pl-5">
+                    <span class="font-display text-[clamp(1.4rem,2.2vw,1.8rem)] font-light text-[#111111] leading-tight">+$11,700</span>
+                    <span class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#555555]">recovered · 9 seats filled, 4 hrs before departure</span>
+                  </div>
+                </div>
+                <div class="lg:w-[50%] relative bg-[#F5F5F3] min-h-[380px] overflow-hidden flex-shrink-0 border-l border-[#E5E5E2]">
+                  <div class="absolute inset-0 flex items-center justify-center px-8 lg:px-12">
+                    <div class="w-full max-w-[400px] space-y-4">
+                      <div class="flex items-center justify-between mb-6">
+                        <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#888888] animate-pulse"></span><span class="font-mono text-[12px] uppercase tracking-[1.8px] text-[#888888]">Revenue recovery · AA789</span></div>
+                        <span class="font-mono text-[11px] text-[#666666] border border-[#E5E5E2] px-2 py-0.5">JFK–LAX · T−4h</span>
+                      </div>
+                      <div class="space-y-2.5">
+                        <div id="sol-p1-c0" class="bg-white border border-[#E5E5E2] px-5 py-3 flex justify-between items-center opacity-0 -translate-y-1 transition-all duration-400">
+                          <span class="font-mono text-[12px] uppercase tracking-[1.2px] text-[#666666]">Cabin load</span>
+                          <span class="font-mono text-[11px] text-[#444444]">62% · 14 unsold seats</span>
+                        </div>
+                        <div id="sol-p1-c1" class="bg-white border border-[#E5E5E2] px-5 py-3 flex justify-between items-center opacity-0 -translate-y-1 transition-all duration-400">
+                          <span class="font-mono text-[12px] uppercase tracking-[1.2px] text-[#666666]">Upgrade candidates</span>
+                          <span class="font-mono text-[11px] text-[#111111]">9 passengers eligible</span>
+                        </div>
+                        <div id="sol-p1-c2" class="bg-[#EBEBEA] border border-[#CCCCCC] px-5 py-3 flex justify-between items-center opacity-0 transition-opacity duration-400">
+                          <span class="font-mono text-[12px] uppercase tracking-[1.2px] text-[#111111]">Action selected</span>
+                          <span class="font-mono text-[11px] text-[#444444]">Targeted upgrade offer</span>
+                        </div>
+                      </div>
+                      <div id="sol-p1-result" class="mt-2 px-5 py-3 border border-[#E5E5E2] bg-white opacity-0 transition-opacity duration-500">
+                        <p class="font-mono text-[11px] uppercase tracking-[1.4px] text-[#999999] mb-1.5">Projected outcome</p>
+                        <p class="font-mono text-[11px] text-[#444444]">+$11,700 revenue recovery · 9 seats filled</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div><!-- /sol row 2 -->
+
+              <!-- Solution row 3: Last-Seat Fill -->
+              <div class="flex flex-col lg:flex-row border-t border-[#E5E5E2]">
+                <div class="lg:w-[50%] px-10 py-12 flex flex-col justify-center bg-white">
+                  <p class="font-mono text-[10px] uppercase tracking-[1.6px] text-[#777777] mb-5">Solution 03 · Last-Seat Fill</p>
+                  <h4 class="font-display text-[clamp(1.5rem,2.4vw,2rem)] leading-[1.1] font-light text-[#111111] mb-3">6 seats unsold at T−90 min. 6 targeted offers. Flight closes out.</h4>
+                  <p class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#888888] mb-6 max-w-[380px]">The final 6 seats. 90 minutes to departure. No offers sent.</p>
+                  <p class="text-[13px] leading-[1.8] text-[#666666] mb-4 max-w-[380px]">
+                    A flight approaches departure with 6 unsold seats. No campaign has run, no analyst is watching, and the standard pricing window has long passed. Those seats will depart empty.
+                  </p>
+                  <p class="text-[13px] leading-[1.8] text-[#444444] mb-8 max-w-[380px]">
+                    Vector identifies 6 passengers on adjacent bookings who match a last-minute price profile, surfaces targeted offers at the right price point, and closes out the remaining inventory — automatically, within the final 90 minutes.
+                  </p>
+                  <div class="inline-flex flex-wrap items-baseline gap-x-4 gap-y-2 border-l-2 border-[#111111] pl-5">
+                    <span class="font-display text-[clamp(1.4rem,2.2vw,1.8rem)] font-light text-[#111111] leading-tight">+$3,200</span>
+                    <span class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#555555]">final 6 seats filled · T−90 min</span>
+                  </div>
+                </div>
+                <div class="lg:w-[50%] relative bg-[#F5F5F3] min-h-[380px] overflow-hidden flex-shrink-0 border-l border-[#E5E5E2]">
+                  <div class="absolute inset-0 flex items-center justify-center px-8 lg:px-12">
+                    <div class="w-full max-w-[400px] space-y-4">
+                      <div class="flex items-center justify-between mb-6">
+                        <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#888888] animate-pulse"></span><span class="font-mono text-[12px] uppercase tracking-[1.8px] text-[#888888]">Last-seat optimizer · AA567</span></div>
+                        <span class="font-mono text-[11px] text-[#666666] border border-[#E5E5E2] px-2 py-0.5">LHR–JFK · T−90m</span>
+                      </div>
+                      <div class="space-y-2">
+                        <div id="sol-p4-s0" class="flex items-center justify-between bg-white border border-[#E5E5E2] px-5 py-2.5 opacity-0 transition-opacity duration-350">
+                          <span class="font-mono text-[11px] text-[#666666]">Seat 12C · matched profile</span>
+                          <span class="font-mono text-[10px] uppercase tracking-[1px] text-[#555555] border border-[#CCCCCC] px-1.5 py-0.5">Offer sent</span>
+                        </div>
+                        <div id="sol-p4-s1" class="flex items-center justify-between bg-white border border-[#E5E5E2] px-5 py-2.5 opacity-0 transition-opacity duration-350">
+                          <span class="font-mono text-[11px] text-[#666666]">Seat 12D · matched profile</span>
+                          <span class="font-mono text-[10px] uppercase tracking-[1px] text-[#555555] border border-[#CCCCCC] px-1.5 py-0.5">Offer sent</span>
+                        </div>
+                        <div id="sol-p4-s2" class="flex items-center justify-between bg-white border border-[#E5E5E2] px-5 py-2.5 opacity-0 transition-opacity duration-350">
+                          <span class="font-mono text-[11px] text-[#666666]">Seat 14A · matched profile</span>
+                          <span class="font-mono text-[10px] uppercase tracking-[1px] text-[#555555] border border-[#CCCCCC] px-1.5 py-0.5">Offer sent</span>
+                        </div>
+                        <div id="sol-p4-s3" class="flex items-center justify-between bg-[#EBEBEA] border border-[#CCCCCC] px-5 py-2.5 opacity-0 transition-opacity duration-350">
+                          <span class="font-mono text-[11px] text-[#333333]">3 more accepted</span>
+                          <span class="font-mono text-[10px] uppercase tracking-[1px] text-[#444444] border border-[#999999] px-1.5 py-0.5">Booked</span>
+                        </div>
+                      </div>
+                      <div id="sol-p4-result" class="mt-2 px-5 py-3 border border-[#E5E5E2] bg-white opacity-0 transition-opacity duration-500">
+                        <p class="font-mono text-[11px] uppercase tracking-[1.4px] text-[#999999] mb-1.5">Flight closed out</p>
+                        <p class="font-mono text-[11px] text-[#444444]">+$3,200 · all 6 remaining seats sold · T−90 min</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div><!-- /sol row 3 -->
+
+            </div><!-- /panel-arbitrage -->
+
+            <!-- ── Oversell panel ─────────────────────────── -->
+            <div id="panel-oversell" style="display:none">
+
+              <!-- Agent overview -->
+              <div class="px-10 py-8 bg-white border-b border-[#E5E5E2]">
+                <p class="font-mono text-[11px] uppercase tracking-[1.6px] text-[#555555] mb-2">Oversell Agent</p>
+                <h3 class="font-display text-[clamp(1.4rem,2.4vw,2rem)] leading-[1.1] font-light text-[#111111] mb-3">
+                  Resolves overbooking before it ever becomes a gate problem.
+                </h3>
+                <p class="text-[13px] leading-[1.8] text-[#666666] max-w-[560px]">
+                  Catches overbooking risk before it ever reaches the gate. Finds voluntary candidates, calculates the minimum-cost resolution, and surfaces an approval-ready plan — hours before it becomes a compensation problem.
+                </p>
+              </div>
+
+              <!-- Solution row: Overbooking Management -->
+              <div class="flex flex-col lg:flex-row">
+                <div class="lg:w-[50%] px-10 py-12 flex flex-col justify-center bg-white">
+                  <p class="font-mono text-[10px] uppercase tracking-[1.6px] text-[#777777] mb-5">Solution 01 · Overbooking Management</p>
+                  <h4 class="font-display text-[clamp(1.5rem,2.4vw,2rem)] leading-[1.1] font-light text-[#111111] mb-3">IDB risk flagged at T−2h. 11 volunteers found. Compensation avoided entirely.</h4>
+                  <p class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#888888] mb-6 max-w-[380px]">Overbooking caught at the gate. Options gone. Costs locked in.</p>
+                  <p class="text-[13px] leading-[1.8] text-[#666666] mb-4 max-w-[380px]">
+                    When overbooking is caught at boarding, options are limited, compensation is expensive, and the experience is damaging. Most airlines wait until the last moment because they lack the tools to act earlier.
+                  </p>
+                  <p class="text-[13px] leading-[1.8] text-[#444444] mb-8 max-w-[380px]">
+                    Vector flags the risk hours before the gate opens. It identifies 11 voluntary candidates, calculates optimal compensation, and surfaces 3 re-routing options — all approval-ready, with no analyst involved.
+                  </p>
+                  <div class="inline-flex flex-wrap items-baseline gap-x-4 gap-y-2 border-l-2 border-[#111111] pl-5">
+                    <span class="font-display text-[clamp(1.4rem,2.2vw,1.8rem)] font-light text-[#111111] leading-tight">IDB risk eliminated</span>
+                    <span class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#555555]">~$4,800 in compensation avoided</span>
+                  </div>
+                </div>
+                <div class="lg:w-[50%] relative bg-[#F5F5F3] min-h-[380px] overflow-hidden flex-shrink-0 border-l border-[#E5E5E2]">
+                  <div class="absolute inset-0 flex items-center justify-center px-8 lg:px-12">
+                    <div class="w-full max-w-[400px] space-y-4">
+                      <div class="flex items-center justify-between mb-6">
+                        <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#AAAAAA] animate-pulse"></span><span class="font-mono text-[12px] uppercase tracking-[1.8px] text-[#888888]">Oversell management · AA123</span></div>
+                        <span class="font-mono text-[11px] text-[#666666] border border-[#E5E5E2] px-2 py-0.5">ORD–LHR · T−2h</span>
+                      </div>
+                      <div class="space-y-2.5">
+                        <div id="sol-p2-r0" class="flex items-center gap-4 bg-white border border-[#E5E5E2] px-5 py-3 opacity-0 translate-x-2 transition-all duration-350">
+                          <span class="h-1.5 w-1.5 rounded-full bg-[#AAAAAA] shrink-0"></span>
+                          <span class="font-mono text-[12px] uppercase tracking-[1px] text-[#555555]">8 passengers at risk of IDB</span>
+                        </div>
+                        <div id="sol-p2-r1" class="flex items-center gap-4 bg-white border border-[#E5E5E2] px-5 py-3 opacity-0 translate-x-2 transition-all duration-350">
+                          <span class="h-1.5 w-1.5 rounded-full bg-[#999999] shrink-0"></span>
+                          <span class="font-mono text-[12px] uppercase tracking-[1px] text-[#555555]">11 voluntary candidates identified</span>
+                        </div>
+                        <div id="sol-p2-r2" class="flex items-center gap-4 bg-[#EBEBEA] border border-[#CCCCCC] px-5 py-3 opacity-0 translate-x-2 transition-all duration-350">
+                          <span class="h-1.5 w-1.5 rounded-full bg-[#555555] shrink-0"></span>
+                          <span class="font-mono text-[12px] uppercase tracking-[1px] text-[#111111]">3 alt. flights with capacity available</span>
+                        </div>
+                      </div>
+                      <div id="sol-p2-result" class="mt-2 px-5 py-3 border border-[#E5E5E2] bg-white opacity-0 transition-opacity duration-500">
+                        <p class="font-mono text-[11px] uppercase tracking-[1.4px] text-[#999999] mb-1.5">Resolution</p>
+                        <p class="font-mono text-[11px] text-[#444444]">IDB risk eliminated · ~$4,800 compensation saved</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div><!-- /sol row -->
+
+              <!-- Solution row 2: No-Show Recovery -->
+              <div class="flex flex-col lg:flex-row border-t border-[#E5E5E2]">
+                <div class="lg:w-[50%] px-10 py-12 flex flex-col justify-center bg-[#FAFAF7]">
+                  <p class="font-mono text-[10px] uppercase tracking-[1.6px] text-[#777777] mb-5">Solution 02 · No-Show Recovery</p>
+                  <h4 class="font-display text-[clamp(1.5rem,2.4vw,2rem)] leading-[1.1] font-light text-[#111111] mb-3">11 no-shows predicted at 94% confidence. 11 slots opened. $8,400 recovered.</h4>
+                  <p class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#888888] mb-6 max-w-[380px]">Predicted no-shows leaving recoverable capacity on the table.</p>
+                  <p class="text-[13px] leading-[1.8] text-[#666666] mb-4 max-w-[380px]">
+                    Historical show-rates suggest 11 passengers won't board. But without a real-time prediction model, those seats sit protected until the gate closes — unused.
+                  </p>
+                  <p class="text-[13px] leading-[1.8] text-[#444444] mb-8 max-w-[380px]">
+                    Vector scores every booking against live no-show probability signals and opens incremental inventory for acceptance when confidence is high — recovering yield that would otherwise walk out the door.
+                  </p>
+                  <div class="inline-flex flex-wrap items-baseline gap-x-4 gap-y-2 border-l-2 border-[#111111] pl-5">
+                    <span class="font-display text-[clamp(1.4rem,2.2vw,1.8rem)] font-light text-[#111111] leading-tight">+$8,400</span>
+                    <span class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#555555]">11 incremental bookings accepted safely</span>
+                  </div>
+                </div>
+                <div class="lg:w-[50%] relative bg-[#F5F5F3] min-h-[380px] overflow-hidden flex-shrink-0 border-l border-[#E5E5E2]">
+                  <div class="absolute inset-0 flex items-center justify-center px-8 lg:px-12">
+                    <div class="w-full max-w-[400px] space-y-4">
+                      <div class="flex items-center justify-between mb-6">
+                        <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#AAAAAA] animate-pulse"></span><span class="font-mono text-[12px] uppercase tracking-[1.8px] text-[#888888]">No-show prediction · DFW–MIA</span></div>
+                        <span class="font-mono text-[11px] text-[#666666] border border-[#E5E5E2] px-2 py-0.5">T−6h</span>
+                      </div>
+                      <div class="space-y-3">
+                        <div id="sol-p5-r0" class="bg-white border border-[#E5E5E2] px-5 py-4 opacity-0 transition-opacity duration-400">
+                          <div class="flex justify-between mb-2">
+                            <span class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#666666]">No-show probability</span>
+                            <span class="font-mono text-[11px] text-[#444444]">94%</span>
+                          </div>
+                          <div class="h-1.5 bg-[#E5E5E2] w-full overflow-hidden">
+                            <div id="sol-p5-bar" class="h-full bg-[#555555] transition-all duration-1000 ease-out" style="width:0%"></div>
+                          </div>
+                        </div>
+                        <div id="sol-p5-r1" class="flex items-center justify-between bg-white border border-[#E5E5E2] px-5 py-3 opacity-0 transition-opacity duration-350">
+                          <span class="font-mono text-[12px] uppercase tracking-[1.2px] text-[#666666]">Predicted no-shows</span>
+                          <span class="font-mono text-[11px] text-[#444444]">11 passengers</span>
+                        </div>
+                        <div id="sol-p5-r2" class="flex items-center justify-between bg-[#EBEBEA] border border-[#CCCCCC] px-5 py-3 opacity-0 transition-opacity duration-350">
+                          <span class="font-mono text-[12px] uppercase tracking-[1.2px] text-[#111111]">Incremental slots opened</span>
+                          <span class="font-mono text-[11px] text-[#444444]">11 bookings accepted</span>
+                        </div>
+                      </div>
+                      <div id="sol-p5-result" class="mt-2 px-5 py-3 border border-[#E5E5E2] bg-white opacity-0 transition-opacity duration-500">
+                        <p class="font-mono text-[11px] uppercase tracking-[1.4px] text-[#999999] mb-1.5">Outcome</p>
+                        <p class="font-mono text-[11px] text-[#444444]">+$8,400 · 11 slots recovered · zero IDB exposure</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div><!-- /sol row 2 -->
+
+              <!-- Solution row 3: Voluntary Rebooking -->
+              <div class="flex flex-col lg:flex-row border-t border-[#E5E5E2]">
+                <div class="lg:w-[50%] px-10 py-12 flex flex-col justify-center bg-white">
+                  <p class="font-mono text-[10px] uppercase tracking-[1.6px] text-[#777777] mb-5">Solution 03 · Voluntary Rebooking</p>
+                  <h4 class="font-display text-[clamp(1.5rem,2.4vw,2rem)] leading-[1.1] font-light text-[#111111] mb-3">Oversell forming at T−48h. 4 passengers rebooked voluntarily. Gate never knew.</h4>
+                  <p class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#888888] mb-6 max-w-[380px]">Oversell risk visible at T−48h. No action taken until the gate.</p>
+                  <p class="text-[13px] leading-[1.8] text-[#666666] mb-4 max-w-[380px]">
+                    An oversell situation is forming 48 hours before departure. Without a proactive system, the airline waits for the gate — then pays compensation and damages loyalty.
+                  </p>
+                  <p class="text-[13px] leading-[1.8] text-[#444444] mb-8 max-w-[380px]">
+                    Vector identifies 9 passengers most likely to accept a rebooking incentive and sends personalised offers at T−48h. By the time the flight is called, 4 have voluntarily moved — and the situation is resolved without anyone at a gate desk.
+                  </p>
+                  <div class="inline-flex flex-wrap items-baseline gap-x-4 gap-y-2 border-l-2 border-[#111111] pl-5">
+                    <span class="font-display text-[clamp(1.4rem,2.2vw,1.8rem)] font-light text-[#111111] leading-tight">4 confirmed</span>
+                    <span class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#555555]">$0 compensation at gate · resolved 36h early</span>
+                  </div>
+                </div>
+                <div class="lg:w-[50%] relative bg-[#F5F5F3] min-h-[380px] overflow-hidden flex-shrink-0 border-l border-[#E5E5E2]">
+                  <div class="absolute inset-0 flex items-center justify-center px-8 lg:px-12">
+                    <div class="w-full max-w-[400px] space-y-4">
+                      <div class="flex items-center justify-between mb-6">
+                        <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#999999] animate-pulse"></span><span class="font-mono text-[12px] uppercase tracking-[1.8px] text-[#888888]">Voluntary rebooking · BA234</span></div>
+                        <span class="font-mono text-[11px] text-[#666666] border border-[#E5E5E2] px-2 py-0.5">T−48h</span>
+                      </div>
+                      <div class="space-y-2">
+                        <div id="sol-p6-e0" class="flex items-start gap-3 opacity-0 transition-opacity duration-350">
+                          <span class="mt-1 h-1.5 w-1.5 rounded-full bg-[#AAAAAA] shrink-0"></span>
+                          <div><p class="font-mono text-[11px] uppercase tracking-[1px] text-[#999999] mb-0.5">14:22</p><p class="text-[12px] leading-[1.6] text-[#555555]">Rebooking offer sent to 9 passengers.</p></div>
+                        </div>
+                        <div id="sol-p6-e1" class="flex items-start gap-3 opacity-0 transition-opacity duration-350">
+                          <span class="mt-1 h-1.5 w-1.5 rounded-full bg-[#999999] shrink-0"></span>
+                          <div><p class="font-mono text-[11px] uppercase tracking-[1px] text-[#999999] mb-0.5">14:35</p><p class="text-[12px] leading-[1.6] text-[#555555]">Passenger 1 accepted (+$220 travel credit).</p></div>
+                        </div>
+                        <div id="sol-p6-e2" class="flex items-start gap-3 opacity-0 transition-opacity duration-350">
+                          <span class="mt-1 h-1.5 w-1.5 rounded-full bg-[#777777] shrink-0"></span>
+                          <div><p class="font-mono text-[11px] uppercase tracking-[1px] text-[#999999] mb-0.5">15:01</p><p class="text-[12px] leading-[1.6] text-[#555555]">Passenger 2 accepted (+$220 travel credit).</p></div>
+                        </div>
+                        <div id="sol-p6-e3" class="flex items-start gap-3 opacity-0 transition-opacity duration-350">
+                          <span class="mt-1 h-1.5 w-1.5 rounded-full bg-[#555555] shrink-0"></span>
+                          <div><p class="font-mono text-[11px] uppercase tracking-[1px] text-[#999999] mb-0.5">Next 12h</p><p class="text-[12px] leading-[1.6] text-[#444444]">2 more confirmed. Oversell resolved 36h before gate.</p></div>
+                        </div>
+                      </div>
+                      <div id="sol-p6-result" class="mt-2 px-5 py-3 border border-[#E5E5E2] bg-white opacity-0 transition-opacity duration-500">
+                        <p class="font-mono text-[11px] uppercase tracking-[1.4px] text-[#999999] mb-1.5">Resolution</p>
+                        <p class="font-mono text-[11px] text-[#444444]">4 volunteers confirmed · $0 IDB compensation · no gate drama</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div><!-- /sol row 3 -->
+
+            </div><!-- /panel-oversell -->
+
+            <!-- ── Signals panel ──────────────────────────── -->
+            <div id="panel-signals" style="display:none">
+
+              <!-- Agent overview -->
+              <div class="px-10 py-8 bg-white border-b border-[#E5E5E2]">
+                <p class="font-mono text-[11px] uppercase tracking-[1.6px] text-[#555555] mb-2">Signals Agent</p>
+                <h3 class="font-display text-[clamp(1.4rem,2.4vw,2rem)] leading-[1.1] font-light text-[#111111] mb-3">
+                  Turns disruption signals into recovery plans before the gate drama starts.
+                </h3>
+                <p class="text-[13px] leading-[1.8] text-[#666666] max-w-[560px]">
+                  Watches every flight, every route, every 30 seconds. When a disruption, demand shift, or connection risk emerges — Vector identifies the highest-value recovery path and acts before the window closes.
+                </p>
+              </div>
+
+              <!-- Solution row: Disruption Recovery -->
+              <div class="flex flex-col lg:flex-row">
+                <div class="lg:w-[50%] px-10 py-12 flex flex-col justify-center bg-white">
+                  <p class="font-mono text-[10px] uppercase tracking-[1.6px] text-[#777777] mb-5">Solution 01 · Disruption Recovery</p>
+                  <h4 class="font-display text-[clamp(1.5rem,2.4vw,2rem)] leading-[1.1] font-light text-[#111111] mb-3">183 passengers displaced at 16:04. 161 rerouted by 16:07.</h4>
+                  <p class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#888888] mb-6 max-w-[380px]">A cancellation hits. Hundreds of passengers, no plan.</p>
+                  <p class="text-[13px] leading-[1.8] text-[#666666] mb-4 max-w-[380px]">
+                    A weather cancellation at ORD displaces 183 passengers simultaneously. Manual re-routing means hours of agent work, angry passengers, and missed connection windows.
+                  </p>
+                  <p class="text-[13px] leading-[1.8] text-[#444444] mb-8 max-w-[380px]">
+                    Vector generates 4 rerouting options across the network, prioritises by passenger tier and preference, and presents a ranked, approval-ready plan — in under 60 seconds. The team approves. Vector executes.
+                  </p>
+                  <div class="inline-flex flex-wrap items-baseline gap-x-4 gap-y-2 border-l-2 border-[#111111] pl-5">
+                    <span class="font-display text-[clamp(1.4rem,2.2vw,1.8rem)] font-light text-[#111111] leading-tight">161 rerouted</span>
+                    <span class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#555555]">in 3 minutes · zero manual itinerary-building</span>
+                  </div>
+                </div>
+                <div class="lg:w-[50%] relative bg-[#F5F5F3] min-h-[380px] overflow-hidden flex-shrink-0 border-l border-[#E5E5E2]">
+                  <div class="absolute inset-0 flex items-center justify-center px-8 lg:px-12">
+                    <div class="w-full max-w-[400px] space-y-4">
+                      <div class="flex items-center justify-between mb-6">
+                        <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#999999] animate-pulse"></span><span class="font-mono text-[12px] uppercase tracking-[1.8px] text-[#888888]">Disruption recovery · Network</span></div>
+                        <span class="font-mono text-[11px] text-[#666666] border border-[#E5E5E2] px-2 py-0.5">Weather · ORD hub</span>
+                      </div>
+                      <div class="space-y-2">
+                        <div id="sol-p3-e0" class="flex items-start gap-3 opacity-0 transition-opacity duration-350">
+                          <span class="mt-1 h-1.5 w-1.5 rounded-full bg-[#AAAAAA] shrink-0"></span>
+                          <div><p class="font-mono text-[11px] uppercase tracking-[1px] text-[#999999] mb-0.5">16:04</p><p class="text-[12px] leading-[1.6] text-[#555555]">AA312 cancelled — 183 passengers displaced.</p></div>
+                        </div>
+                        <div id="sol-p3-e1" class="flex items-start gap-3 opacity-0 transition-opacity duration-350">
+                          <span class="mt-1 h-1.5 w-1.5 rounded-full bg-[#999999] shrink-0"></span>
+                          <div><p class="font-mono text-[11px] uppercase tracking-[1px] text-[#999999] mb-0.5">16:05</p><p class="text-[12px] leading-[1.6] text-[#555555]">Vector identified 4 rerouting options across network.</p></div>
+                        </div>
+                        <div id="sol-p3-e2" class="flex items-start gap-3 opacity-0 transition-opacity duration-350">
+                          <span class="mt-1 h-1.5 w-1.5 rounded-full bg-[#555555] shrink-0"></span>
+                          <div><p class="font-mono text-[11px] uppercase tracking-[1px] text-[#999999] mb-0.5">16:06</p><p class="text-[12px] leading-[1.6] text-[#444444]">Priority reallocation plan created. Awaiting approval.</p></div>
+                        </div>
+                        <div id="sol-p3-e3" class="flex items-start gap-3 opacity-0 transition-opacity duration-350">
+                          <span class="mt-1 h-1.5 w-1.5 rounded-full bg-[#AAAAAA] shrink-0"></span>
+                          <div><p class="font-mono text-[11px] uppercase tracking-[1px] text-[#999999] mb-0.5">16:07</p><p class="text-[12px] leading-[1.6] text-[#111111]">Approved. 161 passengers rerouted within 3 minutes.</p></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div><!-- /sol row -->
+
+              <!-- Solution row 2: Demand Shift Response -->
+              <div class="flex flex-col lg:flex-row border-t border-[#E5E5E2]">
+                <div class="lg:w-[50%] px-10 py-12 flex flex-col justify-center bg-[#FAFAF7]">
+                  <p class="font-mono text-[10px] uppercase tracking-[1.6px] text-[#777777] mb-5">Solution 02 · Demand Shift Response</p>
+                  <h4 class="font-display text-[clamp(1.5rem,2.4vw,2rem)] leading-[1.1] font-light text-[#111111] mb-3">Competitor grounds fleet. 14 routes spike. Vector reprices before the window closes.</h4>
+                  <p class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#888888] mb-6 max-w-[380px]">A competitor grounds flights. Demand spikes across 14 routes. Nobody acts.</p>
+                  <p class="text-[13px] leading-[1.8] text-[#666666] mb-4 max-w-[380px]">
+                    Sudden demand shifts — competitor groundings, event cancellations, weather reroutes — create short windows of yield opportunity that most airlines miss because the signal isn't surfaced fast enough.
+                  </p>
+                  <p class="text-[13px] leading-[1.8] text-[#444444] mb-8 max-w-[380px]">
+                    Vector detects the signal within seconds, identifies the 14 affected routes across the network, triggers inventory and pricing reviews, and executes adjustments — before the demand window closes.
+                  </p>
+                  <div class="inline-flex flex-wrap items-baseline gap-x-4 gap-y-2 border-l-2 border-[#111111] pl-5">
+                    <span class="font-display text-[clamp(1.4rem,2.2vw,1.8rem)] font-light text-[#111111] leading-tight">14 routes</span>
+                    <span class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#555555]">repriced · $22K incremental revenue captured</span>
+                  </div>
+                </div>
+                <div class="lg:w-[50%] relative bg-[#F5F5F3] min-h-[380px] overflow-hidden flex-shrink-0 border-l border-[#E5E5E2]">
+                  <div class="absolute inset-0 flex items-center justify-center px-8 lg:px-12">
+                    <div class="w-full max-w-[400px] space-y-4">
+                      <div class="flex items-center justify-between mb-6">
+                        <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#999999] animate-pulse"></span><span class="font-mono text-[12px] uppercase tracking-[1.8px] text-[#888888]">Demand shift · Network · Live</span></div>
+                        <span class="font-mono text-[11px] text-[#666666] border border-[#E5E5E2] px-2 py-0.5">Competitor event</span>
+                      </div>
+                      <div class="space-y-2.5">
+                        <div id="sol-p7-r0" class="flex items-center gap-4 bg-white border border-[#E5E5E2] px-5 py-3 opacity-0 translate-x-2 transition-all duration-350">
+                          <span class="h-1.5 w-1.5 rounded-full bg-[#AAAAAA] shrink-0"></span>
+                          <span class="font-mono text-[12px] uppercase tracking-[1px] text-[#555555]">Competitor grounding signal detected</span>
+                        </div>
+                        <div id="sol-p7-r1" class="flex items-center gap-4 bg-white border border-[#E5E5E2] px-5 py-3 opacity-0 translate-x-2 transition-all duration-350">
+                          <span class="h-1.5 w-1.5 rounded-full bg-[#888888] shrink-0"></span>
+                          <span class="font-mono text-[12px] uppercase tracking-[1px] text-[#555555]">14 affected routes identified</span>
+                        </div>
+                        <div id="sol-p7-r2" class="flex items-center gap-4 bg-[#EBEBEA] border border-[#CCCCCC] px-5 py-3 opacity-0 translate-x-2 transition-all duration-350">
+                          <span class="h-1.5 w-1.5 rounded-full bg-[#555555] shrink-0"></span>
+                          <span class="font-mono text-[12px] uppercase tracking-[1px] text-[#111111]">Pricing &amp; inventory adjustments triggered</span>
+                        </div>
+                      </div>
+                      <div id="sol-p7-result" class="mt-2 px-5 py-3 border border-[#E5E5E2] bg-white opacity-0 transition-opacity duration-500">
+                        <p class="font-mono text-[11px] uppercase tracking-[1.4px] text-[#999999] mb-1.5">Outcome</p>
+                        <p class="font-mono text-[11px] text-[#444444]">14 routes repriced · $22K incremental revenue captured</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div><!-- /sol row 2 -->
+
+              <!-- Solution row 3: Connection Risk Management -->
+              <div class="flex flex-col lg:flex-row border-t border-[#E5E5E2]">
+                <div class="lg:w-[50%] px-10 py-12 flex flex-col justify-center bg-white">
+                  <p class="font-mono text-[10px] uppercase tracking-[1.6px] text-[#777777] mb-5">Solution 03 · Connection Risk Management</p>
+                  <h4 class="font-display text-[clamp(1.5rem,2.4vw,2rem)] leading-[1.1] font-light text-[#111111] mb-3">Inbound +55 min. 37 connections at risk. All 37 protected in 4 minutes.</h4>
+                  <p class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#888888] mb-6 max-w-[380px]">Inbound delayed. 37 connections at risk. No plan built yet.</p>
+                  <p class="text-[13px] leading-[1.8] text-[#666666] mb-4 max-w-[380px]">
+                    An inbound flight is running 55 minutes late. Thirty-seven passengers have tight connections. By the time operations reacts, most of those connections are already missed.
+                  </p>
+                  <p class="text-[13px] leading-[1.8] text-[#444444] mb-8 max-w-[380px]">
+                    Vector monitors inbound delays in real time, flags connection risk as soon as the pattern is confirmed, and pre-builds an approved alternative itinerary for each at-risk passenger — so the team approves a ready plan, not a blank board.
+                  </p>
+                  <div class="inline-flex flex-wrap items-baseline gap-x-4 gap-y-2 border-l-2 border-[#111111] pl-5">
+                    <span class="font-display text-[clamp(1.4rem,2.2vw,1.8rem)] font-light text-[#111111] leading-tight">37 protected</span>
+                    <span class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#555555]">avg. rebooking time 4 min · zero manual builds</span>
+                  </div>
+                </div>
+                <div class="lg:w-[50%] relative bg-[#F5F5F3] min-h-[380px] overflow-hidden flex-shrink-0 border-l border-[#E5E5E2]">
+                  <div class="absolute inset-0 flex items-center justify-center px-8 lg:px-12">
+                    <div class="w-full max-w-[400px] space-y-4">
+                      <div class="flex items-center justify-between mb-6">
+                        <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#AAAAAA] animate-pulse"></span><span class="font-mono text-[12px] uppercase tracking-[1.8px] text-[#888888]">Connection risk · Inbound delay</span></div>
+                        <span class="font-mono text-[11px] text-[#666666] border border-[#E5E5E2] px-2 py-0.5">T−35 min</span>
+                      </div>
+                      <div class="space-y-2">
+                        <div id="sol-p8-e0" class="flex items-start gap-3 opacity-0 transition-opacity duration-350">
+                          <span class="mt-1 h-1.5 w-1.5 rounded-full bg-[#AAAAAA] shrink-0"></span>
+                          <div><p class="font-mono text-[11px] uppercase tracking-[1px] text-[#999999] mb-0.5">09:12</p><p class="text-[12px] leading-[1.6] text-[#555555]">AA445 inbound +55 min delay confirmed.</p></div>
+                        </div>
+                        <div id="sol-p8-e1" class="flex items-start gap-3 opacity-0 transition-opacity duration-350">
+                          <span class="mt-1 h-1.5 w-1.5 rounded-full bg-[#999999] shrink-0"></span>
+                          <div><p class="font-mono text-[11px] uppercase tracking-[1px] text-[#999999] mb-0.5">09:13</p><p class="text-[12px] leading-[1.6] text-[#555555]">37 passengers at connection risk identified.</p></div>
+                        </div>
+                        <div id="sol-p8-e2" class="flex items-start gap-3 opacity-0 transition-opacity duration-350">
+                          <span class="mt-1 h-1.5 w-1.5 rounded-full bg-[#666666] shrink-0"></span>
+                          <div><p class="font-mono text-[11px] uppercase tracking-[1px] text-[#999999] mb-0.5">09:14</p><p class="text-[12px] leading-[1.6] text-[#444444]">Alternative itineraries built for all 37 passengers.</p></div>
+                        </div>
+                        <div id="sol-p8-e3" class="flex items-start gap-3 opacity-0 transition-opacity duration-350">
+                          <span class="mt-1 h-1.5 w-1.5 rounded-full bg-[#AAAAAA] shrink-0"></span>
+                          <div><p class="font-mono text-[11px] uppercase tracking-[1px] text-[#999999] mb-0.5">09:15</p><p class="text-[12px] leading-[1.6] text-[#111111]">Approved. 37 connections protected in 4 minutes.</p></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div><!-- /sol row 3 -->
+
+            </div><!-- /panel-signals -->
+
+          </div><!-- /right panels -->
+
+        </div><!-- /split flex -->
+
+      </section><!-- /agent explorer -->
+
+      <!-- Gap between sections -->
+      <div class="bg-[#FAFAF7] border-t border-[#E5E5E2] px-8 lg:px-14 py-8 flex items-center gap-4">
+        <div class="h-px flex-1 bg-[#E5E5E2]"></div>
+        <p class="font-mono text-[10px] uppercase tracking-[1.8px] text-[#BBBBBB] shrink-0">Solutions by use case</p>
+        <div class="h-px flex-1 bg-[#E5E5E2]"></div>
+      </div>
+
+      <!-- ── Use Case Explorer ─────────────────────────── -->
+      <section id="usecase-sol" class="relative border-t border-[#E5E5E2]" style="overflow-x:hidden">
+
+        <!-- Section header -->
+        <div class="px-8 lg:px-14 py-10 border-b border-[#E5E5E2] bg-white flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+          <div>
+            <p class="font-mono text-[11px] uppercase tracking-[1.6px] text-[#555555] mb-3">Four use cases. Three agents. Zero manual loops.</p>
+            <h2 class="font-display text-[clamp(1.8rem,3vw,2.6rem)] leading-[1.06] font-light tracking-tight text-[#111111]">
+              The same problems every airline faces.<br>Solved by the right agent, every time.
             </h2>
-            <p class="font-mono text-[11px] uppercase tracking-[1.4px] text-[#888888] mb-8 max-w-[440px]">Business cabin seats departing empty every day.</p>
-            <p class="text-[14px] leading-[1.85] text-[#666666] mb-5 max-w-[440px]">
-              Demand shifted after booking closed. What looked like a full cabin at T−7 days is now 14 empty seats hours before wheels-up. The pricing window is gone. The revenue doesn't have to be.
-            </p>
-            <p class="text-[14px] leading-[1.85] text-[#444444] mb-10 max-w-[440px]">
-              Vector identifies the 9 coach passengers who match the upgrade profile, surfaces personalised offers to each, and fills the cabin — without a human touching a single booking.
-            </p>
-            <div class="inline-flex flex-wrap items-baseline gap-x-4 gap-y-2 border-l-2 border-[#111111] pl-5">
-              <span class="font-display text-[clamp(1.6rem,2.8vw,2.2rem)] font-light text-[#111111] leading-tight">+$11,700</span>
-              <span class="font-mono text-[12px] uppercase tracking-[1.2px] text-[#555555]">recovered · 9 seats filled, 4 hrs before departure</span>
-            </div>
           </div>
+          <a href="product.html" class="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[1.2px] text-[#555555] hover:text-[#111111] transition-colors duration-200 shrink-0 self-start lg:self-end">
+            How agents work <svg class="w-3 h-3" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 5h6M5 2l3 3-3 3"/></svg>
+          </a>
+        </div>
 
-          <!-- Right: panel -->
-          <div class="lg:w-[50%] relative bg-[#F5F5F3] min-h-[480px] overflow-hidden flex-shrink-0 border-l border-[#E5E5E2]">
-            <div class="absolute inset-0 flex items-center justify-center px-10 lg:px-16">
-              <div class="w-full max-w-[440px] space-y-4">
-                <div class="flex items-center justify-between mb-6">
-                  <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#888888] animate-pulse"></span><span class="font-mono text-[12px] uppercase tracking-[1.8px] text-[#888888]">Revenue recovery · AA789</span></div>
-                  <span class="font-mono text-[11px] text-[#666666] border border-[#E5E5E2] px-2 py-0.5">JFK–LAX · T−4h</span>
-                </div>
-                <div class="space-y-2.5">
-                  <div id="sol-p1-c0" class="bg-white border border-[#E5E5E2] px-5 py-3 flex justify-between items-center opacity-0 -translate-y-1 transition-all duration-400">
-                    <span class="font-mono text-[12px] uppercase tracking-[1.2px] text-[#666666]">Cabin load</span>
-                    <span class="font-mono text-[11px] text-[#444444]">62% · 14 unsold seats</span>
-                  </div>
-                  <div id="sol-p1-c1" class="bg-white border border-[#E5E5E2] px-5 py-3 flex justify-between items-center opacity-0 -translate-y-1 transition-all duration-400">
-                    <span class="font-mono text-[12px] uppercase tracking-[1.2px] text-[#666666]">Upgrade candidates</span>
-                    <span class="font-mono text-[11px] text-[#111111]">9 passengers eligible</span>
-                  </div>
-                  <div id="sol-p1-c2" class="bg-[#EBEBEA] border border-[#CCCCCC] px-5 py-3 flex justify-between items-center opacity-0 transition-opacity duration-400">
-                    <span class="font-mono text-[12px] uppercase tracking-[1.2px] text-[#111111]">Action selected</span>
-                    <span class="font-mono text-[11px] text-[#444444]">Targeted upgrade offer</span>
-                  </div>
-                </div>
-                <div id="sol-p1-result" class="mt-2 px-5 py-3 border border-[#E5E5E2] bg-white opacity-0 transition-opacity duration-500">
-                  <p class="font-mono text-[11px] uppercase tracking-[1.4px] text-[#999999] mb-1.5">Projected outcome</p>
-                  <p class="font-mono text-[11px] text-[#444444]">+$11,700 revenue recovery · 9 seats filled</p>
-                </div>
+        <!-- Split: left sidebar + right panels -->
+        <div class="flex" style="min-height:580px">
+
+          <!-- Left: use case nav -->
+          <div class="shrink-0 border-r border-[#E5E5E2]" style="width:260px">
+
+            <!-- Overbooking tab (active by default) -->
+            <button
+              id="uctab-overbooking"
+              onclick="setActiveUseCase('overbooking')"
+              class="w-full text-left px-6 py-6 border-b border-[#E5E5E2] flex flex-col gap-2"
+              style="border-left:3px solid #111111; background:#ffffff"
+            >
+              <div class="flex items-center gap-2.5">
+                <span class="uc-dot h-1.5 w-1.5 rounded-full shrink-0" style="background:#555555"></span>
+                <span class="uc-label font-mono text-[11px] uppercase tracking-[1.4px]" style="color:#111111">Overbooking Risk</span>
               </div>
-            </div>
-          </div>
+              <p class="text-[12px] leading-[1.55] text-[#888888] pl-[18px]">IDB risk caught before it reaches the gate</p>
+              <p class="font-mono text-[10px] uppercase tracking-[1.2px] text-[#BBBBBB] pl-[18px]">Oversell Agent</p>
+            </button>
 
-        </div>
-      </section>
-
-      <!-- ── Solution 03: Overbooking Management ──────────── -->
-      <section data-sol-section="2" class="relative border-t border-[#E5E5E2] overflow-hidden">
-
-        <!-- Section header row -->
-        <div class="border-b border-[#E5E5E2] px-8 lg:px-14 py-5 flex items-center gap-5 bg-white">
-          <span class="font-mono text-[11px] text-[#777777] tracking-[1.4px]">03</span>
-          <span class="w-px h-3 bg-[#E5E5E2]"></span>
-          <span class="font-mono text-[11px] uppercase tracking-[1.6px] text-[#555555]">Overbooking Management</span>
-        </div>
-
-        <div class="flex flex-col lg:flex-row">
-
-          <!-- Left: copy -->
-          <div class="lg:w-[50%] px-8 md:px-12 lg:px-14 py-14 lg:py-20 flex flex-col justify-center bg-white">
-            <h2 class="font-display text-[clamp(2rem,3.5vw,3rem)] leading-[1.06] font-light tracking-tight text-[#111111] mb-4">
-              Overbooking Management
-            </h2>
-            <p class="font-mono text-[11px] uppercase tracking-[1.4px] text-[#888888] mb-8 max-w-[440px]">IDB compensation paid that didn't need to happen.</p>
-            <p class="text-[14px] leading-[1.85] text-[#666666] mb-5 max-w-[440px]">
-              When overbooking is caught at boarding, options are limited, compensation is expensive, and the experience is damaging. Most airlines wait until the last moment because they lack the tools to act earlier.
-            </p>
-            <p class="text-[14px] leading-[1.85] text-[#444444] mb-10 max-w-[440px]">
-              Vector flags the risk hours before the gate opens. It identifies 11 voluntary candidates, calculates optimal compensation, and surfaces 3 re-routing options — all approval-ready, with no analyst involved.
-            </p>
-            <div class="inline-flex flex-wrap items-baseline gap-x-4 gap-y-2 border-l-2 border-[#111111] pl-5">
-              <span class="font-display text-[clamp(1.6rem,2.8vw,2.2rem)] font-light text-[#111111] leading-tight">IDB risk eliminated</span>
-              <span class="font-mono text-[12px] uppercase tracking-[1.2px] text-[#555555]">~$4,800 in compensation avoided</span>
-            </div>
-          </div>
-
-          <!-- Right: panel -->
-          <div class="lg:w-[50%] relative bg-[#F5F5F3] min-h-[480px] overflow-hidden flex-shrink-0 border-l border-[#E5E5E2]">
-            <div class="absolute inset-0 flex items-center justify-center px-10 lg:px-16">
-              <div class="w-full max-w-[440px] space-y-4">
-                <div class="flex items-center justify-between mb-6">
-                  <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#AAAAAA] animate-pulse"></span><span class="font-mono text-[12px] uppercase tracking-[1.8px] text-[#888888]">Oversell management · AA123</span></div>
-                  <span class="font-mono text-[11px] text-[#666666] border border-[#E5E5E2] px-2 py-0.5">ORD–LHR · T−2h</span>
-                </div>
-                <div class="space-y-2.5">
-                  <div id="sol-p2-r0" class="flex items-center gap-4 bg-white border border-[#E5E5E2] px-5 py-3 opacity-0 translate-x-2 transition-all duration-350">
-                    <span class="h-1.5 w-1.5 rounded-full bg-[#AAAAAA] shrink-0"></span>
-                    <span class="font-mono text-[12px] uppercase tracking-[1px] text-[#555555]">8 passengers at risk of IDB</span>
-                  </div>
-                  <div id="sol-p2-r1" class="flex items-center gap-4 bg-white border border-[#E5E5E2] px-5 py-3 opacity-0 translate-x-2 transition-all duration-350">
-                    <span class="h-1.5 w-1.5 rounded-full bg-[#999999] shrink-0"></span>
-                    <span class="font-mono text-[12px] uppercase tracking-[1px] text-[#555555]">11 voluntary candidates identified</span>
-                  </div>
-                  <div id="sol-p2-r2" class="flex items-center gap-4 bg-[#EBEBEA] border border-[#CCCCCC] px-5 py-3 opacity-0 translate-x-2 transition-all duration-350">
-                    <span class="h-1.5 w-1.5 rounded-full bg-[#555555] shrink-0"></span>
-                    <span class="font-mono text-[12px] uppercase tracking-[1px] text-[#111111]">3 alt. flights with capacity available</span>
-                  </div>
-                </div>
-                <div id="sol-p2-result" class="mt-2 px-5 py-3 border border-[#E5E5E2] bg-white opacity-0 transition-opacity duration-500">
-                  <p class="font-mono text-[11px] uppercase tracking-[1.4px] text-[#999999] mb-1.5">Resolution</p>
-                  <p class="font-mono text-[11px] text-[#444444]">IDB risk eliminated · ~$4,800 compensation saved</p>
-                </div>
+            <!-- Revenue Leakage tab -->
+            <button
+              id="uctab-revenue"
+              onclick="setActiveUseCase('revenue')"
+              class="w-full text-left px-6 py-6 border-b border-[#E5E5E2] flex flex-col gap-2"
+              style="border-left:3px solid transparent; background:#FAFAF7"
+            >
+              <div class="flex items-center gap-2.5">
+                <span class="uc-dot h-1.5 w-1.5 rounded-full shrink-0" style="background:#CCCCCC"></span>
+                <span class="uc-label font-mono text-[11px] uppercase tracking-[1.4px]" style="color:#888888">Revenue Leakage</span>
               </div>
-            </div>
-          </div>
+              <p class="text-[12px] leading-[1.55] text-[#AAAAAA] pl-[18px]">Empty seats recovered before wheels-up</p>
+              <p class="font-mono text-[10px] uppercase tracking-[1.2px] text-[#CCCCCC] pl-[18px]">Arbitrage Agent</p>
+            </button>
 
-        </div>
-      </section>
-
-      <!-- ── Solution 04: Disruption Recovery ──────────────── -->
-      <section data-sol-section="3" class="relative border-t border-[#E5E5E2] overflow-hidden">
-
-        <!-- Section header row -->
-        <div class="border-b border-[#E5E5E2] px-8 lg:px-14 py-5 flex items-center gap-5 bg-[#FAFAF7]">
-          <span class="font-mono text-[11px] text-[#777777] tracking-[1.4px]">04</span>
-          <span class="w-px h-3 bg-[#E5E5E2]"></span>
-          <span class="font-mono text-[11px] uppercase tracking-[1.6px] text-[#555555]">Disruption Recovery</span>
-        </div>
-
-        <div class="flex flex-col lg:flex-row">
-
-          <!-- Left: copy -->
-          <div class="lg:w-[50%] px-8 md:px-12 lg:px-14 py-14 lg:py-20 flex flex-col justify-center bg-white">
-            <h2 class="font-display text-[clamp(2rem,3.5vw,3rem)] leading-[1.06] font-light tracking-tight text-[#111111] mb-4">
-              Disruption Recovery
-            </h2>
-            <p class="font-mono text-[11px] uppercase tracking-[1.4px] text-[#888888] mb-8 max-w-[440px]">A cancellation hits. Hundreds of passengers, no plan.</p>
-            <p class="text-[14px] leading-[1.85] text-[#666666] mb-5 max-w-[440px]">
-              A weather cancellation at ORD displaces 183 passengers simultaneously. Manual re-routing means hours of agent work, angry passengers, and missed connection windows.
-            </p>
-            <p class="text-[14px] leading-[1.85] text-[#444444] mb-10 max-w-[440px]">
-              Vector generates 4 rerouting options across the network, prioritises by passenger tier and preference, and presents a ranked, approval-ready plan — in under 60 seconds. The team approves. Vector executes.
-            </p>
-            <div class="inline-flex flex-wrap items-baseline gap-x-4 gap-y-2 border-l-2 border-[#111111] pl-5">
-              <span class="font-display text-[clamp(1.6rem,2.8vw,2.2rem)] font-light text-[#111111] leading-tight">161 rerouted</span>
-              <span class="font-mono text-[12px] uppercase tracking-[1.2px] text-[#555555]">in 3 minutes · zero manual itinerary-building</span>
-            </div>
-          </div>
-
-          <!-- Right: panel -->
-          <div class="lg:w-[50%] relative bg-[#F5F5F3] min-h-[480px] overflow-hidden flex-shrink-0 border-l border-[#E5E5E2]">
-            <div class="absolute inset-0 flex items-center justify-center px-10 lg:px-16">
-              <div class="w-full max-w-[440px] space-y-4">
-                <div class="flex items-center justify-between mb-6">
-                  <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#999999] animate-pulse"></span><span class="font-mono text-[12px] uppercase tracking-[1.8px] text-[#888888]">Disruption recovery · Network</span></div>
-                  <span class="font-mono text-[11px] text-[#666666] border border-[#E5E5E2] px-2 py-0.5">Weather · ORD hub</span>
-                </div>
-                <div class="space-y-2">
-                  <div id="sol-p3-e0" class="flex items-start gap-3 opacity-0 transition-opacity duration-350">
-                    <span class="mt-1 h-1.5 w-1.5 rounded-full bg-[#AAAAAA] shrink-0"></span>
-                    <div><p class="font-mono text-[11px] uppercase tracking-[1px] text-[#999999] mb-0.5">16:04</p><p class="text-[12px] leading-[1.6] text-[#555555]">AA312 cancelled — 183 passengers displaced.</p></div>
-                  </div>
-                  <div id="sol-p3-e1" class="flex items-start gap-3 opacity-0 transition-opacity duration-350">
-                    <span class="mt-1 h-1.5 w-1.5 rounded-full bg-[#999999] shrink-0"></span>
-                    <div><p class="font-mono text-[11px] uppercase tracking-[1px] text-[#999999] mb-0.5">16:05</p><p class="text-[12px] leading-[1.6] text-[#555555]">Vector identified 4 rerouting options across network.</p></div>
-                  </div>
-                  <div id="sol-p3-e2" class="flex items-start gap-3 opacity-0 transition-opacity duration-350">
-                    <span class="mt-1 h-1.5 w-1.5 rounded-full bg-[#555555] shrink-0"></span>
-                    <div><p class="font-mono text-[11px] uppercase tracking-[1px] text-[#999999] mb-0.5">16:06</p><p class="text-[12px] leading-[1.6] text-[#444444]">Priority reallocation plan created. Awaiting approval.</p></div>
-                  </div>
-                  <div id="sol-p3-e3" class="flex items-start gap-3 opacity-0 transition-opacity duration-350">
-                    <span class="mt-1 h-1.5 w-1.5 rounded-full bg-[#AAAAAA] shrink-0"></span>
-                    <div><p class="font-mono text-[11px] uppercase tracking-[1px] text-[#999999] mb-0.5">16:07</p><p class="text-[12px] leading-[1.6] text-[#111111]">Approved. 161 passengers rerouted within 3 minutes.</p></div>
-                  </div>
-                </div>
+            <!-- Disruption Recovery tab -->
+            <button
+              id="uctab-disruption"
+              onclick="setActiveUseCase('disruption')"
+              class="w-full text-left px-6 py-6 border-b border-[#E5E5E2] flex flex-col gap-2"
+              style="border-left:3px solid transparent; background:#FAFAF7"
+            >
+              <div class="flex items-center gap-2.5">
+                <span class="uc-dot h-1.5 w-1.5 rounded-full shrink-0" style="background:#CCCCCC"></span>
+                <span class="uc-label font-mono text-[11px] uppercase tracking-[1.4px]" style="color:#888888">Disruption Recovery</span>
               </div>
-            </div>
-          </div>
+              <p class="text-[12px] leading-[1.55] text-[#AAAAAA] pl-[18px]">Hundreds re-routed before operations blinks</p>
+              <p class="font-mono text-[10px] uppercase tracking-[1.2px] text-[#CCCCCC] pl-[18px]">Signals Agent</p>
+            </button>
 
-        </div>
-      </section>
+            <!-- Demand Optimization tab -->
+            <button
+              id="uctab-demand"
+              onclick="setActiveUseCase('demand')"
+              class="w-full text-left px-6 py-6 border-b border-[#E5E5E2] flex flex-col gap-2"
+              style="border-left:3px solid transparent; background:#FAFAF7"
+            >
+              <div class="flex items-center gap-2.5">
+                <span class="uc-dot h-1.5 w-1.5 rounded-full shrink-0" style="background:#CCCCCC"></span>
+                <span class="uc-label font-mono text-[11px] uppercase tracking-[1.4px]" style="color:#888888">Demand Optimization</span>
+              </div>
+              <p class="text-[12px] leading-[1.55] text-[#AAAAAA] pl-[18px]">Market shifts captured in seconds, not hours</p>
+              <p class="font-mono text-[10px] uppercase tracking-[1.2px] text-[#CCCCCC] pl-[18px]">Signals + Arbitrage</p>
+            </button>
+
+          </div><!-- /left sidebar -->
+
+          <!-- Right: use case panels -->
+          <div class="flex-1" style="overflow-x:hidden">
+
+            <!-- ── Overbooking Risk panel ─────────────────── -->
+            <div id="ucpanel-overbooking">
+              <div class="flex flex-col lg:flex-row min-h-[580px]">
+
+                <!-- Left: story copy -->
+                <div class="lg:w-[50%] px-10 py-14 flex flex-col justify-center bg-white border-r border-[#E5E5E2]">
+                  <div class="inline-flex items-center gap-2 mb-6 px-3 py-1.5 border border-[#E5E5E2] bg-[#FAFAF7] w-fit">
+                    <span class="h-1.5 w-1.5 rounded-full bg-[#555555]"></span>
+                    <span class="font-mono text-[10px] uppercase tracking-[1.4px] text-[#555555]">Oversell Agent</span>
+                  </div>
+                  <p class="font-mono text-[10px] uppercase tracking-[1.6px] text-[#777777] mb-4">Use case · Overbooking Risk</p>
+                  <h3 class="font-display text-[clamp(1.5rem,2.4vw,2.2rem)] leading-[1.1] font-light text-[#111111] mb-5">IDB risk flagged at T−2h.<br>Gate never had to deal with it.</h3>
+                  <p class="text-[13px] leading-[1.8] text-[#666666] mb-4 max-w-[400px]">
+                    Most airlines discover overbooking at the gate — when options are limited and compensation is certain. The window to act cheaply and voluntarily has already closed.
+                  </p>
+                  <p class="text-[13px] leading-[1.8] text-[#444444] mb-8 max-w-[400px]">
+                    The Oversell Agent monitors every booking against show-rate models and flags IDB risk hours before departure. It identifies voluntary candidates, calculates minimum-cost compensation, and surfaces a ranked resolution plan — approval-ready, with no analyst in the loop.
+                  </p>
+                  <div class="space-y-2 mb-8">
+                    <div class="flex items-center gap-3"><span class="h-px w-4 bg-[#AAAAAA]"></span><span class="text-[12px] text-[#555555]">Voluntary candidates ranked by flexibility &amp; tier</span></div>
+                    <div class="flex items-center gap-3"><span class="h-px w-4 bg-[#AAAAAA]"></span><span class="text-[12px] text-[#555555]">Minimum-cost compensation path calculated</span></div>
+                    <div class="flex items-center gap-3"><span class="h-px w-4 bg-[#AAAAAA]"></span><span class="text-[12px] text-[#555555]">PSS write executed on approval — no manual build</span></div>
+                  </div>
+                  <div class="inline-flex flex-wrap items-baseline gap-x-4 gap-y-2 border-l-2 border-[#111111] pl-5">
+                    <span class="font-display text-[clamp(1.4rem,2.2vw,1.8rem)] font-light text-[#111111] leading-tight">~$4,800</span>
+                    <span class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#555555]">IDB compensation avoided per occurrence</span>
+                  </div>
+                </div>
+
+                <!-- Right: animated visual -->
+                <div class="lg:w-[50%] relative bg-[#F5F5F3] flex-shrink-0 flex items-center justify-center px-8 lg:px-12 py-14">
+                  <div class="w-full max-w-[400px] space-y-4">
+                    <div class="flex items-center justify-between mb-6">
+                      <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#AAAAAA] animate-pulse"></span><span class="font-mono text-[12px] uppercase tracking-[1.8px] text-[#888888]">Oversell management · AA123</span></div>
+                      <span class="font-mono text-[11px] text-[#666666] border border-[#E5E5E2] px-2 py-0.5">ORD–LHR · T−2h</span>
+                    </div>
+                    <div class="space-y-2.5">
+                      <div id="uc-ob-r0" class="flex items-center gap-4 bg-white border border-[#E5E5E2] px-5 py-3 opacity-0 translate-x-2 transition-all duration-350"><span class="h-1.5 w-1.5 rounded-full bg-[#AAAAAA] shrink-0"></span><span class="font-mono text-[12px] uppercase tracking-[1px] text-[#555555]">8 passengers at risk of IDB</span></div>
+                      <div id="uc-ob-r1" class="flex items-center gap-4 bg-white border border-[#E5E5E2] px-5 py-3 opacity-0 translate-x-2 transition-all duration-350"><span class="h-1.5 w-1.5 rounded-full bg-[#999999] shrink-0"></span><span class="font-mono text-[12px] uppercase tracking-[1px] text-[#555555]">11 voluntary candidates identified</span></div>
+                      <div id="uc-ob-r2" class="flex items-center gap-4 bg-[#EBEBEA] border border-[#CCCCCC] px-5 py-3 opacity-0 translate-x-2 transition-all duration-350"><span class="h-1.5 w-1.5 rounded-full bg-[#555555] shrink-0"></span><span class="font-mono text-[12px] uppercase tracking-[1px] text-[#111111]">3 alt. flights with capacity available</span></div>
+                    </div>
+                    <div id="uc-ob-result" class="mt-2 px-5 py-3 border border-[#E5E5E2] bg-white opacity-0 transition-opacity duration-500">
+                      <p class="font-mono text-[11px] uppercase tracking-[1.4px] text-[#999999] mb-1.5">Resolution</p>
+                      <p class="font-mono text-[11px] text-[#444444]">IDB risk eliminated · ~$4,800 compensation saved</p>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div><!-- /ucpanel-overbooking -->
+
+            <!-- ── Revenue Leakage panel ──────────────────── -->
+            <div id="ucpanel-revenue" style="display:none">
+              <div class="flex flex-col lg:flex-row min-h-[580px]">
+
+                <!-- Left: story copy -->
+                <div class="lg:w-[50%] px-10 py-14 flex flex-col justify-center bg-white border-r border-[#E5E5E2]">
+                  <div class="inline-flex items-center gap-2 mb-6 px-3 py-1.5 border border-[#E5E5E2] bg-[#FAFAF7] w-fit">
+                    <span class="h-1.5 w-1.5 rounded-full bg-[#555555]"></span>
+                    <span class="font-mono text-[10px] uppercase tracking-[1.4px] text-[#555555]">Arbitrage Agent</span>
+                  </div>
+                  <p class="font-mono text-[10px] uppercase tracking-[1.6px] text-[#777777] mb-4">Use case · Revenue Leakage</p>
+                  <h3 class="font-display text-[clamp(1.5rem,2.4vw,2.2rem)] leading-[1.1] font-light text-[#111111] mb-5">Business cabin 62% full at T−4h.<br>9 seats filled. Revenue recovered.</h3>
+                  <p class="text-[13px] leading-[1.8] text-[#666666] mb-4 max-w-[400px]">
+                    Demand shifts after booking closes all the time — events cancel, connections miss, corporate blocks release. What looked like a full flight at T−7 becomes 14 empty seats with no pricing lever left to pull.
+                  </p>
+                  <p class="text-[13px] leading-[1.8] text-[#444444] mb-8 max-w-[400px]">
+                    The Arbitrage Agent scans every departure for load gaps and identifies passengers whose booking profile matches an upgrade or reallocation. It scores 9 candidates, surfaces personalised offers, and fills the cabin — without a human touching a booking.
+                  </p>
+                  <div class="space-y-2 mb-8">
+                    <div class="flex items-center gap-3"><span class="h-px w-4 bg-[#AAAAAA]"></span><span class="text-[12px] text-[#555555]">Load gap detected automatically — no analyst required</span></div>
+                    <div class="flex items-center gap-3"><span class="h-px w-4 bg-[#AAAAAA]"></span><span class="text-[12px] text-[#555555]">Upgrade candidates scored against policy rules</span></div>
+                    <div class="flex items-center gap-3"><span class="h-px w-4 bg-[#AAAAAA]"></span><span class="text-[12px] text-[#555555]">Personalised offers sent, PSS updated on acceptance</span></div>
+                  </div>
+                  <div class="inline-flex flex-wrap items-baseline gap-x-4 gap-y-2 border-l-2 border-[#111111] pl-5">
+                    <span class="font-display text-[clamp(1.4rem,2.2vw,1.8rem)] font-light text-[#111111] leading-tight">+$11,700</span>
+                    <span class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#555555]">recovered · 9 seats filled · 4h before departure</span>
+                  </div>
+                </div>
+
+                <!-- Right: animated visual -->
+                <div class="lg:w-[50%] relative bg-[#F5F5F3] flex-shrink-0 flex items-center justify-center px-8 lg:px-12 py-14">
+                  <div class="w-full max-w-[400px] space-y-4">
+                    <div class="flex items-center justify-between mb-6">
+                      <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#888888] animate-pulse"></span><span class="font-mono text-[12px] uppercase tracking-[1.8px] text-[#888888]">Revenue recovery · AA789</span></div>
+                      <span class="font-mono text-[11px] text-[#666666] border border-[#E5E5E2] px-2 py-0.5">JFK–LAX · T−4h</span>
+                    </div>
+                    <div class="space-y-2.5">
+                      <div id="uc-rv-c0" class="bg-white border border-[#E5E5E2] px-5 py-3 flex justify-between items-center opacity-0 -translate-y-1 transition-all duration-400"><span class="font-mono text-[12px] uppercase tracking-[1.2px] text-[#666666]">Cabin load</span><span class="font-mono text-[11px] text-[#444444]">62% · 14 unsold seats</span></div>
+                      <div id="uc-rv-c1" class="bg-white border border-[#E5E5E2] px-5 py-3 flex justify-between items-center opacity-0 -translate-y-1 transition-all duration-400"><span class="font-mono text-[12px] uppercase tracking-[1.2px] text-[#666666]">Upgrade candidates</span><span class="font-mono text-[11px] text-[#111111]">9 passengers eligible</span></div>
+                      <div id="uc-rv-c2" class="bg-[#EBEBEA] border border-[#CCCCCC] px-5 py-3 flex justify-between items-center opacity-0 transition-opacity duration-400"><span class="font-mono text-[12px] uppercase tracking-[1.2px] text-[#111111]">Action selected</span><span class="font-mono text-[11px] text-[#444444]">Targeted upgrade offer</span></div>
+                    </div>
+                    <div id="uc-rv-result" class="mt-2 px-5 py-3 border border-[#E5E5E2] bg-white opacity-0 transition-opacity duration-500">
+                      <p class="font-mono text-[11px] uppercase tracking-[1.4px] text-[#999999] mb-1.5">Projected outcome</p>
+                      <p class="font-mono text-[11px] text-[#444444]">+$11,700 revenue recovery · 9 seats filled</p>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div><!-- /ucpanel-revenue -->
+
+            <!-- ── Disruption Recovery panel ──────────────── -->
+            <div id="ucpanel-disruption" style="display:none">
+              <div class="flex flex-col lg:flex-row min-h-[580px]">
+
+                <!-- Left: story copy -->
+                <div class="lg:w-[50%] px-10 py-14 flex flex-col justify-center bg-white border-r border-[#E5E5E2]">
+                  <div class="inline-flex items-center gap-2 mb-6 px-3 py-1.5 border border-[#E5E5E2] bg-[#FAFAF7] w-fit">
+                    <span class="h-1.5 w-1.5 rounded-full bg-[#555555]"></span>
+                    <span class="font-mono text-[10px] uppercase tracking-[1.4px] text-[#555555]">Signals Agent</span>
+                  </div>
+                  <p class="font-mono text-[10px] uppercase tracking-[1.6px] text-[#777777] mb-4">Use case · Disruption Recovery</p>
+                  <h3 class="font-display text-[clamp(1.5rem,2.4vw,2.2rem)] leading-[1.1] font-light text-[#111111] mb-5">183 passengers displaced at 16:04.<br>161 rerouted by 16:07.</h3>
+                  <p class="text-[13px] leading-[1.8] text-[#666666] mb-4 max-w-[400px]">
+                    A flight cancels. Hundreds of passengers are displaced simultaneously. Manual re-routing means hours of agent work, queues at the gate, and missed connection windows.
+                  </p>
+                  <p class="text-[13px] leading-[1.8] text-[#444444] mb-8 max-w-[400px]">
+                    The Signals Agent detects the cancellation in real time, generates 4 ranked rerouting plans across the network, prioritises by passenger tier and preference, and presents an approval-ready allocation — in under 60 seconds. The team approves. Vector executes.
+                  </p>
+                  <div class="space-y-2 mb-8">
+                    <div class="flex items-center gap-3"><span class="h-px w-4 bg-[#AAAAAA]"></span><span class="text-[12px] text-[#555555]">Disruption detected and network scanned instantly</span></div>
+                    <div class="flex items-center gap-3"><span class="h-px w-4 bg-[#AAAAAA]"></span><span class="text-[12px] text-[#555555]">Passenger reallocation ranked by tier and preference</span></div>
+                    <div class="flex items-center gap-3"><span class="h-px w-4 bg-[#AAAAAA]"></span><span class="text-[12px] text-[#555555]">Approval-ready plan delivered in &lt;60 seconds</span></div>
+                  </div>
+                  <div class="inline-flex flex-wrap items-baseline gap-x-4 gap-y-2 border-l-2 border-[#111111] pl-5">
+                    <span class="font-display text-[clamp(1.4rem,2.2vw,1.8rem)] font-light text-[#111111] leading-tight">161 rerouted</span>
+                    <span class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#555555]">in 3 minutes · zero manual itinerary-building</span>
+                  </div>
+                </div>
+
+                <!-- Right: animated visual -->
+                <div class="lg:w-[50%] relative bg-[#F5F5F3] flex-shrink-0 flex items-center justify-center px-8 lg:px-12 py-14">
+                  <div class="w-full max-w-[400px] space-y-4">
+                    <div class="flex items-center justify-between mb-6">
+                      <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#999999] animate-pulse"></span><span class="font-mono text-[12px] uppercase tracking-[1.8px] text-[#888888]">Disruption recovery · Network</span></div>
+                      <span class="font-mono text-[11px] text-[#666666] border border-[#E5E5E2] px-2 py-0.5">Weather · ORD hub</span>
+                    </div>
+                    <div class="space-y-2">
+                      <div id="uc-dr-e0" class="flex items-start gap-3 opacity-0 transition-opacity duration-350"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-[#AAAAAA] shrink-0"></span><div><p class="font-mono text-[11px] uppercase tracking-[1px] text-[#999999] mb-0.5">16:04</p><p class="text-[12px] leading-[1.6] text-[#555555]">AA312 cancelled — 183 passengers displaced.</p></div></div>
+                      <div id="uc-dr-e1" class="flex items-start gap-3 opacity-0 transition-opacity duration-350"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-[#999999] shrink-0"></span><div><p class="font-mono text-[11px] uppercase tracking-[1px] text-[#999999] mb-0.5">16:05</p><p class="text-[12px] leading-[1.6] text-[#555555]">Vector identified 4 rerouting options across network.</p></div></div>
+                      <div id="uc-dr-e2" class="flex items-start gap-3 opacity-0 transition-opacity duration-350"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-[#555555] shrink-0"></span><div><p class="font-mono text-[11px] uppercase tracking-[1px] text-[#999999] mb-0.5">16:06</p><p class="text-[12px] leading-[1.6] text-[#444444]">Priority reallocation plan created. Awaiting approval.</p></div></div>
+                      <div id="uc-dr-e3" class="flex items-start gap-3 opacity-0 transition-opacity duration-350"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-[#AAAAAA] shrink-0"></span><div><p class="font-mono text-[11px] uppercase tracking-[1px] text-[#999999] mb-0.5">16:07</p><p class="text-[12px] leading-[1.6] text-[#111111]">Approved. 161 passengers rerouted within 3 minutes.</p></div></div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div><!-- /ucpanel-disruption -->
+
+            <!-- ── Demand Optimization panel ──────────────── -->
+            <div id="ucpanel-demand" style="display:none">
+              <div class="flex flex-col lg:flex-row min-h-[580px]">
+
+                <!-- Left: story copy -->
+                <div class="lg:w-[50%] px-10 py-14 flex flex-col justify-center bg-white border-r border-[#E5E5E2]">
+                  <div class="inline-flex items-center gap-2 mb-6 px-3 py-1.5 border border-[#E5E5E2] bg-[#FAFAF7] w-fit">
+                    <span class="h-1.5 w-1.5 rounded-full bg-[#555555]"></span>
+                    <span class="font-mono text-[10px] uppercase tracking-[1.4px] text-[#555555]">Signals Agent + Arbitrage Agent</span>
+                  </div>
+                  <p class="font-mono text-[10px] uppercase tracking-[1.6px] text-[#777777] mb-4">Use case · Demand Optimization</p>
+                  <h3 class="font-display text-[clamp(1.5rem,2.4vw,2.2rem)] leading-[1.1] font-light text-[#111111] mb-5">Competitor grounds fleet.<br>14 routes spike. Vector reprices first.</h3>
+                  <p class="text-[13px] leading-[1.8] text-[#666666] mb-4 max-w-[400px]">
+                    External demand signals — competitor groundings, event surges, weather reroutes — create short yield windows that most airlines miss because the signal isn't surfaced fast enough for anyone to act.
+                  </p>
+                  <p class="text-[13px] leading-[1.8] text-[#444444] mb-8 max-w-[400px]">
+                    The Signals Agent detects the market shift within seconds. It identifies all 14 affected routes, triggers inventory and pricing reviews via the Arbitrage Agent, and executes adjustments — capturing the demand window before it closes.
+                  </p>
+                  <div class="space-y-2 mb-8">
+                    <div class="flex items-center gap-3"><span class="h-px w-4 bg-[#AAAAAA]"></span><span class="text-[12px] text-[#555555]">External signal detected and routes mapped instantly</span></div>
+                    <div class="flex items-center gap-3"><span class="h-px w-4 bg-[#AAAAAA]"></span><span class="text-[12px] text-[#555555]">Pricing &amp; inventory reviewed across all 14 routes</span></div>
+                    <div class="flex items-center gap-3"><span class="h-px w-4 bg-[#AAAAAA]"></span><span class="text-[12px] text-[#555555]">Adjustments executed before demand window closes</span></div>
+                  </div>
+                  <div class="inline-flex flex-wrap items-baseline gap-x-4 gap-y-2 border-l-2 border-[#111111] pl-5">
+                    <span class="font-display text-[clamp(1.4rem,2.2vw,1.8rem)] font-light text-[#111111] leading-tight">$22K</span>
+                    <span class="font-mono text-[11px] uppercase tracking-[1.2px] text-[#555555]">incremental revenue · 14 routes repriced</span>
+                  </div>
+                </div>
+
+                <!-- Right: animated visual -->
+                <div class="lg:w-[50%] relative bg-[#F5F5F3] flex-shrink-0 flex items-center justify-center px-8 lg:px-12 py-14">
+                  <div class="w-full max-w-[400px] space-y-4">
+                    <div class="flex items-center justify-between mb-6">
+                      <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#999999] animate-pulse"></span><span class="font-mono text-[12px] uppercase tracking-[1.8px] text-[#888888]">Demand shift · Network · Live</span></div>
+                      <span class="font-mono text-[11px] text-[#666666] border border-[#E5E5E2] px-2 py-0.5">Competitor event</span>
+                    </div>
+                    <div class="space-y-2.5">
+                      <div id="uc-dm-r0" class="flex items-center gap-4 bg-white border border-[#E5E5E2] px-5 py-3 opacity-0 translate-x-2 transition-all duration-350"><span class="h-1.5 w-1.5 rounded-full bg-[#AAAAAA] shrink-0"></span><span class="font-mono text-[12px] uppercase tracking-[1px] text-[#555555]">Competitor grounding signal detected</span></div>
+                      <div id="uc-dm-r1" class="flex items-center gap-4 bg-white border border-[#E5E5E2] px-5 py-3 opacity-0 translate-x-2 transition-all duration-350"><span class="h-1.5 w-1.5 rounded-full bg-[#888888] shrink-0"></span><span class="font-mono text-[12px] uppercase tracking-[1px] text-[#555555]">14 affected routes identified</span></div>
+                      <div id="uc-dm-r2" class="flex items-center gap-4 bg-[#EBEBEA] border border-[#CCCCCC] px-5 py-3 opacity-0 translate-x-2 transition-all duration-350"><span class="h-1.5 w-1.5 rounded-full bg-[#555555] shrink-0"></span><span class="font-mono text-[12px] uppercase tracking-[1px] text-[#111111]">Pricing &amp; inventory adjustments triggered</span></div>
+                    </div>
+                    <div id="uc-dm-result" class="mt-2 px-5 py-3 border border-[#E5E5E2] bg-white opacity-0 transition-opacity duration-500">
+                      <p class="font-mono text-[11px] uppercase tracking-[1.4px] text-[#999999] mb-1.5">Outcome</p>
+                      <p class="font-mono text-[11px] text-[#444444]">14 routes repriced · $22K incremental revenue captured</p>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div><!-- /ucpanel-demand -->
+
+          </div><!-- /right panels -->
+
+        </div><!-- /split flex -->
+
+      </section><!-- /use case explorer -->
 
 
 
@@ -596,29 +1207,11 @@
         }, { passive: true });
       }
 
-      // ── Scroll-triggered panel animations ─────────────
-      const animFns = [animSol0, animSol1, animSol2, animSol3];
-      const animated = new Set();
-
-      const solObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            const idx = +entry.target.dataset.solSection;
-            if (!animated.has(idx)) {
-              animated.add(idx);
-              animFns[idx]();
-            }
-          }
-        });
-      }, { threshold: 0.3 });
-
-      document.querySelectorAll('[data-sol-section]').forEach(sec => solObserver.observe(sec));
-
-
-      // ── Panel animations ───────────────────────────────
+      // ── Animation helpers ──────────────────────────────
       const d = ms => new Promise(r => setTimeout(r, ms));
       const s = id => { const el = document.getElementById(id); if (el) { el.style.opacity='1'; el.style.transform='translate(0,0)'; } };
 
+      // ── Panel animations ───────────────────────────────
       async function animSol0() {
         const b456 = document.getElementById('sol-p0-bar456');
         const b123 = document.getElementById('sol-p0-bar123');
@@ -676,6 +1269,182 @@
           s(id); await d(500);
         }
       }
+
+      // ── New panel animations ───────────────────────────
+
+      async function animSol4() {
+        // Arbitrage: Last-Seat Fill
+        ['sol-p4-s0','sol-p4-s1','sol-p4-s2','sol-p4-s3','sol-p4-result'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) el.style.opacity = '0';
+        });
+        await d(300);
+        for (const id of ['sol-p4-s0','sol-p4-s1','sol-p4-s2','sol-p4-s3']) {
+          s(id); await d(380);
+        }
+        await d(300);
+        s('sol-p4-result');
+      }
+
+      async function animSol5() {
+        // Oversell: No-Show Recovery
+        ['sol-p5-r0','sol-p5-r1','sol-p5-r2','sol-p5-result'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) el.style.opacity = '0';
+        });
+        const bar = document.getElementById('sol-p5-bar');
+        if (bar) bar.style.width = '0%';
+        await d(300);
+        s('sol-p5-r0');
+        await d(200);
+        if (bar) bar.style.width = '94%';
+        await d(900);
+        s('sol-p5-r1');
+        await d(400);
+        s('sol-p5-r2');
+        await d(400);
+        s('sol-p5-result');
+      }
+
+      async function animSol6() {
+        // Oversell: Voluntary Rebooking
+        ['sol-p6-e0','sol-p6-e1','sol-p6-e2','sol-p6-e3','sol-p6-result'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) el.style.opacity = '0';
+        });
+        await d(200);
+        for (const id of ['sol-p6-e0','sol-p6-e1','sol-p6-e2','sol-p6-e3']) {
+          s(id); await d(500);
+        }
+        await d(300);
+        s('sol-p6-result');
+      }
+
+      async function animSol7() {
+        // Signals: Demand Shift Response
+        ['sol-p7-r0','sol-p7-r1','sol-p7-r2','sol-p7-result'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) { el.style.opacity = '0'; el.style.transform = 'translateX(8px)'; }
+        });
+        await d(250);
+        for (const id of ['sol-p7-r0','sol-p7-r1','sol-p7-r2']) {
+          s(id); await d(320);
+        }
+        await d(400);
+        s('sol-p7-result');
+      }
+
+      async function animSol8() {
+        // Signals: Connection Risk Management
+        ['sol-p8-e0','sol-p8-e1','sol-p8-e2','sol-p8-e3'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) el.style.opacity = '0';
+        });
+        await d(200);
+        for (const id of ['sol-p8-e0','sol-p8-e1','sol-p8-e2','sol-p8-e3']) {
+          s(id); await d(500);
+        }
+      }
+
+      // ── Tab switching ──────────────────────────────────
+      function setActiveAgent(name) {
+        // Update tab button styles
+        ['arbitrage','oversell','signals'].forEach(agent => {
+          const tab = document.getElementById('tab-' + agent);
+          if (!tab) return;
+          const isActive = agent === name;
+          tab.style.borderLeftColor = isActive ? '#111111' : 'transparent';
+          tab.style.backgroundColor = isActive ? '#ffffff' : '';
+          const label = tab.querySelector('.tab-label');
+          if (label) label.style.color = isActive ? '#111111' : '#888888';
+          const dot = tab.querySelector('.tab-dot');
+          if (dot) dot.style.backgroundColor = isActive ? '#555555' : '#CCCCCC';
+        });
+
+        // Show / hide panels
+        ['arbitrage','oversell','signals'].forEach(agent => {
+          const panel = document.getElementById('panel-' + agent);
+          if (panel) panel.style.display = agent === name ? 'block' : 'none';
+        });
+
+        // Trigger animations for the visible panel
+        if (name === 'arbitrage') {
+          animSol0(); animSol1(); animSol4();
+        } else if (name === 'oversell') {
+          animSol2(); animSol5(); animSol6();
+        } else if (name === 'signals') {
+          animSol3(); animSol7(); animSol8();
+        }
+      }
+
+      // Initialise: show Arbitrage on load
+      setTimeout(() => setActiveAgent('arbitrage'), 500);
+
+      // ── Use Case animations ───────────────────────────
+      async function animUcOverbooking() {
+        const ids = ['uc-ob-r0','uc-ob-r1','uc-ob-r2'];
+        for (const id of ids) { s(id); await d(320); }
+        await d(300);
+        s('uc-ob-result');
+      }
+      async function animUcRevenue() {
+        const ids = ['uc-rv-c0','uc-rv-c1','uc-rv-c2'];
+        for (const id of ids) { s(id); await d(320); }
+        await d(300);
+        s('uc-rv-result');
+      }
+      async function animUcDisruption() {
+        const ids = ['uc-dr-e0','uc-dr-e1','uc-dr-e2','uc-dr-e3'];
+        for (const id of ids) { s(id); await d(380); }
+      }
+      async function animUcDemand() {
+        const ids = ['uc-dm-r0','uc-dm-r1','uc-dm-r2'];
+        for (const id of ids) { s(id); await d(320); }
+        await d(300);
+        s('uc-dm-result');
+      }
+
+      // Reset a use case panel's animated elements
+      function resetUcAnim(name) {
+        const maps = {
+          overbooking: ['uc-ob-r0','uc-ob-r1','uc-ob-r2','uc-ob-result'],
+          revenue:     ['uc-rv-c0','uc-rv-c1','uc-rv-c2','uc-rv-result'],
+          disruption:  ['uc-dr-e0','uc-dr-e1','uc-dr-e2','uc-dr-e3'],
+          demand:      ['uc-dm-r0','uc-dm-r1','uc-dm-r2','uc-dm-result'],
+        };
+        (maps[name] || []).forEach(id => {
+          const el = document.getElementById(id);
+          if (el) { el.style.opacity = '0'; el.style.transform = ''; }
+        });
+      }
+
+      // ── Use Case tab switching ────────────────────────
+      function setActiveUseCase(name) {
+        ['overbooking','revenue','disruption','demand'].forEach(uc => {
+          const tab = document.getElementById('uctab-' + uc);
+          if (!tab) return;
+          const isActive = uc === name;
+          tab.style.borderLeftColor = isActive ? '#111111' : 'transparent';
+          tab.style.backgroundColor = isActive ? '#ffffff' : '';
+          const label = tab.querySelector('.uc-label');
+          if (label) label.style.color = isActive ? '#111111' : '#888888';
+          const dot = tab.querySelector('.uc-dot');
+          if (dot) dot.style.backgroundColor = isActive ? '#555555' : '#CCCCCC';
+
+          const panel = document.getElementById('ucpanel-' + uc);
+          if (panel) panel.style.display = uc === name ? 'block' : 'none';
+        });
+        resetUcAnim(name);
+        setTimeout(() => {
+          if (name === 'overbooking') animUcOverbooking();
+          else if (name === 'revenue') animUcRevenue();
+          else if (name === 'disruption') animUcDisruption();
+          else if (name === 'demand') animUcDemand();
+        }, 150);
+      }
+
+      // Initialise: show Overbooking use case on load
+      setTimeout(() => setActiveUseCase('overbooking'), 700);
     </script>
 
   </body>
